@@ -1,0 +1,72 @@
+name: EPG per satellite
+
+on:
+  schedule:
+    # every 8 hours; the script itself only rebuilds when the 72h cache expired
+    - cron: '0 */8 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'build.py'
+      - 'data/channels.chl'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install --quiet cryptography
+
+      - name: Restore cache (XMLTV mirrors + translations)
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: epg-cache-${{ github.run_id }}
+          restore-keys: epg-cache-
+
+      - name: Build EPG
+        env:
+          TR_BUDGET: '250'
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python build.py
+
+      - name: Verify output
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          tot_ch = tot_pr = 0
+          for f in sorted(os.listdir('epg')):
+              if not f.endswith('.json') or f in ('index.json', 'unmatched.json'):
+                  continue
+              d = json.load(open(os.path.join('epg', f), encoding='utf-8'))
+              ch, pr = d['channels_count'], d['programmes_count']
+              tot_ch += ch; tot_pr += pr
+              print(f'{f:24s} channels={ch:4d} programmes={pr:6d}')
+          print(f'TOTAL channels={tot_ch} programmes={tot_pr}')
+          if tot_pr < 500:
+              sys.exit('EPG output is empty - build failed')
+          PY
+
+      - name: Commit results
+        run: |
+          git config user.name  "epg-bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add epg cache/state.json cache/trans.json cache/tmdb.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "chore: update EPG $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
