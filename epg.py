@@ -231,106 +231,73 @@ def pick(cands, guides):
     return best
 
 
-# ───────────────────────── posters (free, no API key) ─────────────────────────
-class Limiter:
-    def __init__(self, interval):
-        self.interval, self.next, self.lock = interval, 0.0, threading.Lock()
-
-    def wait(self):
-        with self.lock:
-            now = time.time()
-            at = max(now, self.next)
-            self.next = at + self.interval
-        time.sleep(max(0, at - now))
+# ───────────────────────── saved programmes (only fetch what is missing) ─────────────────────────
+STORE = CACHE / "store.json.gz"
 
 
-TVMAZE, WIKI = Limiter(0.55), Limiter(0.25)
-MEDIA_WORDS = re.compile(r"film|movie|series|show|program|drama|sitcom|anime|cartoon|documentary|"
-                         r"فيلم|مسلسل|برنامج|مسرحي|كرتون|أنمي|انمي|وثائقي", re.I)
-
-
-def clean_title(title):
-    t = re.sub(r"[\(\[].*?[\)\]]", " ", title)
-    t = re.sub(r"(?i)\b(s\d+\s*e\d+|season\s*\d+|episode\s*\d+|ep\.?\s*\d+|live|new)\b", " ", t)
-    t = re.sub(r"(الحلقة|الحلقه|حلقة|الموسم|موسم|الجزء|مباشر)\s*\S*", " ", t)
-    return re.sub(r"\s+", " ", t).strip(" -:|–.")
-
-
-def get_json(url, limiter):
-    limiter.wait()
-    return json.loads(fetch(url, timeout=12, retries=2))
-
-
-def from_tvmaze(title):
-    data = get_json("https://api.tvmaze.com/search/shows?" + urllib.parse.urlencode({"q": title}), TVMAZE)
-    for row in data:
-        show = row.get("show") or {}
-        if norm(show.get("name")) == norm(title) and show.get("image"):
-            return show["image"].get("medium", "")
-    return ""
-
-
-def from_wikipedia(title, lang):
-    q = {"action": "query", "format": "json", "generator": "search", "gsrsearch": title, "gsrlimit": 4,
-         "prop": "pageimages|description", "piprop": "thumbnail", "pithumbsize": 342, "pilicense": "any"}
-    data = get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q), WIKI)
-    pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 9))
-    for p in pages:
-        pt = p.get("title", "")
-        same = norm(re.sub(r"\(.*?\)", "", pt)) == norm(title)
-        media = MEDIA_WORDS.search(pt + " " + p.get("description", ""))
-        if same and media and p.get("thumbnail"):
-            return p["thumbnail"]["source"]
-    return ""
-
-
-def find_poster(title, lang):
-    if lang == "ar":
-        return from_wikipedia(title, "ar")
-    return from_tvmaze(title) or from_wikipedia(title, "en")
-
-
-def add_posters(results, max_seconds):
-    path = ROOT / "data" / "poster_cache.json"
+def load_store(today, tz):
+    start_of_today = datetime.combine(today, datetime.min.time(), tz)
+    store = {}
     try:
-        cache = json.loads(path.read_text(encoding="utf-8"))
+        with gzip.open(STORE, "rt", encoding="utf-8") as f:
+            for source, progs in json.load(f).items():
+                for p in progs:
+                    p["start"] = datetime.fromisoformat(p["start"]).astimezone(tz)
+                    p["stop"] = datetime.fromisoformat(p["stop"]).astimezone(tz)
+                kept = {p["start"]: p for p in progs if p["stop"] > start_of_today}
+                if kept:
+                    store[source] = kept
     except (OSError, ValueError):
-        cache = {}
-    now, need = time.time(), {}
-    for channels in results.values():
-        for ch in channels:
-            for p in ch["programmes"]:
-                lang = "ar" if ch["glang"] == "ar" else "en"
-                t = clean_title(p["title"])
-                if p["poster"] or len(t) < 3:
-                    continue
-                key = f"{lang}|{norm(t)}"
-                p["_key"] = key
-                hit = cache.get(key)
-                if not hit or (not hit["url"] and now - hit["ts"] > 14 * 86400):
-                    n = need.get(key, (t, lang, 0))[2]
-                    need[key] = (t, lang, n + 1)
-    deadline = now + max_seconds
+        pass
+    return store
 
-    def job(item):
-        key, (title, lang, _) = item
-        if time.time() > deadline:
-            return
-        try:
-            cache[key] = {"url": find_poster(title, lang), "ts": int(time.time())}
-        except Exception:
-            pass  # network/rate-limit: try again next run
 
-    log(f"Posters: {len(need)} new titles to look up (time limit {max_seconds}s)")
-    with ThreadPoolExecutor(6) as pool:
-        list(pool.map(job, sorted(need.items(), key=lambda kv: -kv[1][2])))
-    for channels in results.values():
-        for ch in channels:
-            for p in ch["programmes"]:
-                if not p["poster"]:
-                    p["poster"] = cache.get(p.get("_key"), {}).get("url", "")
-    path.parent.mkdir(exist_ok=True)
-    path.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+def save_store(store):
+    data = {src: [{**p, "start": p["start"].isoformat(), "stop": p["stop"].isoformat()}
+                  for _, p in sorted(progs.items())] for src, progs in store.items()}
+    with gzip.open(STORE, "wt", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+
+
+def day_bounds(day, tz):
+    return (datetime.combine(day, datetime.min.time(), tz),
+            datetime.combine(day + timedelta(1), datetime.min.time(), tz))
+
+
+def complete(progs, day, tz):
+    """A day is complete when the saved programmes reach from its start to its end."""
+    a, b = day_bounds(day, tz)
+    inside = [p for p in progs.values() if p["start"] < b and p["stop"] > a]
+    return bool(inside) and min(p["start"] for p in inside) <= a + timedelta(hours=3) \
+        and max(p["stop"] for p in inside) >= b - timedelta(hours=1)
+
+
+def merge_day(saved, fresh, day, tz):
+    a, b = day_bounds(day, tz)
+    new = [p for p in fresh if p["start"] < b and p["stop"] > a]
+    if not new:
+        return False
+    old = [p for p in saved.values() if a <= p["start"] < b]
+    if old and max(p["stop"] for p in new) < max(p["stop"] for p in old):
+        return False
+    for p in old:
+        del saved[p["start"]]
+    for p in new:
+        if p["start"] >= a or not any(q["start"] < a < q["stop"] for q in saved.values()):
+            saved[p["start"]] = p
+    return True
+
+
+def save_originals(results):
+    """Titles before translation, for the posters stage."""
+    data = {}
+    for (_, lang), chans in results.items():
+        for c in chans:
+            for p in c["programmes"]:
+                ref = f"{lang}|{c['id']}|{p['start']:%Y%m%d%H%M%S %z}"
+                data[ref] = [p["title"], "ar" if c["glang"] == "ar" else c["code"], c["name"], p["category"]]
+    with gzip.open(CACHE / "originals.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
 
 
 # ───────────────────────── translation ─────────────────────────
@@ -416,6 +383,9 @@ def write_xml(path, sat, lang, channels):
                 out.append(f'    <category lang="{lang}">{x(p["category"])}</category>')
             if p["poster"].startswith("http"):
                 out.append(f'    <icon src={quoteattr(xml_safe(p["poster"]))}/>')
+                out.append(f'    <poster>{x(p["poster"])}</poster>')
+            else:
+                out.append("    <poster/>")
             out.append("  </programme>")
     out.append("</tv>\n")
     path.write_text("\n".join(out), encoding="utf-8")
@@ -438,7 +408,8 @@ def write_html(path, sat, lang, channels):
         out.append(f'<details><summary><b>{e(c["name"])}</b><small dir="auto">{e(info_line(sat, c))}</small></summary>')
         for p in c["programmes"]:
             img = (f'<img loading="lazy" alt="" src="{e(p["poster"])}">'
-                   if p["poster"].startswith("http") else '<div class="ph"></div>')
+                   if p["poster"].startswith("http") else
+                   f'<div class="ph" data-k="{e(c["id"])}|{p["start"]:%Y%m%d%H%M%S %z}"></div>')
             out.append(f'<div class="p">{img}<div dir="auto"><time dir="ltr">{p["start"]:%Y-%m-%d %H:%M} - '
                        f'{p["stop"]:%H:%M}</time><br><b>{e(p["title"])}</b><p>{e(p["desc"])}</p></div></div>')
         out.append("</details>")
@@ -452,7 +423,8 @@ def main():
     ap.add_argument("--chl", default=str(ROOT / "channels.chl"))
     ap.add_argument("--days", default=os.environ.get("EPG_DAYS", ""))
     ap.add_argument("--sats", default=os.environ.get("EPG_SATS", ""), help="e.g. nilesat,hotbird")
-    ap.add_argument("--no-posters", action="store_true")
+    ap.add_argument("--refresh", action="store_true", default=os.environ.get("EPG_REFRESH") == "true",
+                    help="ignore saved programmes and fetch every day again")
     ap.add_argument("--out", default=str(ROOT / "output"))
     args = ap.parse_args()
     started = time.time()
@@ -546,21 +518,49 @@ def main():
         write_database(Path(args.out), sats, channels, {})
         sys.exit("No channel matched - check the downloads above. Old output was kept.")
 
-    # 2) download and parse only those countries, in parallel
+    # 2) keep the days we already hold; download only the countries that still miss a day
+    store = {} if args.refresh else load_store(today, tz)
+    need = {}
+    for c, ids in wanted.items():
+        for cid in ids:
+            missing = [d for d in days if not complete(store.get(f"{c}:{cid}", {}), d, tz)]
+            if missing:
+                need.setdefault(c, {})[cid] = missing
+    held = sum(len(v) for v in wanted.values()) * len(days)
+    missing_total = sum(len(m) for v in need.values() for m in v.values())
+    log(f"Already saved: {held - missing_total} channel-days. To fetch: {missing_total}")
+
     def load(c):
         data = cached(f"{BASE}/files/{c}.xml.gz", f"{c}.xml.gz", 6)
         if data is None:
             return c, None
         try:
-            return c, parse_guide(data, wanted[c], days, tz)
+            return c, parse_guide(data, set(need[c]), days, tz)
         except Exception as e:
             log(f"  ! {c}: bad guide file: {e}")
             (CACHE / f"{c}.xml.gz").unlink(missing_ok=True)
             return c, None
 
     with ThreadPoolExecutor(6) as pool:
-        loaded = dict(pool.map(load, wanted))
-    guides = {c: g for c, g in loaded.items() if g is not None}
+        loaded = dict(pool.map(load, need))
+    added = 0
+    for c, ids in need.items():
+        for cid, missing in ids.items():
+            fresh = (loaded.get(c) or {}).get(cid)
+            if fresh:
+                saved = store.setdefault(f"{c}:{cid}", {})
+                added += sum(merge_day(saved, fresh, d, tz) for d in missing)
+    save_store(store)
+    log(f"Added {added} new channel-days")
+
+    guides = {}
+    windows = [day_bounds(d, tz) for d in days]
+    for c, ids in wanted.items():
+        for cid in ids:
+            progs = [p for _, p in sorted(store.get(f"{c}:{cid}", {}).items())
+                     if any(p["start"] < b and p["stop"] > a for a, b in windows)]
+            if progs:
+                guides.setdefault(c, {})[cid] = progs
     if not guides:
         sys.exit("All guide downloads failed. Old output was kept.")
 
@@ -593,8 +593,7 @@ def main():
     if not any(results.values()):
         sys.exit("No programmes for the selected days (the site publishes about 2 days). Old output was kept.")
 
-    if cfg["posters"]["enabled"] and not args.no_posters:
-        add_posters(results, cfg["posters"]["max_seconds"])
+    save_originals(results)
     pending = translate_results(results, cfg["translation"]["max_seconds"])
 
     out = Path(args.out)
@@ -619,7 +618,7 @@ def main():
     missing = [str(d) for d in days if d not in got_days]
     if missing:
         summary += ["", f"**No data published for:** {', '.join(missing)}"]
-    failed = sorted(c for c in set(countries) if texts[c] is None or (c in wanted and c not in guides))
+    failed = sorted(c for c in set(countries) if texts[c] is None or (c in need and loaded.get(c) is None))
     if failed:
         summary += ["", f"**Failed downloads:** {', '.join(failed)}"]
     if pending:

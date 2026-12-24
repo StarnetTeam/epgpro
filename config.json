@@ -65,7 +65,7 @@
   },
   "posters": {
     "enabled": true,
-    "max_seconds": 240
+    "max_seconds": 1500
   },
   "translation": {
     "max_seconds": 900
