@@ -2000,13 +2000,13 @@ eutelsat 16.0e,Film Autor HD,Film Autor,al,sq,provider digitalb,10804,H,30000,49
 eutelsat 16.0e,Film Hits HD,Film Hits,al,sq,provider digitalb,10762,H,30000,1480,albania:FilmHits.al,other
 eutelsat 16.0e,Film Komedi HD,Film Komedi,al,sq,provider digitalb,10762,H,30000,4930,albania:FilmKomedi.al,other
 eutelsat 16.0e,Film Thriller,Film Thriller,al,sq,provider digitalb,10804,H,30000,2190,albania:FilmThriller.al,other
-eutelsat 16.0e,FilmBox Arthouse,,pl,pl,transponder neighbours,11283,V,30000,2708,poland:FilmBoxArthouse.pl,other
-eutelsat 16.0e,FilmBox Baltic,,pl,pl,transponder neighbours,11283,V,30000,2723,,
-eutelsat 16.0e,FilmBox Extra HD,,pl,pl,transponder neighbours,11283,V,30000,2710,poland:FilmBoxExtra.pl,other
-eutelsat 16.0e,FilmBox Extra HD,,pl,pl,transponder neighbours,11283,V,30000,2728,poland:FilmBoxExtra.pl,other
+eutelsat 16.0e,FilmBox Arthouse,,es,es,transponder neighbours,11283,V,30000,2708,,
+eutelsat 16.0e,FilmBox Baltic,,es,es,transponder neighbours,11283,V,30000,2723,,
+eutelsat 16.0e,FilmBox Extra HD,,es,es,transponder neighbours,11283,V,30000,2710,,
+eutelsat 16.0e,FilmBox Extra HD,,es,es,transponder neighbours,11283,V,30000,2728,,
 eutelsat 16.0e,FilmBox Premium HD,,al,sq,provider digitalb,11283,V,30000,2701,,
 eutelsat 16.0e,FilmBox Premium HD,,al,sq,provider digitalb,11283,V,30000,2730,,
-eutelsat 16.0e,FilmBox Stars,,pl,pl,transponder neighbours,11283,V,30000,2709,,
+eutelsat 16.0e,FilmBox Stars,,es,es,transponder neighbours,11283,V,30000,2709,,
 eutelsat 16.0e,First Channel,First Channel,al,sq,provider digitalb,10887,H,30000,1330,albania:FirstChannel.al,other
 eutelsat 16.0e,FunBox UHD,,cz,cs,transponder neighbours,11471,V,30000,610,,
 eutelsat 16.0e,Gametoon HD,Gametoon,al,sq,provider digitalb,11283,V,30000,2705,,
