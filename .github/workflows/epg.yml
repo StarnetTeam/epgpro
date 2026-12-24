@@ -1,0 +1,58 @@
+name: EPG
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "الأيام: today,tomorrow أو السبت,الأحد أو 2026-12-24"
+        default: "today,tomorrow"
+      sats:
+        description: "الأقمار: all أو nilesat,arabsat,hotbird,eutelsat,hispasat"
+        default: "all"
+      posters:
+        description: "جلب البوسترات"
+        type: boolean
+        default: true
+  push:
+    paths: ["channels.chl", "aliases.json", "config.json"]
+  schedule:
+    - cron: "30 19 * * *"   # يوميا 19:30 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: epg-${{ github.run_id }}
+          restore-keys: epg-
+      - name: Build guide
+        env:
+          EPG_DAYS: ${{ inputs.days || vars.EPG_DAYS }}
+          EPG_SATS: ${{ inputs.sats || vars.EPG_SATS }}
+          RUN_DAYS: ${{ vars.RUN_DAYS }}
+          NO_POSTERS: ${{ github.event_name == 'workflow_dispatch' && !inputs.posters }}
+        run: |
+          if [ "$NO_POSTERS" = "true" ]; then python epg.py --no-posters; else python epg.py; fi
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in output data; do [ -d "$p" ] && git add "$p"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "EPG update $(date -u +%F)"
+          git pull --rebase
+          git push
