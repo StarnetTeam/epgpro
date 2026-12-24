@@ -37,81 +37,6 @@
     <display-name lang="en">Trace Urban | hispasat 30.0w | 12398 H 27500 FEC auto SID 6042 (مشفرة)</display-name>
   </channel>
   <!-- ═══ Bloomberg | hispasat 30.0w | 12360 H 27499 FEC auto SID 331 (مشفرة) ، 12360 H 27499 FEC auto SID 6033 (مشفرة) ═══ -->
-  <programme start="20261224070000 +0200" stop="20261224080000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Horizons Middle East And Africa</title>
-    <desc lang="en">Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories shaping decisions.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224080000 +0200" stop="20261224090000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Daybreak Europe</title>
-    <desc lang="en">Overnight on Wall Street is early morning in Europe. Markets never sleep, and neither does Bloomberg News. Track your investments 24 hours a day, around the clock from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224090000 +0200" stop="20261224110000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg: The Opening Trade</title>
-    <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224110000 +0200" stop="20261224120000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">The Pulse With Francine Lacqua</title>
-    <desc lang="en">Conversations with high profile guests in the beating heart of global business, finance and politics. We go wherever the story is, bringing you exclusive interviews and market-moving scoops.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224130000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Brief</title>
-    <desc lang="en">Delivering the market news, data and analysis you need to set your agenda.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224160000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Surveillance</title>
-    <desc lang="en">Surveillance brings insight on global markets and the top business stories of the day from London and New York.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224160000 +0200" stop="20261224200000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Markets</title>
-    <desc lang="en">Bloomberg Markets brings you the most important global business and breaking markets news and information as it happens.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224200000 +0200" stop="20261224203000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">The David Rubenstein Show</title>
-    <desc lang="en">Actor, writer, director and producer John Travolta reflects on his rise to stardom, his famous 1985 White House dance with Princess Diana and his lifelong passion for aviation.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224203000 +0200" stop="20261224210000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Next Africa</title>
-    <desc lang="en">A monthly deep dive into Africa's biggest stories through a Bloomberg lens, discussing key steps taken to help deliver on Africa's quest of bridging the gap with global powers.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224213000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Best Of Bloomberg Women, Money And Power Event 2026</title>
-    <desc lang="en">Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224213000 +0200" stop="20261224220000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">Nasdaq CFO Sarah Youngwood is guiding the transformation of the 55 year-old stock exchange into a diversified financial technology company that aims to be the trusted fabric of finance..</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224223000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224223000 +0200" stop="20261224230000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">A profile of Valterra Platinum CFO Sayurie Naidoo, who leads the world's largest company producing platinum group metals.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261224233000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">CFO Mandy Fields has helped lead the cosmetics company e.l.f. Beauty to 30 consecutive quarters of net sales growth.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224233000 +0200" stop="20261225000000 +0200" channel="bloomberg.331.hispasat">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">Kate Gulliver, Wayfair. Wayfair CFO Kate Gulliver is leading the home goods retailer's efforts to achieve profitable growth during a challenging period for the housing market.</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225010000 +0200" channel="bloomberg.331.hispasat">
     <title lang="en">Post Credits</title>
     <desc lang="en">Shana Stephenson, Chief Brand Officer of the New York Liberty and former ESPN executive, explains how she turned a WNBA team into a cultural force.</desc>
@@ -292,152 +217,87 @@
     <desc lang="en">CFO Mandy Fields has helped lead the cosmetics company e.l.f. Beauty to 30 consecutive quarters of net sales growth.</desc>
     <poster/>
   </programme>
+  <programme start="20261226000000 +0200" stop="20261226010000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Post Credits</title>
+    <desc lang="en">Quincy joins Ian Schafer to discuss how New York or Nowhere turned a sense of identity and belonging into a business.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226010000 +0200" stop="20261226020000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Wall Street Week</title>
+    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226020000 +0200" stop="20261226023000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Next Africa</title>
+    <desc lang="en">A monthly deep dive into Africa's biggest stories through a Bloomberg lens, discussing key steps taken to help deliver on Africa's quest of bridging the gap with global powers.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226023000 +0200" stop="20261226030000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The Mishal Husain Show</title>
+    <desc lang="en">Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226030000 +0200" stop="20261226033000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The Deal With Alex Rodriguez And Jason Kelly</title>
+    <desc lang="en">Alex and Jason talk with the sports broadcaster Taylor Rooks about the art of the interview.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226033000 +0200" stop="20261226040000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The Deal With Alex Rodriguez And Jason Kelly</title>
+    <desc lang="en">Alex and Jason talk with the Atlanta Dream's Renee Montgomery about why she decided to retire from the WNBA to co-own the team.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226040000 +0200" stop="20261226043000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The David Rubenstein Show</title>
+    <desc lang="en">Actor, writer, director and producer John Travolta reflects on his rise to stardom, his famous 1985 White House dance with Princess Diana and his lifelong passion for aviation.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226043000 +0200" stop="20261226050000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Originals</title>
+    <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you've never seen it.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226050000 +0200" stop="20261226060000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Wall Street Week</title>
+    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226063000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Screentime</title>
+    <desc lang="en">Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226063000 +0200" stop="20261226070000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Tech: Decoding The Future</title>
+    <desc lang="en">The content, capital and connectivity powering Tech's most groundbreaking ideas, from industrial robots and consumer electronics to the race to reach artificial general intelligence.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226080000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Post Credits</title>
+    <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226090000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Post Credits</title>
+    <desc lang="en">VICE Studios president Amy Powell backs pitches, not finished films. She tells Ian Schafer how she weighs 50 Cent's PAYDAY and Pablo Torre's series, and what VICE keeps if they hit.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226090000 +0200" stop="20261226093000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The Mishal Husain Show</title>
+    <desc lang="en">Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226093000 +0200" stop="20261226100000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">The Mishal Husain Show</title>
+    <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, David Cameron.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226110000 +0200" channel="bloomberg.331.hispasat">
+    <title lang="en">Bloomberg Wall Street Week</title>
+    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
+    <poster/>
+  </programme>
   <!-- ═══ CNBC | hispasat 30.0w | 12360 H 27499 FEC auto SID 332 (مشفرة) ═══ -->
-  <programme start="20261224010000 +0200" stop="20261224080000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">U.S. Markets Edition</title>
-    <desc lang="en">U.S. Markets Edition delivers key takeaways from the most impactful interviews and insights from CNBC’s programming in the US. As global markets become more interconnected, this program ensures audiences in Asia stay informed on major developments shaping the business world overnight.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224080000 +0200" stop="20261224090000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">U.S. Markets Edition</title>
-    <desc lang="en">U.S. Markets Edition delivers key takeaways from the most impactful interviews and insights from CNBC’s programming in the US. As global markets become more interconnected, this program ensures audiences in Asia stay informed on major developments shaping the business world overnight.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224090000 +0200" stop="20261224093000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Executive Decisions</title>
-    <desc lang="en">‘Executive Decisions’ is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224093000 +0200" stop="20261224100000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Executive Decisions</title>
-    <desc lang="en">‘Executive Decisions’ is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224100000 +0200" stop="20261224103000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">The CNBC Conversation</title>
-    <desc lang="en">A show that lets the person talk for themselves and gives audiences a glimpse at the personality behind the public persona. From Heads of state, business leaders, entrepreneurs and entertainment titans, all have a unique story to tell and all have joined the CNBC Conversation.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224103000 +0200" stop="20261224110000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">CNBC Meets</title>
-    <desc lang="en">Host Tania Bryer gets 'up close and personal' with some of the world's most inspirational leaders from Business, Politics, Sport, and The Arts to ask about their road to success and their commitment to philanthropy.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224110000 +0200" stop="20261224113000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Executive Decisions</title>
-    <desc lang="en">‘Executive Decisions’ is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224113000 +0200" stop="20261224120000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Executive Decisions</title>
-    <desc lang="en">‘Executive Decisions’ is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224123000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Morning Call</title>
-    <desc lang="en">Morning Call, anchored by Morgan Brennan, delivers the essential market intelligence that drives the trading day ahead. The program captures breaking business news as it unfolds and tracks pre market equity moves, commodity swings, U.S. futures, and overnight action across global markets.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224123000 +0200" stop="20261224130000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Morning Call</title>
-    <desc lang="en">Morning Call, anchored by Morgan Brennan, delivers the essential market intelligence that drives the trading day ahead. The program captures breaking business news as it unfolds and tracks pre market equity moves, commodity swings, U.S. futures, and overnight action across global markets.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224133000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224133000 +0200" stop="20261224140000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224140000 +0200" stop="20261224143000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224143000 +0200" stop="20261224150000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224150000 +0200" stop="20261224153000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224153000 +0200" stop="20261224160000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk Box US</title>
-    <desc lang="en">“Squawk Box” is the ultimate pre-market morning news and talk program, where the biggest names in business and politics tell their most important stories. Anchored by Joe Kernen, Becky Quick and Andrew Ross Sorkin, the show brings Wall Street to Main Street.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224160000 +0200" stop="20261224163000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224163000 +0200" stop="20261224170000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224170000 +0200" stop="20261224173000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224173000 +0200" stop="20261224180000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224180000 +0200" stop="20261224183000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224183000 +0200" stop="20261224190000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Squawk On The Street</title>
-    <desc lang="en">Squawk on the Street is the only show headquartered live on the floor of the New York Stock Exchange, giving viewers the treasury, currency and commodity action in real time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224193000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Fast Money Halftime Report</title>
-    <desc lang="en">Halftime Report is on the front lines of CNBC's market coverage. Host CNBC’s Scott Wapner and the Street's top investors get to the heart of the action as it's happening and help set the agenda for the rest of the day.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224193000 +0200" stop="20261224200000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Fast Money Halftime Report</title>
-    <desc lang="en">Halftime Report is on the front lines of CNBC's market coverage. Host CNBC’s Scott Wapner and the Street's top investors get to the heart of the action as it's happening and help set the agenda for the rest of the day.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224200000 +0200" stop="20261224203000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Closing Bell: Overtime</title>
-    <desc lang="en">When the bell rings, the action does not end. “Closing Bell: Overtime” takes you through all of the after-hours moves including breaking news, corporate earnings and post-market trading.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224203000 +0200" stop="20261224210000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Closing Bell: Overtime</title>
-    <desc lang="en">When the bell rings, the action does not end. “Closing Bell: Overtime” takes you through all of the after-hours moves including breaking news, corporate earnings and post-market trading.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224220000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">American Greed</title>
-    <desc lang="en">“American Greed” goes inside the dark side of the American Dream - where money seduces, power corrupts, and smooth criminals will stop at nothing to get rich.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224230000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">CNBC Special</title>
-    <desc lang="en">CNBC Special</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261225000000 +0200" channel="cnbc.332.hispasat">
-    <title lang="en">Closing Bell: Overtime</title>
-    <desc lang="en">When the bell rings, the action does not end. “Closing Bell: Overtime” takes you through all of the after-hours moves including breaking news, corporate earnings and post-market trading.</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225010000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">CNBC Cures: Defying Rare Disease</title>
     <desc lang="en">CNBC’s Becky Quick steps out from behind the anchor desk to share her family’s private battle with her daughter’s rare disease. Through her story and others like it, Quick reveals the challenges facing families trapped between breakthrough science and funding gaps.</desc>
@@ -481,38 +341,32 @@
   <programme start="20261225060000 +0200" stop="20261225070000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225070000 +0200" stop="20261225080000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225080000 +0200" stop="20261225090000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225090000 +0200" stop="20261225100000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225100000 +0200" stop="20261225110000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225110000 +0200" stop="20261225120000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225120000 +0200" stop="20261225130000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">American Greed</title>
@@ -522,32 +376,27 @@
   <programme start="20261225130000 +0200" stop="20261225140000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225150000 +0200" stop="20261225160000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225160000 +0200" stop="20261225170000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225170000 +0200" stop="20261225180000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225180000 +0200" stop="20261225190000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">American Greed</title>
@@ -557,14 +406,12 @@
   <programme start="20261225190000 +0200" stop="20261225200000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225200000 +0200" stop="20261225210000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">CNBC's Unlocked takes an inside look at how much people spend on housing, what they get for their money and what they've had to sacrifice to turn their real estate dreams into reality.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225210000 +0200" stop="20261225220000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">American Greed</title>
@@ -574,144 +421,104 @@
   <programme start="20261225220000 +0200" stop="20261225230000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225230000 +0200" stop="20261226000000 +0200" channel="cnbc.332.hispasat">
     <title lang="en">Unlocked</title>
     <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BNzBhN2IzMmYtOGY5MC00ZDkwLTkxYWUtMDkzZmJmZWFiYmRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
+  </programme>
+  <programme start="20261226000000 +0200" stop="20261226010000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Unlocked</title>
+    <desc lang="en">Unlocked is a home tour series focused on how much people across the globe spend on their housing, what they get for the money and what they had to sacrifice to make it happen.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226010000 +0200" stop="20261226020000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Late Night with Seth Meyers</title>
+    <desc lang="en">Late Night with Seth Meyers boasts a vast list of A-list guests spanning the worlds of entertainment, comedy, arts, politics and sports. An established comedian, Meyers is known for his perfectly timed jokes and off-the-cuff satire.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226020000 +0200" stop="20261226030000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Late Night with Seth Meyers</title>
+    <desc lang="en">Late Night with Seth Meyers boasts a vast list of A-list guests spanning the worlds of entertainment, comedy, arts, politics and sports. An established comedian, Meyers is known for his perfectly timed jokes and off-the-cuff satire.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226030000 +0200" stop="20261226033000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The CNBC Conversation</title>
+    <desc lang="en">A show that lets the person talk for themselves and gives audiences a glimpse at the personality behind the public persona. From Heads of state, business leaders, entrepreneurs and entertainment titans, all have a unique story to tell and all have joined the CNBC Conversation.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226033000 +0200" stop="20261226040000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">CNBC Meets</title>
+    <desc lang="en">Host Tania Bryer gets 'up close and personal' with some of the world's most inspirational leaders from Business, Politics, Sport, and The Arts to ask about their road to success and their commitment to philanthropy.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226040000 +0200" stop="20261226043000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The Tech Download</title>
+    <desc lang="en">Hosted by Arjun Kharpal, CNBC's “Tech Download” podcast cuts through the noise to unpack the technology stories that matter most.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226043000 +0200" stop="20261226050000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Leaders Playbook</title>
+    <desc lang="en">Through candid, in-depth interviews with America’s top CEOs, CNBC’s Senior Media And Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today’s most influential companies.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226050000 +0200" stop="20261226060000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">American Greed</title>
+    <desc lang="en">“American Greed” goes inside the dark side of the American Dream - where money seduces, power corrupts, and smooth criminals will stop at nothing to get rich.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226063000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The Tech Download</title>
+    <desc lang="en">Hosted by Arjun Kharpal, CNBC's “Tech Download” podcast cuts through the noise to unpack the technology stories that matter most.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226063000 +0200" stop="20261226070000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Leaders Playbook</title>
+    <desc lang="en">Through candid, in-depth interviews with America’s top CEOs, CNBC’s Senior Media And Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today’s most influential companies.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226073000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The CNBC Conversation</title>
+    <desc lang="en">A show that lets the person talk for themselves and gives audiences a glimpse at the personality behind the public persona. From Heads of state, business leaders, entrepreneurs and entertainment titans, all have a unique story to tell and all have joined the CNBC Conversation.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">CNBC Meets</title>
+    <desc lang="en">Host Tania Bryer gets 'up close and personal' with some of the world's most inspirational leaders from Business, Politics, Sport, and The Arts to ask about their road to success and their commitment to philanthropy.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226083000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The Tech Download</title>
+    <desc lang="en">Hosted by Arjun Kharpal, CNBC's “Tech Download” podcast cuts through the noise to unpack the technology stories that matter most.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226083000 +0200" stop="20261226090000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Leaders Playbook</title>
+    <desc lang="en">Through candid, in-depth interviews with America’s top CEOs, CNBC’s Senior Media And Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today’s most influential companies.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226090000 +0200" stop="20261226093000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">The CNBC Conversation</title>
+    <desc lang="en">A show that lets the person talk for themselves and gives audiences a glimpse at the personality behind the public persona. From Heads of state, business leaders, entrepreneurs and entertainment titans, all have a unique story to tell and all have joined the CNBC Conversation.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226093000 +0200" stop="20261226100000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">CNBC Meets</title>
+    <desc lang="en">Host Tania Bryer gets 'up close and personal' with some of the world's most inspirational leaders from Business, Politics, Sport, and The Arts to ask about their road to success and their commitment to philanthropy.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226103000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Answers with Bayless Conley</title>
+    <desc lang="en">Religious guidance from Pastor Bayless Conley of the Cottonwood Christian Center in Los Alamitos, California.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226103000 +0200" stop="20261226110000 +0200" channel="cnbc.332.hispasat">
+    <title lang="en">Leaders Playbook</title>
+    <desc lang="en">Through candid, in-depth interviews with America’s top CEOs, CNBC’s Senior Media And Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today’s most influential companies.</desc>
+    <poster/>
   </programme>
   <!-- ═══ CNN Portugal | hispasat 30.0w | 12130 H 27499 FEC auto SID 133 (مشفرة) ، 12130 H 27499 FEC auto SID 156 (مشفرة) ═══ -->
-  <programme start="20261224070000 +0200" stop="20261224080000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">The Story Is With Elex Michaelson</title>
-    <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224080000 +0200" stop="20261224090000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">The Story Is With Elex Michaelson</title>
-    <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224090000 +0200" stop="20261224093000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn Newsroom</title>
-    <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224093000 +0200" stop="20261224100000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Quest's World Of Wonder</title>
-    <desc lang="en">O programa de viagens de Richard Quest pode, segundo o próprio, ser resumido numa frase: “vamos a lugares interessantes para conhecer pessoas fascinantes”. Quest viaja de cidade em cidade, procurando compreender o que move cada uma e as pessoas que nela vivem.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224100000 +0200" stop="20261224103000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn Newsroom</title>
-    <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224103000 +0200" stop="20261224110000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Africa Inc.</title>
-    <desc lang="en">We explore the business behind the growth of African music through The Malachite Group (TMG), the company behind Afro Nation Portugal.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224110000 +0200" stop="20261224113000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn Newsroom</title>
-    <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224113000 +0200" stop="20261224120000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Showtime</title>
-    <desc lang="en">Four world-renowned pianists come together for a night of rare musical brilliance, but the real story lies behind the notes.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224130000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">K-Everything: A Cnn Original Series</title>
-    <desc lang="en">Behind the catchy tunes and slick choreography, there's a fine-tuned formula for creating hits and harnessing the power of fans.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224140000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn News Central</title>
-    <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
-  </programme>
-  <programme start="20261224140000 +0200" stop="20261224150000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn News Central</title>
-    <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
-  </programme>
-  <programme start="20261224150000 +0200" stop="20261224153000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn News Central</title>
-    <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
-  </programme>
-  <programme start="20261224153000 +0200" stop="20261224160000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">World Sport Special</title>
-    <desc lang="en">It’s been a monumental year in global football, with the North America World Cup taking center stage and Lionel Messi and Cristiano Ronaldo retiring.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224160000 +0200" stop="20261224163000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Connect The World</title>
-    <desc lang="en">Connect the World takes viewers on a sweeping journey across continents, beyond headlines and into the stories changing our world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224163000 +0200" stop="20261224170000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Visionaries</title>
-    <desc lang="en">How gymnasts Simone Biles and Jordan Chiles handle pressure on the world's biggest stage; Indra Nooyi, one of the longest-serving female CEOs of a Fortune 500 company in history.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224170000 +0200" stop="20261224180000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">The Situation Room</title>
-    <desc lang="en">Wolf Blitzer and Pamela Brown are in the command center for breaking news, politics and extraordinary reports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224180000 +0200" stop="20261224183000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">One World</title>
-    <desc lang="en">Zain Asher and Bianna Golodryga cover the top global and national issues of the day.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224183000 +0200" stop="20261224190000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">CNN Creators</title>
-    <desc lang="en">Live from Doha, Qatar, CNN Creators follows a team of digital-native storytellers as they navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224200000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Cnn Heroes: An All-Star Tribute</title>
-    <desc lang="en">Anderson Cooper and Laura Coates co-host the 20th annual salute to the year's Top 5 CNN Heroes and Legacy honoree.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224200000 +0200" stop="20261224210000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Amanpour</title>
-    <desc lang="en">Christiane Amanpour provides her powerful interview skills and provocative analysis on global stories that matter to you.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224213000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Isa Soares Tonight</title>
-    <desc lang="en">Isa Soares deep dives into today's top stories with insightful conversations and reports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224213000 +0200" stop="20261224220000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Seasons</title>
-    <desc lang="en">In a world obsessed with speed, new CNN host Laura Jackson invites us to rediscover the beauty of taking our time.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224233000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Dolly Parton: The Songs That Shaped Us</title>
-    <desc lang="en">Drawing on a trove of Parton interviews from CNN’s archives, alongside insights from famous songwriters.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224233000 +0200" stop="20261225000000 +0200" channel="cnnportugal.133.hispasat">
-    <title lang="en">Quest Means Business Special</title>
-    <desc lang="en">Quest Means Business Special</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225003000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Mission Tiger</title>
     <desc lang="en">Meet the people working to build and restore 'green arteries' and learn how saving one big cat ripples across entire ecosystems.</desc>
@@ -760,8 +567,7 @@
   <programme start="20261225070000 +0200" stop="20261225073000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">The Story Is With Elex Michaelson</title>
     <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225073000 +0200" stop="20261225080000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Quest Means Business Special</title>
@@ -771,8 +577,7 @@
   <programme start="20261225080000 +0200" stop="20261225083000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">The Story Is With Elex Michaelson</title>
     <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BZjNmNmNlZmQtYTk2ZC00ODEzLTgyNmItOWZmNjZiZWMyZjA1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225083000 +0200" stop="20261225090000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Visionaries</title>
@@ -782,8 +587,7 @@
   <programme start="20261225090000 +0200" stop="20261225093000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn Newsroom</title>
     <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225093000 +0200" stop="20261225100000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Quest's World Of Wonder</title>
@@ -793,8 +597,7 @@
   <programme start="20261225100000 +0200" stop="20261225103000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn Newsroom</title>
     <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225103000 +0200" stop="20261225110000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Africa Inc.</title>
@@ -804,8 +607,7 @@
   <programme start="20261225110000 +0200" stop="20261225113000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn Newsroom</title>
     <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMzhiZTQ2NmUtZDc2Ni00MDMwLTk1NTYtZGExMWI2YzM2NWNiXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225113000 +0200" stop="20261225120000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Visionaries</title>
@@ -820,20 +622,17 @@
   <programme start="20261225130000 +0200" stop="20261225140000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn News Central</title>
     <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn News Central</title>
     <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225150000 +0200" stop="20261225153000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">Cnn News Central</title>
     <desc lang="en">Stay up to date with John Berman, Kate Bolduan, and Sara Sidner from CNN's immersive news hub.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/454/1137080.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225153000 +0200" stop="20261225160000 +0200" channel="cnnportugal.133.hispasat">
     <title lang="en">World Sport Special</title>
@@ -885,22 +684,87 @@
     <desc lang="en">CNN's new events franchise convenes leaders and visionaries to tackle the world’s emerging challenges and showcase opportunities for action.</desc>
     <poster/>
   </programme>
+  <programme start="20261226000000 +0200" stop="20261226003000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Visionaries</title>
+    <desc lang="en">How gymnasts Simone Biles and Jordan Chiles handle pressure on the world's biggest stage; Indra Nooyi, one of the longest-serving female CEOs of a Fortune 500 company in history.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226003000 +0200" stop="20261226010000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">World Sport Special</title>
+    <desc lang="en">In 2026, the International Tennis Hall of Fame inducted one of the greatest players in the sport’s history, Roger Federer.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226010000 +0200" stop="20261226020000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Dolly Parton: The Songs That Shaped Us</title>
+    <desc lang="en">Drawing on a trove of Parton interviews from CNN’s archives, alongside insights from famous songwriters.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226020000 +0200" stop="20261226030000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Behind The Bob: Vogue’S Anna Wintour</title>
+    <desc lang="en">Anna Wintour has been the most iconic, influential and powerful person in the fashion world for the past four decades. This hour chronicles her rise.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226030000 +0200" stop="20261226040000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">The Whole Story With Anderson Cooper</title>
+    <desc lang="en">Fifty years after its founding, Bill Weir takes viewers inside Apple, one of the most influential, profitable, and ongoing cultural impact.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226040000 +0200" stop="20261226050000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Cnn Heroes: An All-Star Tribute</title>
+    <desc lang="en">Anderson Cooper and Laura Coates co-host the 20th annual salute to the year's Top 5 CNN Heroes and Legacy honoree.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226050000 +0200" stop="20261226060000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">The Last Laugh: Stephen Colbert</title>
+    <desc lang="en">For over a decade, Colbert hosted a show where comedy, and politics collided nightly. This hour explores how he shaped an era of American satire.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226070000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Amanpour</title>
+    <desc lang="en">Christiane Amanpour provides her powerful interview skills and provocative analysis on global stories that matter to you.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226073000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">The Story Is With Elex Michaelson</title>
+    <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">The Brief With Jim Sciutto Special: The Best Of The Brief</title>
+    <desc lang="en">Jim Sciutto brings you his biggest stories of the year from around the world, leaning into his expertise for geopolitics, and international affairs.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226083000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">The Story Is With Elex Michaelson</title>
+    <desc lang="en">Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226083000 +0200" stop="20261226090000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Quest's World Of Wonder</title>
+    <desc lang="en">O programa de viagens de Richard Quest pode, segundo o próprio, ser resumido numa frase: “vamos a lugares interessantes para conhecer pessoas fascinantes”. Quest viaja de cidade em cidade, procurando compreender o que move cada uma e as pessoas que nela vivem.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226090000 +0200" stop="20261226093000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Visionaries</title>
+    <desc lang="en">How gymnasts Simone Biles and Jordan Chiles handle pressure on the world's biggest stage; Indra Nooyi, one of the longest-serving female CEOs of a Fortune 500 company in history.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226093000 +0200" stop="20261226100000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">African Voices</title>
+    <desc lang="en">African Voices highlights the continent's most dazzling trendsetters who create their own subcultures in areas such as travel, fashion, art, music, technology and architecture.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226103000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Cnn Newsroom</title>
+    <desc lang="en">View the latest headlines and videos from around the world with CNN's Newsroom.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226103000 +0200" stop="20261226110000 +0200" channel="cnnportugal.133.hispasat">
+    <title lang="en">Generation Next</title>
+    <desc lang="en">Generation Next</desc>
+    <poster/>
+  </programme>
   <!-- ═══ MCM TOP | hispasat 30.0w | 12475 H 27499 FEC auto SID 6071 (مشفرة) ═══ -->
-  <programme start="20261224070000 +0200" stop="20261224130000 +0200" channel="mcmtop.6071.hispasat">
-    <title lang="en">Top Mix</title>
-    <desc lang="en">The best songs are here on Top Mix!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224190000 +0200" channel="mcmtop.6071.hispasat">
-    <title lang="en">Top Mix</title>
-    <desc lang="en">The best songs are here on Top Mix!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224233000 +0200" channel="mcmtop.6071.hispasat">
-    <title lang="en">Top Mix</title>
-    <desc lang="en">The best songs are here on Top Mix!</desc>
-    <poster/>
-  </programme>
   <programme start="20261224233000 +0200" stop="20261225070000 +0200" channel="mcmtop.6071.hispasat">
     <title lang="en">Top Night</title>
     <desc lang="en">Enjoy the best music all night long!</desc>
@@ -926,157 +790,17 @@
     <desc lang="en">Clips, clips and still clips that deserve to be discover, from the latest novelty to the artist a little less known.</desc>
     <poster/>
   </programme>
+  <programme start="20261226003000 +0200" stop="20261226070000 +0200" channel="mcmtop.6071.hispasat">
+    <title lang="en">Top Night</title>
+    <desc lang="en">Enjoy the best music all night long!</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226190000 +0200" channel="mcmtop.6071.hispasat">
+    <title lang="en">Top Mix</title>
+    <desc lang="en">The best songs are here on Top Mix!</desc>
+    <poster/>
+  </programme>
   <!-- ═══ Motorvision | hispasat 30.0w | 12437 H 27499 FEC auto SID 1306 (مشفرة) ═══ -->
-  <programme start="20261224074000 +0200" stop="20261224083500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Dtm 2026</title>
-    <desc lang="en">The Deutsche Tourenwagen Masters (DTM) thrills with close GT3 racing, featuring top drivers and teams competing on iconic circuits across Germany and Europe. High-octane motorsport at its finest.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224083500 +0200" stop="20261224090500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fim Enduro World Championship 2026</title>
-    <desc lang="en">The FIM EnduroGP World Championship delivers thrilling off-road action, with top riders battling on challenging courses with natural obstacles. A packed schedule showcases skill and excitement.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224090500 +0200" stop="20261224102000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fim X-Trial World Championship 2026</title>
-    <desc lang="en">The FIM X-Trial World Championship is an international indoor motorcycle trials championship that features some of the best riders in the world competing in highly technical and challenging obstacle courses.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224102000 +0200" stop="20261224110000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fim Supermoto World And European Championship 2026</title>
-    <desc lang="en">The FIM Supermoto World Championship, also known as S1GP, is the premier international competition for Supermoto racing, first held in 2002.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224110000 +0200" stop="20261224112000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Special</title>
-    <desc lang="en">A breathtaking mountain panorama, one of the world's most beautiful roads, and about 300 enthu-siastic Can-Am riders. That is the Spyder Grossglockner Challenge! We are looking forward to three days full of action, adrenaline during E-Karting, weather caprices, and lots of positively crazy people.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224112000 +0200" stop="20261224120000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fim Sidecarcross World Championship 2026</title>
-    <desc lang="en">The FIM Sidecarcross World Championship is an international motocross racing series featuring sidecar motorcycles. In this championship, a rider and a passenger (the passenger often referred to as the passenger or monkey) work together to navigate challenging off-road tracks.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224122500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">4X4</title>
-    <desc lang="en">With 3.5 million units sold worldwide, the Mercedes Sprinter is one of the most popular commercial vehicles. Now in its third generation, it is more modern than ever. Thanks to numerous connectivity applications, it is intended to make fleet management easier.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224122500 +0200" stop="20261224125000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Dream Cars</title>
-    <desc lang="en">They are spectacular and environmentally friendly, the most extravagant and fastes E- and Hybridcars of the world: Whether it is a Tesla, McLaren P1, Ferrari LaFerrari or the Renovo Coupe.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224125000 +0200" stop="20261224131500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Go Green!</title>
-    <desc lang="en">Long distances and electric cars – they haven't exactly been friends so far. But that's about to change – for example, with this vehicle: The VW ID.7 Tourer offers 700 km of range in the Pro S version and plenty of space – the perfect companion for a road trip.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224131500 +0200" stop="20261224134000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fastzone 2026</title>
-    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224134000 +0200" stop="20261224143000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Dtm 2026</title>
-    <desc lang="en">The Deutsche Tourenwagen Masters (DTM) thrills with close GT3 racing, featuring top drivers and teams competing on iconic circuits across Germany and Europe. High-octane motorsport at its finest.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224143000 +0200" stop="20261224150000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fastzone 2026</title>
-    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224150000 +0200" stop="20261224152500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Perfect Ride</title>
-    <desc lang="en">These compact SUVs bring style to everyday life! The new T-Roc follows in the footsteps of its successful predecessor with a sleek new coupe-inspired design. We test it in Portugal and take an exclusive look inside the production process.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224152500 +0200" stop="20261224154500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Motorcycles</title>
-    <desc lang="en">Moto Morini Corsaro. A V2 lightning from Italy that shines a new light onto this honorable brand.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224154500 +0200" stop="20261224161000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Stunt Heroes</title>
-    <desc lang="en">The Stunt Heroes bring a quad bike to its limits. With a so-called stamp and a pressure of 100 bar the quad bike will learn to fly.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224161000 +0200" stop="20261224163500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Gearing Up 2026</title>
-    <desc lang="en">Gearing Up shows the world's most unique motorsport events covering cars, bikes and everything else.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224163500 +0200" stop="20261224165500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Go Green!</title>
-    <desc lang="en">Electric cars can’t be sporty? Oh yes they can – at least with the right boost. The Alpine A290 is meant to carry the brand’s racing DNA into the electric era. We’re checking whether that works and taking a look at the legendary rally history of the French manufacturer. And the VW ID.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224165500 +0200" stop="20261224172500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Supercars</title>
-    <desc lang="en">This is AMG's vision of an electric future: The Concept AMG GT XX delivers an unbelievable 1,360 horsepower and charges faster than you can say “range anxiety.” We were there for the spectacular world premiere.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224172500 +0200" stop="20261224180000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Motorstories</title>
-    <desc lang="en">Which is the American car of the 60s? Which is the symbol for the American art of car manufacturing? For many people it's either the Corvette or the Ford Mustang. During his search for these American dream cars of the 60s Tillmann Miritz makes a surprise discovery in Florida (Ford Mustang 1964).</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224180000 +0200" stop="20261224182500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">4X4</title>
-    <desc lang="en">All-wheel drive is only fun off-road? Not at all! And these two are the proof: The Subaru Forester takes off in its brand-new sixth generation. We’re checking out its qualities on and off the road and uncovering the secret of its success.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224182500 +0200" stop="20261224185000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Dream Cars</title>
-    <desc lang="en">Whether it's Jaguar, Rolls Royce or Bentley, whether it's Aston Martin or McLaren: DreamCars - Great Britain shows the most exciting, most beautiful and fastest dream cars from Great Britain.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224185000 +0200" stop="20261224191500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Go Green!</title>
-    <desc lang="en">Electric cars are taking over the world – but not everywhere. Europe is partly lagging behind this trend, which is why attractive vehicles are in high demand. Kia is launching the EV3, a new compact SUV. Additionally, the EV6 is getting an update. We're testing both in Portugal.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224191500 +0200" stop="20261224194500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Fastzone 2026</title>
-    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224194500 +0200" stop="20261224203500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Dtm 2026</title>
-    <desc lang="en">The Deutsche Tourenwagen Masters (DTM) thrills with close GT3 racing, featuring top drivers and teams competing on iconic circuits across Germany and Europe. High-octane motorsport at its finest.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224203500 +0200" stop="20261224210000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Car History</title>
-    <desc lang="en">In 1964 tractor factory owner Ferruccio Lamborghini decided to build the world's best sports cars in Sant’Agata Bolognese in the Northern Italy. It was a bold undertaking seeing that he founded his company just a few kilometers away from Ferrari.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224213000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Belcar Endurance Championship 2026</title>
-    <desc lang="en">The Belcar Endurance Championship is the top-tier national endurance racing championship in Belgium. The series is sanctioned by the Royal Automobile Club of Belgium and run by Circuit Zolder.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224213000 +0200" stop="20261224215500 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Racing Files</title>
-    <desc lang="en">From 1934 onwards Germany was the preeminent force in global motor-racing. The Silver Arrows, the name given to the two racing teams run by Mercedes-Benz and Auto Union, dominated grand prix racing throughout the 1930s, while setting and breaking land speed records across Europe and the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224215500 +0200" stop="20261224230000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Pikes Peak International Hillclimb 2026</title>
-    <desc lang="en">The legendary Pikes Peak International Hillclimb returns to the 156-turn, 12.42-mile mountain course known as The Race to the Clouds.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261224232000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Classic Races</title>
-    <desc lang="en">Tough, fierce battles and always exciting: In 1993 the 'German Touring Championship' was already in the year 1993 was considered one of the best touring-car-series in the world. With Alfa Romeo, a new manufacturer took part in the championship.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224232000 +0200" stop="20261225000000 +0200" channel="motorvision.1306.hispasat">
-    <title lang="en">Classic Ride</title>
-    <desc lang="en">Revisiting the past to portray the classic and veteran cars of decades gone by, meeting the personalities who wrote automotive history, sending very old cars running round very fast circuits.</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225002500 +0200" channel="motorvision.1306.hispasat">
     <title lang="en">4X4</title>
     <desc lang="en">'If you own a Jeep, we're everything that you'll need' - That's what the people at ORZ Vehicles pride themselves with. By selling and assembling accessories for Jeep, they make the American off-road dream come true for European customers.</desc>
@@ -1307,112 +1031,117 @@
     <desc lang="en">The FIM QuadCross World Championship (formerly EMX Quad European Championship) is the premier international competition for quad bike motocross.</desc>
     <poster/>
   </programme>
+  <programme start="20261226000000 +0200" stop="20261226003000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">4X4</title>
+    <desc lang="en">With 3.5 million units sold worldwide, the Mercedes Sprinter is one of the most popular commercial vehicles. Now in its third generation, it is more modern than ever. Thanks to numerous connectivity applications, it is intended to make fleet management easier.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226003000 +0200" stop="20261226005500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Dream Cars</title>
+    <desc lang="en">They are spectacular and environmentally friendly, the most extravagant and fastes E- and Hybridcars of the world: Whether it is a Tesla, McLaren P1, Ferrari LaFerrari or the Renovo Coupe.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226005500 +0200" stop="20261226011500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Go Green!</title>
+    <desc lang="en">Long distances and electric cars – they haven't exactly been friends so far. But that's about to change – for example, with this vehicle: The VW ID.7 Tourer offers 700 km of range in the Pro S version and plenty of space – the perfect companion for a road trip.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226011500 +0200" stop="20261226014500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Fastzone 2026</title>
+    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226014500 +0200" stop="20261226023500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Dtm 2026</title>
+    <desc lang="en">The Deutsche Tourenwagen Masters (DTM) thrills with close GT3 racing, featuring top drivers and teams competing on iconic circuits across Germany and Europe. High-octane motorsport at its finest.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226023500 +0200" stop="20261226030000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Fastzone 2026</title>
+    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226030000 +0200" stop="20261226032500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Perfect Ride</title>
+    <desc lang="en">These compact SUVs bring style to everyday life! The new T-Roc follows in the footsteps of its successful predecessor with a sleek new coupe-inspired design. We test it in Portugal and take an exclusive look inside the production process.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226032500 +0200" stop="20261226034500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Motorcycles</title>
+    <desc lang="en">Moto Morini Corsaro. A V2 lightning from Italy that shines a new light onto this honorable brand.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226034500 +0200" stop="20261226041000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Stunt Heroes</title>
+    <desc lang="en">The Stunt Heroes bring a quad bike to its limits. With a so-called stamp and a pressure of 100 bar the quad bike will learn to fly.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226041000 +0200" stop="20261226043500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Gearing Up 2026</title>
+    <desc lang="en">Gearing Up shows the world's most unique motorsport events covering cars, bikes and everything else.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226043500 +0200" stop="20261226050000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Go Green!</title>
+    <desc lang="en">Electric cars can’t be sporty? Oh yes they can – at least with the right boost. The Alpine A290 is meant to carry the brand’s racing DNA into the electric era. We’re checking whether that works and taking a look at the legendary rally history of the French manufacturer. And the VW ID.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226050000 +0200" stop="20261226053000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Supercars</title>
+    <desc lang="en">This is AMG's vision of an electric future: The Concept AMG GT XX delivers an unbelievable 1,360 horsepower and charges faster than you can say “range anxiety.” We were there for the spectacular world premiere.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226053000 +0200" stop="20261226060000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Motorstories</title>
+    <desc lang="en">Which is the American car of the 60s? Which is the symbol for the American art of car manufacturing? For many people it's either the Corvette or the Ford Mustang. During his search for these American dream cars of the 60s Tillmann Miritz makes a surprise discovery in Florida (Ford Mustang 1964).</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226062500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">4X4</title>
+    <desc lang="en">It doesn't get boring! Manufacturers of SUVs and off-road vehicles have never offered such a variety of powertrains. From a roaring V8 to quiet electric hum: The new Porsche Cayenne offers the right concept for every fan.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226062500 +0200" stop="20261226065000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Dream Cars</title>
+    <desc lang="en">They represent the American dream of wealth, excess, beauty and eternal youth: the American Beauties, the most extravagant and most spectacular American cars. With massive bonnets, lush chrome décor and large tailfins, they have been the epitome of exciting limousines since the 1950s.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226065000 +0200" stop="20261226072000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Go Green!</title>
+    <desc lang="en">Today's show is all about premium performance. Because these two powerhouses deliver exactly that – each in their own unique way – and with forward-thinking drivetrains.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226072000 +0200" stop="20261226074500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Fastzone 2026</title>
+    <desc lang="en">This show brings you the best mix of national and international powersports from around the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226074500 +0200" stop="20261226083500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Dtm 2026</title>
+    <desc lang="en">The Deutsche Tourenwagen Masters (DTM) thrills with close GT3 racing, featuring top drivers and teams competing on iconic circuits across Germany and Europe. High-octane motorsport at its finest.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226083500 +0200" stop="20261226090000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Uim Aquabike World Championship 2026</title>
+    <desc lang="en">Caution, danger of splashing! Since 1992, the Aquabike World Championship has been the most important racing series in the sport of jet skiing and one of the fastest competitions in water sports.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226090000 +0200" stop="20261226093000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Uim F1h2o World Powerboat Championship 2026</title>
+    <desc lang="en">The F1H20 World Powerboat Championship is the worlds' fastest boat racing championship with speeds up to 250 kp/h.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226093000 +0200" stop="20261226095500 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Nz Jetsprint Championship 2026</title>
+    <desc lang="en">Nz Jetsprint Championship 2026</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226095500 +0200" stop="20261226110000 +0200" channel="motorvision.1306.hispasat">
+    <title lang="en">Australian Boat Racing 2026</title>
+    <desc lang="en">Australian Circuit Boat Racing offers high-speed thrills on the water, where precision and speed decide intense races on demanding courses. Spectacular competitions captivate motorsport fans across Australia.</desc>
+    <poster/>
+  </programme>
   <!-- ═══ National Geographic Wild | hispasat 30.0w | 12398 H 27500 FEC auto SID 6041 (مشفرة) ═══ -->
-  <programme start="20261224074500 +0200" stop="20261224083000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Cecil: The Legacy of A King</title>
-    <desc lang="en">Hwange's lions are rumored to be some of the biggest wild lions on the planet. One magnificent beast was destined to become one of Africa's most famous animals. He was known as Cecil.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224083000 +0200" stop="20261224091500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Informação Não Disponibilizada Pelo Canal</title>
-    <desc lang="en">Informação Não Disponibilizada Pelo Canal</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224091500 +0200" stop="20261224100000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Zebras of the Serengeti</title>
-    <desc lang="en">The great migration of wildebeest and zebra across the plains of Africa is a spectacle to behold. But never before has it been told from the perspective of a mother zebra and her calf.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224100000 +0200" stop="20261224104500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Cecil: The Legacy of A King</title>
-    <desc lang="en">Hwange's lions are rumored to be some of the biggest wild lions on the planet. One magnificent beast was destined to become one of Africa's most famous animals. He was known as Cecil.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224104500 +0200" stop="20261224113000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Girl Power</title>
-    <desc lang="en">See life in the wild from her point of view: killer survival strategies, ultimate mating games and the wildest mothering. These girls don't just know the rules, they make them.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224113000 +0200" stop="20261224121500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Zebras of the Serengeti</title>
-    <desc lang="en">The great migration of wildebeest and zebra across the plains of Africa is a spectacle to behold. But never before has it been told from the perspective of a mother zebra and her calf.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224121500 +0200" stop="20261224130000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Amur Tiger: Secret Kingdom</title>
-    <desc lang="en">Using a combination of remote cameras, long lens and drone filming, and told across the seasons, the Secret Kingdom of the Amur Tiger takes you deep inside this remote kingdom to unveil long held secrets about these shy and elusive hunters; how th...</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224134500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Big Cat Planet</title>
-    <desc lang="en">Big cats may seem like the ultimate wildlife cliche, but they’re locked in a global battle for survival. Powerful and dangerous, they now clash with humans more than ever. This sweeping safari reveals their resilience and adaptability.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224134500 +0200" stop="20261224143500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Cecil: The Legacy of A King</title>
-    <desc lang="en">Hwange's lions are rumored to be some of the biggest wild lions on the planet. One magnificent beast was destined to become one of Africa's most famous animals. He was known as Cecil.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224143500 +0200" stop="20261224152000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Desert Lions: Surviving At Skeleton Coast</title>
-    <desc lang="en">In this true story, lion researcher Dr. Philip Stander follows three orphaned lion cubs from birth to adulthood as they navigate the complexity of survival in one of the world's most unforgiving environments, Namibia’s deadly Skeleton Coast.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224152000 +0200" stop="20261224160000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Eternal Enemies: Lions And Hyenas (Revealed)</title>
-    <desc lang="en">National Geographic goes to Botswana to examine the struggle for survival between lions and hyenas.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224160000 +0200" stop="20261224164500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Eye Of The Leopard (Revealed)</title>
-    <desc lang="en">National Geographic filmmakers Dereck and Beverly Joubert set out to create a film on leopards but never imagined they would be seduced by a small, eight-day-old cub named Legadema.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224164500 +0200" stop="20261224173000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Girl Power</title>
-    <desc lang="en">See life in the wild from her point of view: killer survival strategies, ultimate mating games and the wildest mothering. These girls don't just know the rules, they make them.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224173000 +0200" stop="20261224181500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">The Incredible Dr. Pol</title>
-    <desc lang="en">Pol Veterinary Services takes on another exciting season of breeding, births, and babies! From a mini chiweenie with mega pups to a cat joining the tripod club to a cow’s rare birth defect; the team at PVS does it all.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224181500 +0200" stop="20261224190000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">The Incredible Dr. Pol</title>
-    <desc lang="en">It’s the dog days of winter and the pups keep piling into the clinic. Busted legs, bulbous cysts, and overgrown nails fill the docs’ doggy docket. Dr. Pol faces a family of farm animals, an evasive Angus, and a fearsome Chihuahua.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224194500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Winter's Hidden Wonders</title>
-    <desc lang="en">Winter in Europe sees temperatures plummet to minus 40 degrees; wildlife pushed to the extreme. Animals here have little choice but to adapt or die.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224194500 +0200" stop="20261224203000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Winter's Hidden Wonders</title>
-    <desc lang="en">The harsh elements of the Americas' winter push animals to their limits. Only the toughest and most resourceful survive.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224203000 +0200" stop="20261224211500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Girl Power</title>
-    <desc lang="en">See life in the wild from her point of view: killer survival strategies, ultimate mating games and the wildest mothering. These girls don't just know the rules, they make them.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224211500 +0200" stop="20261224220000 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">Winter's Hidden Wonders</title>
-    <desc lang="en">Winter in Europe sees temperatures plummet to minus 40 degrees; wildlife pushed to the extreme. Animals here have little choice but to adapt or die.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224224500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">The Incredible Dr. Pol</title>
-    <desc lang="en">Pol Veterinary Services takes on another exciting season of breeding, births, and babies! From a mini chiweenie with mega pups to a cat joining the tripod club to a cow’s rare birth defect; the team at PVS does it all.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224224500 +0200" stop="20261224232500 +0200" channel="nationalgeographicwild.6041.hispasat">
-    <title lang="en">The Incredible Dr. Pol</title>
-    <desc lang="en">It’s the dog days of winter and the pups keep piling into the clinic. Busted legs, bulbous cysts, and overgrown nails fill the docs’ doggy docket. Dr. Pol faces a family of farm animals, an evasive Angus, and a fearsome Chihuahua.</desc>
-    <poster/>
-  </programme>
   <programme start="20261224232500 +0200" stop="20261225001000 +0200" channel="nationalgeographicwild.6041.hispasat">
     <title lang="en">Desert Lions: Surviving At Skeleton Coast</title>
     <desc lang="en">In this true story, lion researcher Dr. Philip Stander follows three orphaned lion cubs from birth to adulthood as they navigate the complexity of survival in one of the world's most unforgiving environments, Namibia’s deadly Skeleton Coast.</desc>
@@ -1583,337 +1312,86 @@
     <desc lang="en">Tigers cool off in it, fight over it and lie in wait for prey on its edges. Elephants, rhinos and buffalo guzzle it, submerge in it, depend on it.</desc>
     <poster/>
   </programme>
+  <programme start="20261226001000 +0200" stop="20261226005500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Belgium's Wild Treasures</title>
+    <desc lang="en">Beyond Belgium's bustling cities, an extraordinary wild world unfolds. Spring stirs the wetlands as brilliant blue frogs compete for mates and watchful sticklebacks defend their young.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226005500 +0200" stop="20261226014000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Asia's Wild Secrets</title>
+    <desc lang="en">From Sri Lanka to Indonesia and Japan, Asia's wild islands teem with some of the world's wildest creatures. Some arrived by sea, others crossed land bridges when sea levels were lower.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226014000 +0200" stop="20261226022500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Set sail for Australia's extraordinary islands and meet a fascinating cast of baby animals.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226022500 +0200" stop="20261226031000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Journey deep into the Australian bush and discover a remarkable world of baby animals growing up beyond the cities and coastline.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226031000 +0200" stop="20261226035500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Australia's rivers, wetlands, lakes and floodplains provide the perfect nursery for an extraordinary collection of young wildlife. Meet a diverse group of animal youngsters as they take their first steps, swim and dive into the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226035500 +0200" stop="20261226044000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Set sail for Australia's extraordinary islands and meet a fascinating cast of baby animals.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226044000 +0200" stop="20261226053000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Asia's Wild Secrets</title>
+    <desc lang="en">From Sri Lanka to Indonesia and Japan, Asia's wild islands teem with some of the world's wildest creatures. Some arrived by sea, others crossed land bridges when sea levels were lower.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226053000 +0200" stop="20261226061500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Journey deep into the Australian bush and discover a remarkable world of baby animals growing up beyond the cities and coastline.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226061500 +0200" stop="20261226070000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Baby Animals Down Under</title>
+    <desc lang="en">Australia's rivers, wetlands, lakes and floodplains provide the perfect nursery for an extraordinary collection of young wildlife. Meet a diverse group of animal youngsters as they take their first steps, swim and dive into the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226072000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Built to Survive</title>
+    <desc lang="en">Indigenous educator Phil Breslin leaves the Australian mainland to discover which of the island-dwelling animals is truly built to survive. First up, he meets the enigmatic green turtle on the Wellesley Islands.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226072000 +0200" stop="20261226074500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Built to Survive</title>
+    <desc lang="en">Indigenous educator Phil Breslin dares into the Australian savannah to find the species most built to survive. First is Australia’s largest bird of prey, the majestic but intimidating wedge-tailed eagle.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226074500 +0200" stop="20261226083000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Kingdom of The White Wolf</title>
+    <desc lang="en">As Winter approaches, the pack is running out of food and needs a fresh kill. White Scarf leads the pack in a successful hunt of a muskox calf, and ensures that the pups eat first.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226083000 +0200" stop="20261226091500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Kingdom of The White Wolf</title>
+    <desc lang="en">As Winter approaches, the pack is running out of food and needs a fresh kill. White Scarf leads the pack in a successful hunt of a muskox calf, and ensures that the pups eat first.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226091500 +0200" stop="20261226100000 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Seen on Safari</title>
+    <desc lang="en">Safari action is unpredictable, unexpected and utterly raw. A lion captures birds midair, a baboon steals a leopard cub, a hyena plays tug-of-war with a crocodile, and a terrapin chases a lion away from his waterhole.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226104500 +0200" channel="nationalgeographicwild.6041.hispasat">
+    <title lang="en">Muskox: Survival in the Arctic</title>
+    <desc lang="en">In Arctic tundra, one of the harshest environments on Earth, a herd of musk oxen endures a world shaped by cold, hunger and constant threat.</desc>
+    <poster/>
+  </programme>
   <!-- ═══ NHK World Japan | hispasat 30.0w | 12437 H 27499 FEC auto SID 6057 (مشفرة) ═══ -->
-  <programme start="20261224075500 +0200" stop="20261224080000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Japan's longest-loved noodle dish, udon. Savor its undeniable appeal through local favorites and cutting-edge creations!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224080000 +0200" stop="20261224081500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224081500 +0200" stop="20261224083000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Somewhere Street A Short Stroll</title>
-    <desc lang="en">A 15-minute spin-off of the Somewhere Street series, A Short Stroll explores cities through traveler's eyes. Today, we visit Krakow.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224083000 +0200" stop="20261224090000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Core Kyoto</title>
-    <desc lang="en">While the grand Shinto shrine, Fushimi Inari Taisha, may be renown the world over, it is Fushimi's water that takes center stage in history, daily life, cuisine, sake, festivals, and tourism.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224090000 +0200" stop="20261224091500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224091500 +0200" stop="20261224093000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Biz Stream Winter 2026 Special Edition</title>
-    <desc lang="en">Air to Oysters-Decentralizing Water: From drinking water to sewage disposal, discover how new tech is enabling off-grid water solutions.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224093000 +0200" stop="20261224100000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japanology Plus</title>
-    <desc lang="en">Fresh insights into Japan. Stories behind Japanese life and culture through the eyes of Peter Barakan, a 45-year resident and watcher of Japan.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224100000 +0200" stop="20261224101500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224101500 +0200" stop="20261224103000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Cycle Around Japan: Landscapes From The Saddle</title>
-    <desc lang="en">A series showcasing the stunning landscapes featured in Cycle Around Japan. This time: the varied, beautiful scenery of Nagasaki. Discover the Goto Islands, and their history of hidden Christians.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224103000 +0200" stop="20261224110000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Backstage Japan</title>
-    <desc lang="en">Discover how a vast research facility in western Japan works and how its advanced technology helps unravel the mysteries of the universe and solves everyday problems.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224110000 +0200" stop="20261224111500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224111500 +0200" stop="20261224112500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Matsuri: The Heartbeat Of Japan</title>
-    <desc lang="en">A week into the new year, giant torches are lit in a shrine precinct. The shadows they create enable a demon-oni-to go to a river and cleanse people of troubles. This is Oniyo: the night of the oni.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224112500 +0200" stop="20261224113000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">One In Every Japanese</title>
-    <desc lang="en">1 in 2 don't drink in Japan, where intense social drinking is normal. Through interviews of drinkers and non-drinkers we hear both sides, including a couple who went sober and opened a no-alcohol bar.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224113000 +0200" stop="20261224120000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Trails To Oishii Tokyo</title>
-    <desc lang="en">Nameko are small mushrooms known for their slippery coating. Learn about indoor and natural log cultivation, then visit a mushroom-focused French restaurant in Tokyo.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224121500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224121500 +0200" stop="20261224123000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Join our explorers as they pursue the cinematic beauty of Japan. Kyle Card hikes the newly designated long trail around majestic Mt. Fuji and discovers its secrets.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224123000 +0200" stop="20261224125500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">The Business Keyhole</title>
-    <desc lang="en">At lunchtime, the Japanese want cheap, tasty and healthy! Are they asking for too much? It turns out many lunch service businesses are catering to all those whims. Join us to find out their secrets!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224125500 +0200" stop="20261224130000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Japan's longest-loved noodle dish, udon. Savor its undeniable appeal through local favorites and cutting-edge creations!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224130000 +0200" stop="20261224131500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224131500 +0200" stop="20261224132800 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Century Signboards</title>
-    <desc lang="en">Edo Kiriko cut glass techniques, passed from artisan to artisan for over 100 years. More women who now pursue the craft create popular new designs.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224132800 +0200" stop="20261224134300 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Direct Talk</title>
-    <desc lang="en">Direct and in-depth. Interviews exploring the minds and motivations of the leaders, visionaries, artists and entrepreneurs who are changing our world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224134300 +0200" stop="20261224134800 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">On The Wings</title>
-    <desc lang="en">Hop on a plane and view Japan from the sky! It's nearly the apex of summer, and we're heading to the nature rich Amami Oshima Island, which recently became a UNESCO World Natural Heritage site.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224134800 +0200" stop="20261224135500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">National Parks Of Japan</title>
-    <desc lang="en">Akan-Mashu National Park is home to Lake Akan, Lake Kussharo, and Lake Mashu. It provides unique winter sights and the opportunity to experience the indigenous Ainu culture.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224135500 +0200" stop="20261224140000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Ukiyoe Edo-Life</title>
-    <desc lang="en">Caught in an evening shower, Edo townspeople scramble across a bridge in search of shelter. On the river beyond, a lone figure steers his boat, unfazed by the rain. What is his destination?</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224140000 +0200" stop="20261224141500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224141500 +0200" stop="20261224143000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Biz Stream Winter 2026 Special Edition</title>
-    <desc lang="en">Air to Oysters-Decentralizing Water: From drinking water to sewage disposal, discover how new tech is enabling off-grid water solutions.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224143000 +0200" stop="20261224150000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Core Kyoto</title>
-    <desc lang="en">While the grand Shinto shrine, Fushimi Inari Taisha, may be renown the world over, it is Fushimi's water that takes center stage in history, daily life, cuisine, sake, festivals, and tourism.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224150000 +0200" stop="20261224151500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224151500 +0200" stop="20261224153000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Somewhere Street A Short Stroll</title>
-    <desc lang="en">A 15-minute spin-off of the Somewhere Street series, A Short Stroll explores cities through traveler's eyes. Today, we visit Krakow.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224153000 +0200" stop="20261224160000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japanology Plus</title>
-    <desc lang="en">Fresh insights into Japan. Stories behind Japanese life and culture through the eyes of Peter Barakan, a 45-year resident and watcher of Japan.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224160000 +0200" stop="20261224161500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224161500 +0200" stop="20261224163000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Cycle Around Japan: Landscapes From The Saddle</title>
-    <desc lang="en">A series showcasing the stunning landscapes featured in Cycle Around Japan. This time: the varied, beautiful scenery of Nagasaki. Discover the Goto Islands, and their history of hidden Christians.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224163000 +0200" stop="20261224170000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Despite a declining local population, Hitachinaka Seaside Railway's ridership is on the rise, with a line extension now in the works. See the reforms and community-driven initiatives behind its rise.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224170000 +0200" stop="20261224171500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224171500 +0200" stop="20261224172500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Matsuri: The Heartbeat Of Japan</title>
-    <desc lang="en">A week into the new year, giant torches are lit in a shrine precinct. The shadows they create enable a demon-oni-to go to a river and cleanse people of troubles. This is Oniyo: the night of the oni.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224172500 +0200" stop="20261224173000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">One In Every Japanese</title>
-    <desc lang="en">1 in 2 don't drink in Japan, where intense social drinking is normal. Through interviews of drinkers and non-drinkers we hear both sides, including a couple who went sober and opened a no-alcohol bar.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224173000 +0200" stop="20261224175500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">The Business Keyhole</title>
-    <desc lang="en">At lunchtime, the Japanese want cheap, tasty and healthy! Are they asking for too much? It turns out many lunch service businesses are catering to all those whims. Join us to find out their secrets!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224175500 +0200" stop="20261224180000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Japan's longest-loved noodle dish, udon. Savor its undeniable appeal through local favorites and cutting-edge creations!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224180000 +0200" stop="20261224181500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224181500 +0200" stop="20261224183000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Join our explorers as they pursue the cinematic beauty of Japan. Kyle Card hikes the newly designated long trail around majestic Mt. Fuji and discovers its secrets.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224183000 +0200" stop="20261224190000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Backstage Japan</title>
-    <desc lang="en">Discover how a vast research facility in western Japan works and how its advanced technology helps unravel the mysteries of the universe and solves everyday problems.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224191500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224191500 +0200" stop="20261224192500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Century Signboards</title>
-    <desc lang="en">Edo Kiriko cut glass techniques, passed from artisan to artisan for over 100 years. More women who now pursue the craft create popular new designs.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224192500 +0200" stop="20261224193000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan From Above</title>
-    <desc lang="en">This program takes you on an aerial journey across 21st century Japan. Enjoy the bird's-eye view of unique landscapes as well as intimate portraits of the people who inhabit the archipelago.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224193000 +0200" stop="20261224200000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Core Kyoto</title>
-    <desc lang="en">While the grand Shinto shrine, Fushimi Inari Taisha, may be renown the world over, it is Fushimi's water that takes center stage in history, daily life, cuisine, sake, festivals, and tourism.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224200000 +0200" stop="20261224201500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224201500 +0200" stop="20261224202800 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Biz Stream Winter 2026 Special Edition</title>
-    <desc lang="en">Air to Oysters-Decentralizing Water: From drinking water to sewage disposal, discover how new tech is enabling off-grid water solutions.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224202800 +0200" stop="20261224204300 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Direct Talk</title>
-    <desc lang="en">Direct and in-depth. Interviews exploring the minds and motivations of the leaders, visionaries, artists and entrepreneurs who are changing our world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224204300 +0200" stop="20261224204800 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">On The Wings</title>
-    <desc lang="en">Hop on from Narita, the air gateway to Japan. Flying above the active volcanoes, breathtaking window views await!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224204800 +0200" stop="20261224205500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">National Parks Of Japan</title>
-    <desc lang="en">Keramashoto National Park offers pristine waters that support a diverse ecosystem. It's also home to people who proactively carry out conservation activities and proudly carry on a distinct culture.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224205500 +0200" stop="20261224210000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Ukiyoe Edo-Life</title>
-    <desc lang="en">On those hot, humid summer nights, nothing can get in the way of sleep like mosquitoes on the hunt. We learn about the tools the Edo townspeople had at their disposal to fight the pesky insects.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224212700 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life. Intimate portraits of people from around Japan, each leading diverse lives while enriching lives of others.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224212700 +0200" stop="20261224213000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Easy Japanese</title>
-    <desc lang="en">#1 Where is Haru-san House? / Learn how to ask about locations. If you want to know where something is, simply put wa doko desu ka after its name.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224213000 +0200" stop="20261224220000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japanology Plus</title>
-    <desc lang="en">Fresh insights into Japan. Stories behind Japanese life and culture through the eyes of Peter Barakan, a 45-year resident and watcher of Japan.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224221500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224221500 +0200" stop="20261224222500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Matsuri: The Heartbeat Of Japan</title>
-    <desc lang="en">A week into the new year, giant torches are lit in a shrine precinct. The shadows they create enable a demon-oni-to go to a river and cleanse people of troubles. This is Oniyo: the night of the oni.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224222500 +0200" stop="20261224223000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">One In Every Japanese</title>
-    <desc lang="en">1 in 2 don't drink in Japan, where intense social drinking is normal. Through interviews of drinkers and non-drinkers we hear both sides, including a couple who went sober and opened a no-alcohol bar.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224223000 +0200" stop="20261224230000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Despite a declining local population, Hitachinaka Seaside Railway's ridership is on the rise, with a line extension now in the works. See the reforms and community-driven initiatives behind its rise.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261224231500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Newsline</title>
-    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224231500 +0200" stop="20261224233000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Join our explorers as they pursue the cinematic beauty of Japan. Kyle Card hikes the newly designated long trail around majestic Mt. Fuji and discovers its secrets.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224233000 +0200" stop="20261224235500 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">The Business Keyhole</title>
-    <desc lang="en">At lunchtime, the Japanese want cheap, tasty and healthy! Are they asking for too much? It turns out many lunch service businesses are catering to all those whims. Join us to find out their secrets!</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224235500 +0200" stop="20261225000000 +0200" channel="nhkworldjapan.6057.hispasat">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Japan's longest-loved noodle dish, udon. Savor its undeniable appeal through local favorites and cutting-edge creations!</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225001500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225001500 +0200" stop="20261225003000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -1928,8 +1406,7 @@
   <programme start="20261225010000 +0200" stop="20261225011500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225011500 +0200" stop="20261225013000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Somewhere Street A Short Stroll</title>
@@ -1944,8 +1421,7 @@
   <programme start="20261225020000 +0200" stop="20261225021500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225021500 +0200" stop="20261225023000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -1960,8 +1436,7 @@
   <programme start="20261225030000 +0200" stop="20261225031500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225031500 +0200" stop="20261225033000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cycle Around Japan: Landscapes From The Saddle</title>
@@ -1976,8 +1451,7 @@
   <programme start="20261225040000 +0200" stop="20261225041500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225041500 +0200" stop="20261225042500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Matsuri: The Heartbeat Of Japan</title>
@@ -2002,8 +1476,7 @@
   <programme start="20261225050000 +0200" stop="20261225051500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225051500 +0200" stop="20261225053000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -2018,8 +1491,7 @@
   <programme start="20261225060000 +0200" stop="20261225061500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225061500 +0200" stop="20261225063000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -2034,8 +1506,7 @@
   <programme start="20261225070000 +0200" stop="20261225071500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225071500 +0200" stop="20261225073000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cinematic Journey</title>
@@ -2050,8 +1521,7 @@
   <programme start="20261225080000 +0200" stop="20261225081500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225081500 +0200" stop="20261225083000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Somewhere Street A Short Stroll</title>
@@ -2066,8 +1536,7 @@
   <programme start="20261225090000 +0200" stop="20261225091500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225091500 +0200" stop="20261225093000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -2087,8 +1556,7 @@
   <programme start="20261225100000 +0200" stop="20261225101500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225101500 +0200" stop="20261225103000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cycle Around Japan: Landscapes From The Saddle</title>
@@ -2103,8 +1571,7 @@
   <programme start="20261225110000 +0200" stop="20261225111500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225111500 +0200" stop="20261225112500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Matsuri: The Heartbeat Of Japan</title>
@@ -2124,8 +1591,7 @@
   <programme start="20261225120000 +0200" stop="20261225121500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225121500 +0200" stop="20261225123000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cinematic Journey</title>
@@ -2140,8 +1606,7 @@
   <programme start="20261225130000 +0200" stop="20261225131500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225131500 +0200" stop="20261225132800 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Century Signboards</title>
@@ -2166,8 +1631,7 @@
   <programme start="20261225140000 +0200" stop="20261225141500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225141500 +0200" stop="20261225143000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -2182,8 +1646,7 @@
   <programme start="20261225150000 +0200" stop="20261225151500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225151500 +0200" stop="20261225153000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Somewhere Street A Short Stroll</title>
@@ -2203,8 +1666,7 @@
   <programme start="20261225160000 +0200" stop="20261225161500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225161500 +0200" stop="20261225163000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cycle Around Japan: Landscapes From The Saddle</title>
@@ -2219,8 +1681,7 @@
   <programme start="20261225170000 +0200" stop="20261225171500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225171500 +0200" stop="20261225172500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Matsuri: The Heartbeat Of Japan</title>
@@ -2240,8 +1701,7 @@
   <programme start="20261225180000 +0200" stop="20261225181500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225181500 +0200" stop="20261225183000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cinematic Journey</title>
@@ -2256,8 +1716,7 @@
   <programme start="20261225190000 +0200" stop="20261225191500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225191500 +0200" stop="20261225192500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Century Signboards</title>
@@ -2277,8 +1736,7 @@
   <programme start="20261225200000 +0200" stop="20261225201500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225201500 +0200" stop="20261225202800 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Biz Stream Winter 2026 Special Edition</title>
@@ -2318,8 +1776,7 @@
   <programme start="20261225220000 +0200" stop="20261225221000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225221000 +0200" stop="20261225222000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Matsuri: The Heartbeat Of Japan</title>
@@ -2339,8 +1796,7 @@
   <programme start="20261225230000 +0200" stop="20261225231000 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Newsline</title>
     <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMjc5NGY3ZmItNzE1NC00MDZmLTk5MWYtYTJhNmYzMTQ0YmM4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225231000 +0200" stop="20261225232500 +0200" channel="nhkworldjapan.6057.hispasat">
     <title lang="en">Cinematic Journey</title>
@@ -2357,53 +1813,167 @@
     <desc lang="en">Yonaguni is a small Japanese island near Taiwan. Amid growing tensions with China, its only medical clinic struggles to survive. We follow the director's tireless fight to defend this bastion of life.</desc>
     <poster/>
   </programme>
+  <programme start="20261226000000 +0200" stop="20261226001000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226001000 +0200" stop="20261226002300 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Biz Stream Winter 2026 Special Edition</title>
+    <desc lang="en">Visionary Eye Tech: This episode features technology that turns smartphones into professional-grade eye exam equipment and vision-enhancing glasses designed for people with visual impairments.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226002300 +0200" stop="20261226003000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Hit The Road 5Minutes</title>
+    <desc lang="en">To truly enjoy Gunma, travel by car is key. We start from Takasaki, where the bullet train stops, and make our way to Kusatsu hot springs, with world Heritage sites and local food along the way.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226003000 +0200" stop="20261226010000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Asia Insight</title>
+    <desc lang="en">In the earthquake-prone Philippines, old public housing is being demolished. We visit a large-scale complex with over 4,000 residents to hear firsthand how they're facing this uncertain future.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226010000 +0200" stop="20261226011000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226011000 +0200" stop="20261226011500 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Chatroom Japan</title>
+    <desc lang="en">Imagine being called an outsider in the country where you were born. Chuk Besher knows what that's like. It made him ask questions about identity and diversity.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226011500 +0200" stop="20261226013000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Japan's Top Inventions</title>
+    <desc lang="en">The fascinating stories and secrets hidden behind the creation of Japan's most loved and intriguing inventions.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226013000 +0200" stop="20261226020000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Grand Sumo Review</title>
+    <desc lang="en">NHK WORLD-JAPAN presents GRAND SUMO Review, looking back at an action-packed 2026 season. Who was the year's most outstanding wrestler? And who will be at the center of the championship race in 2027?</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226020000 +0200" stop="20261226021000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226021000 +0200" stop="20261226030000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Documentary 360</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226030000 +0200" stop="20261226031000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226031000 +0200" stop="20261226040000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">J-Flicks</title>
+    <desc lang="en">A look at Yamazaki Takashi's kaiju hit Godzilla Minus Zero, featured at one of Japan's major cinematic events -the Tokyo International Film Festival- as well as Mizoguchi Kenji's classic A Geisha.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226040000 +0200" stop="20261226041000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226041000 +0200" stop="20261226045500 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">The Professionals</title>
+    <desc lang="en">A local supermarket has won grand prize four years in a row in a major deli dish competition. We follow the deli dish maker who sparked this success. Behind her smile is a past driven to desperation.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226045500 +0200" stop="20261226050000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">One In Every Japanese</title>
+    <desc lang="en">In Japan, one in 25 men now wear makeup daily. This episode follows a web designer in his 30s whose makeup journey began from wanting to hide skin damage, but led to deeper personal changes.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226050000 +0200" stop="20261226051000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226051000 +0200" stop="20261226054000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Design X Stories</title>
+    <desc lang="en">Today's theme: Tiny Living. A tiny home, but a richer life. Visit an exhibition on an early proponent of Tiny Living, and an architect in his own small home. Discover the charm of this lifestyle.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226054000 +0200" stop="20261226055000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">The New Adventures Of Rockie And Her Friends</title>
+    <desc lang="en">Puppet action show for children. In a distant post-human future where surviving creatures have formed a community, new-breed dinosaur girl Rockie sets out on hilarious adventures with her schoolmates.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226055000 +0200" stop="20261226060000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Take Tech</title>
+    <desc lang="en">A program for upper primary to lower secondary school children to explore the everyday technologies all around them. Each episode takes a piece of familiar tech to find out what it does and how.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226061000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226061000 +0200" stop="20261226064000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Samurai Armor Truth</title>
+    <desc lang="en">Samurai Armor Truth</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226064000 +0200" stop="20261226070000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">My Street Piano</title>
+    <desc lang="en">In Sendai, Tohoku's largest city, a piano sits along a tree-lined avenue for a jazz festival, where passersby stop to play from the hear.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226070000 +0200" stop="20261226071000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226071000 +0200" stop="20261226072500 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Bosai: Science That Can Save Your Life</title>
+    <desc lang="en">Japan's snow is a big draw for tourists, but snow and ice can also pose dangers to drivers. We'll look at some Japanese technology being developed to prevent whiteouts and accidents on slippery roads.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226072500 +0200" stop="20261226073000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Design Museum Japan</title>
+    <desc lang="en">Yamagata / Nakui Naoko (book designer)Thread for traditional shina fabric takes a year to make. Ultrafine mohair is also made here, with a 60-year-old device. Nakui admires the hunt for improvement.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Kabuki Kool</title>
+    <desc lang="en">The program dives into the world of Kabuki, exploring shows selected based on modern themes and features Kabuki's creative staging and highlights.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226081000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226081000 +0200" stop="20261226090000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Documentary 360</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226090000 +0200" stop="20261226091000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226091000 +0200" stop="20261226100000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">J-Flicks</title>
+    <desc lang="en">A look at Yamazaki Takashi's kaiju hit Godzilla Minus Zero, featured at one of Japan's major cinematic events -the Tokyo International Film Festival- as well as Mizoguchi Kenji's classic A Geisha.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226101000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Newsline</title>
+    <desc lang="en">NHK WORLD-JAPAN's flagship hourly news program delivers the latest world news, business and weather, with a focus on Japan and the rest of Asia.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226101000 +0200" stop="20261226104000 +0200" channel="nhkworldjapan.6057.hispasat">
+    <title lang="en">Samurai Armor Truth</title>
+    <desc lang="en">Samurai Armor Truth</desc>
+    <poster/>
+  </programme>
   <!-- ═══ Sky News | hispasat 30.0w | 12475 H 27499 FEC auto SID 243 (مشفرة) ═══ -->
-  <programme start="20261224020000 +0200" stop="20261224080000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
-  </programme>
-  <programme start="20261224080000 +0200" stop="20261224090000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224090000 +0200" stop="20261224120000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Mornings With Ridge And Frost</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224150000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Sky News Today With Gareth Barlow</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224150000 +0200" stop="20261224190000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Sky News Today With Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224210000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">Join Mark Austin for a comprehensive take on the big stories of the day, with reports and analysis from Sky News correspondents around the world.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224220000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">The Cathy Newman Show</title>
-    <desc lang="en">Cathy Newman presents the day's biggest stories, including news-making interviews, debate and straight-talking analysis from Westminster and beyond.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224230000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">Uk Tonight With Sarah-Jane Mee</title>
-    <desc lang="en">Sarah-Jane Mee has all the latest news from across the UK.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261225000000 +0200" channel="skynews.243.hispasat">
-    <title lang="en">The World With Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225020000 +0200" channel="skynews.243.hispasat">
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
@@ -2412,8 +1982,7 @@
   <programme start="20261225020000 +0200" stop="20261225080000 +0200" channel="skynews.243.hispasat">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225080000 +0200" stop="20261225120000 +0200" channel="skynews.243.hispasat">
     <title lang="en">Mornings With Jones And Melbourne</title>
@@ -2438,61 +2007,24 @@
   <programme start="20261225210000 +0200" stop="20261226000000 +0200" channel="skynews.243.hispasat">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
-    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
+    <poster/>
+  </programme>
+  <programme start="20261226000000 +0200" stop="20261226020000 +0200" channel="skynews.243.hispasat">
+    <title lang="en">The Wrap With Gillian Joseph</title>
+    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226020000 +0200" stop="20261226080000 +0200" channel="skynews.243.hispasat">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226120000 +0200" channel="skynews.243.hispasat">
+    <title lang="en">Mornings With Jones And Melbourne</title>
+    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
+    <poster/>
   </programme>
   <!-- ═══ Trace Urban | hispasat 30.0w | 12398 H 27500 FEC auto SID 6042 (مشفرة) ═══ -->
-  <programme start="20261224060000 +0200" stop="20261224120000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Urban Vibes</title>
-    <desc lang="en">All the 'original' Urban hits.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224120000 +0200" stop="20261224180000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Hits Non Stop</title>
-    <desc lang="en">Hits Non Stop : um concentrado dos melhores títulos .</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224180000 +0200" stop="20261224184500 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Urban Hit 10</title>
-    <desc lang="en">Here at Trace Urban, we love RAndB and Hip-Hop! Each week your favourite artists bring out the freshest tracks for you to get your groove on! Counting down the best tunes of the week is Urban Hit 10, don’t miss out.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224184500 +0200" stop="20261224190000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Hits Non Stop</title>
-    <desc lang="en">Hits Non Stop : um concentrado dos melhores títulos .</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224190000 +0200" stop="20261224200000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Focus</title>
-    <desc lang="en">Focus is the show you don't want to miss! From love songs to club bangers, TRACE Urban dedicates 60 minutes to your favorite artist's greatest Hits.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTUwODg2OTA4OF5BMl5BanBnXkFtZTgwOTE5MTE4MzE@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMTUwODg2OTA4OF5BMl5BanBnXkFtZTgwOTE5MTE4MzE@._V1_QL75_UX400_.jpg</poster>
-  </programme>
-  <programme start="20261224200000 +0200" stop="20261224204500 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Top 10 Pop</title>
-    <desc lang="en">The tracks that make you want to get up and dance, the tunes that make you revisit your favourite memories, the songs that make you fall in love... Top 10 Pop has it all. Join TRACE Urban as we countdown the best of this week Pop videos.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224204500 +0200" stop="20261224210000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Hits Non Stop</title>
-    <desc lang="en">Hits Non Stop : um concentrado dos melhores títulos .</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224210000 +0200" stop="20261224220000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Hits Non Stop</title>
-    <desc lang="en">Hits Non Stop : um concentrado dos melhores títulos .</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224220000 +0200" stop="20261224230000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">Stream It</title>
-    <desc lang="en">The top 10 tracks downloaded and streamed worldwide this week.</desc>
-    <poster/>
-  </programme>
-  <programme start="20261224230000 +0200" stop="20261225000000 +0200" channel="traceurban.6042.hispasat">
-    <title lang="en">TOP New</title>
-    <desc lang="en">The only 100% brand new video show with the freshest videos.</desc>
-    <poster/>
-  </programme>
   <programme start="20261225000000 +0200" stop="20261225060000 +0200" channel="traceurban.6042.hispasat">
     <title lang="en">Sounds Of Trace</title>
     <desc lang="en">The music never stops on TRACE Urban ! Sounds of Trace is here to make you enjoy the hottest global hits.</desc>
@@ -2521,8 +2053,7 @@
   <programme start="20261225190000 +0200" stop="20261225200000 +0200" channel="traceurban.6042.hispasat">
     <title lang="en">Focus</title>
     <desc lang="en">Focus is the show you don't want to miss! From love songs to club bangers, TRACE Urban dedicates 60 minutes to your favorite artist's greatest Hits.</desc>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTUwODg2OTA4OF5BMl5BanBnXkFtZTgwOTE5MTE4MzE@._V1_QL75_UX400_.jpg"/>
-    <poster>https://m.media-amazon.com/images/M/MV5BMTUwODg2OTA4OF5BMl5BanBnXkFtZTgwOTE5MTE4MzE@._V1_QL75_UX400_.jpg</poster>
+    <poster/>
   </programme>
   <programme start="20261225200000 +0200" stop="20261225204500 +0200" channel="traceurban.6042.hispasat">
     <title lang="en">Top 10 Club</title>
@@ -2547,6 +2078,21 @@
   <programme start="20261225230000 +0200" stop="20261226000000 +0200" channel="traceurban.6042.hispasat">
     <title lang="en">TOP New</title>
     <desc lang="en">The only 100% brand new video show with the freshest videos.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226000000 +0200" stop="20261226060000 +0200" channel="traceurban.6042.hispasat">
+    <title lang="en">Sounds Of Trace</title>
+    <desc lang="en">The music never stops on TRACE Urban ! Sounds of Trace is here to make you enjoy the hottest global hits.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226060000 +0200" stop="20261226100000 +0200" channel="traceurban.6042.hispasat">
+    <title lang="en">Week-End Vibes</title>
+    <desc lang="en">The perfect playlist to chill on the week-ends.</desc>
+    <poster/>
+  </programme>
+  <programme start="20261226100000 +0200" stop="20261226114500 +0200" channel="traceurban.6042.hispasat">
+    <title lang="en">Urban Hit 30</title>
+    <desc lang="en">Here at Trace Urban, we love RAndB and Hip-Hop! Each week your favourite artists bring out the freshest tracks for you to get your groove on! Counting down the best tunes of the week is Urban Hit 30, don’t miss out.</desc>
     <poster/>
   </programme>
 </tv>
