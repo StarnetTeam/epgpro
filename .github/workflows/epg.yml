@@ -13,6 +13,10 @@ on:
         description: "جلب البوسترات"
         type: boolean
         default: true
+      refresh:
+        description: "إعادة جلب كل الأيام من جديد"
+        type: boolean
+        default: false
   push:
     paths: ["channels.chl", "aliases.json", "config.json"]
   schedule:
@@ -28,7 +32,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,16 +47,18 @@ jobs:
         env:
           EPG_DAYS: ${{ inputs.days || vars.EPG_DAYS }}
           EPG_SATS: ${{ inputs.sats || vars.EPG_SATS }}
+          EPG_REFRESH: ${{ inputs.refresh }}
           RUN_DAYS: ${{ vars.RUN_DAYS }}
-          NO_POSTERS: ${{ github.event_name == 'workflow_dispatch' && !inputs.posters }}
+        run: python epg.py
+      - name: Commit guide
+        run: bash .github/commit.sh "EPG guide"
+      # posters are the last stage, after the whole guide is saved
+      - name: Posters
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.posters }}
+        continue-on-error: true
         run: |
-          if [ "$NO_POSTERS" = "true" ]; then python epg.py --no-posters; else python epg.py; fi
-      - name: Commit results
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for p in output data; do [ -d "$p" ] && git add "$p"; done
-          git diff --cached --quiet && exit 0
-          git commit -m "EPG update $(date -u +%F)"
-          git pull --rebase
-          git push
+          [ -f .cache/originals.json.gz ] || exit 0
+          python posters.py --check
+          python posters.py
+      - name: Commit posters
+        run: bash .github/commit.sh "EPG posters"
