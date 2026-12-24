@@ -1,0 +1,41 @@
+{
+  "_help": "names: اسم القناة في chl ثم اسمها الفعلي في الموقع. rewrites: قواعد اختصارات لسوق معين.",
+  "names": {
+    "MBC Masr": "MBC Egypt",
+    "DigitAlb 20": "DigitAlb 20",
+    "RTV21M": "RTV 21 MK",
+    "Dukagjini": "TV Dukagjini",
+    "Pink&Roll": "Pink n roll",
+    "CT D/ art": "CT D",
+    "ΕΡΤ2 ΣΠΟΡ": "ERT2 Sport",
+    "CineStar TV Action and Thri": "CineStar Action And Thriller",
+    "Rotana Khalijeah HD": "Rotana Khalijia"
+  },
+  "rewrites": [
+    {
+      "market": "al",
+      "from": "^SS[- ]?(\\d+)",
+      "to": "SuperSport \\1"
+    },
+    {
+      "market": "hr",
+      "from": "^CineStar TV (\\d)",
+      "to": "Cinestar \\1"
+    },
+    {
+      "market": "hr",
+      "from": "^Arena Sport",
+      "to": "Arenasport"
+    },
+    {
+      "market": "rs",
+      "from": "^SK ",
+      "to": "Sport Klub "
+    },
+    {
+      "market": "arab",
+      "from": "\\s+EGY\\b",
+      "to": ""
+    }
+  ]
+}

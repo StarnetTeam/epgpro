@@ -1,0 +1,73 @@
+{
+  "timezone": "Africa/Cairo",
+  "satellites": {
+    "nilesat 7.0w": {
+      "angle": 3530,
+      "countries": [
+        "egypt",
+        "saudiarabia",
+        "uae",
+        "qatar",
+        "palestine",
+        "morocco"
+      ]
+    },
+    "arabsat 26.0e": {
+      "angle": 260,
+      "countries": [
+        "saudiarabia",
+        "uae",
+        "qatar",
+        "egypt",
+        "morocco",
+        "palestine"
+      ]
+    },
+    "hotbird 13.0e": {
+      "angle": 130,
+      "countries": [
+        "italy",
+        "poland",
+        "france",
+        "switzerland",
+        "greece",
+        "cyprus",
+        "germany",
+        "austria",
+        "bulgaria",
+        "uae"
+      ]
+    },
+    "eutelsat 16.0e": {
+      "angle": 160,
+      "countries": [
+        "croatia",
+        "serbia",
+        "bosnia",
+        "slovenia",
+        "czech",
+        "slovakia",
+        "hungary",
+        "romania",
+        "bulgaria",
+        "albania",
+        "macedonia",
+        "montenegro"
+      ]
+    },
+    "hispasat 30.0w": {
+      "angle": 3300,
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    }
+  },
+  "posters": {
+    "enabled": true,
+    "max_seconds": 240
+  },
+  "translation": {
+    "max_seconds": 900
+  }
+}
