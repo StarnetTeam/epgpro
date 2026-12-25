@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape, quoteattr
 from zoneinfo import ZoneInfo
 
 from identify import MARKETS, AUDIO, Directory, market_of, norm, site_keys, strip_tags
+import osn
 from translate import Translator
 
 ROOT = Path(__file__).resolve().parent
@@ -87,6 +88,9 @@ def index_entries(country, text, suffixes):
             if base.endswith(ending):
                 hint = lang
                 keys.add(norm(re.sub(rf"\s+{word}$", "", name)))
+        plain_id = re.sub(r"(Ar|En)$", "", base)
+        keys.add(norm(plain_id))
+        keys.add(norm(re.sub(r"^20\d\d\s+", "", name)))  # "2023 Alkass 1" in the Qatar list
         for s in suffixes:  # "STAR Movies HR" is also findable as "STAR Movies" in that country
             short = re.sub(rf"\s+\(?{s}\)?$", "", name, flags=re.I)
             if short != name:
@@ -208,7 +212,7 @@ def arabic_share(progs):
 
 
 ENGLISH = {"the", "and", "of", "is", "with", "his", "her", "to", "in", "from", "this", "are", "on", "as"}
-ENGLISH_SOURCES = {"egypt", "saudiarabia", "uae", "qatar", "palestine", "morocco"}
+ENGLISH_SOURCES = {"osn-en", "egypt", "saudiarabia", "uae", "qatar", "palestine", "morocco"}
 
 
 def guide_language(progs, cand):
@@ -295,7 +299,8 @@ def save_originals(results):
         for c in chans:
             for p in c["programmes"]:
                 ref = f"{lang}|{c['id']}|{p['start']:%Y%m%d%H%M%S %z}"
-                data[ref] = [p["title"], "ar" if c["glang"] == "ar" else c["code"], c["name"], p["category"]]
+                data[ref] = [p["title"], "ar" if c["glang"] == "ar" else c["code"], c["name"], p["category"],
+                             p["desc"][:400], int((p["stop"] - p["start"]).total_seconds() // 60)]
     with gzip.open(CACHE / "originals.json.gz", "wt", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
 
@@ -342,6 +347,57 @@ def write_database(out, sats, channels, used):
                     w.writerow([s, c["name"], c.get("real_name", ""), m or "",
                                 MARKETS[m][2] if m else "", c.get("why", ""), t["freq"], t["pol"], t["sr"],
                                 t["sid"], *used.get((s, k), ("", ""))])
+
+
+# ───────────────────────── OSN package ─────────────────────────
+def add_osn(sats, channels, matches, wanted, overrides, out):
+    """OSN package channels on Nilesat take their guide from osn.com first.
+    The package is read from the CHL (provider OSN), so a new CHL updates it."""
+    package = {}
+    for s in sats:
+        if not s.startswith("nilesat"):
+            continue
+        for k, ch in channels[s].items():
+            if any(t["provider"].strip().lower() == "osn" for t in ch["tunings"]) or k.startswith("osn"):
+                package[s, k] = ch
+    if not package:
+        return 0
+    try:
+        listing = osn.channels()
+    except Exception as e:
+        log(f"  ! OSN channel list failed (blocked from this machine?): {e}")
+        return 0
+    by_name = {}
+    for guid, title in listing:
+        by_name.setdefault(norm(title), guid)
+    names = {norm(k): v for k, v in overrides.get("osn_names", {}).items() if not k.startswith("_")}
+    used = {}
+    for (s, k), ch in package.items():
+        alias = names.get(k)
+        if alias and alias.startswith("id:"):
+            guid = alias[3:]
+        else:
+            tries = [alias] if alias else []
+            tries += [ch["name"], "Alfa " + ch["name"], "OSNtv " + ch["name"]]
+            guid = next((by_name[norm(t)] for t in tries if norm(t) in by_name), None)
+        if not guid:
+            continue
+        cands = [{"country": f"osn-{lang}", "id": guid, "hint": lang} for lang in ("ar", "en")]
+        matches[s, k] = cands + matches.get((s, k), [])
+        for c in cands:
+            wanted.setdefault(c["country"], set()).add(guid)
+        used.setdefault(guid, []).append(ch["name"])
+    (out / "reports").mkdir(parents=True, exist_ok=True)
+    with open(out / "reports" / "osn_channels.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["osn_id", "name_on_osn", "linked_to_your_channel"])
+        for guid, title in listing:
+            w.writerow([guid, title, " / ".join(used.get(guid, []))])
+        for (s, k), ch in package.items():
+            if not any(ch["name"] in v for v in used.values()):
+                w.writerow(["", "NOT ON OSN GUIDE", ch["name"]])
+    log(f"OSN: {sum(map(len, used.values()))} of {len(package)} package channels found on osn.com")
+    return len(used)
 
 
 # ───────────────────────── writing ─────────────────────────
@@ -481,6 +537,8 @@ def main():
             for k in entry["keys"]:
                 table.setdefault(k, []).append(entry)
 
+    fixed = {f"{key.split('|')[0]}|{norm(key.split('|')[1])}": v
+             for key, v in overrides.get("fixed", {}).items()}
     matches, wanted = {}, {}
     for s, scfg in sats.items():
         for k, ch in channels[s].items():
@@ -495,15 +553,28 @@ def main():
             ch.update(market=market, why=why, real_name=rec["name"] if rec else "",
                       languages=rec["languages"] if rec else [])
             keys = site_keys(ch["name"], market, rewrites, extra)
+            if forced:  # your name for the channel is tried before anything else
+                keys = list(dict.fromkeys([norm(forced)] + keys))
             found, seen = [], set()
-            for c in (MARKETS[market][0] if market else scfg["countries"]):
-                for key in keys:
-                    for entry in lookup.get(c, {}).get(key, []):
-                        if (c, entry["id"]) not in seen:
-                            seen.add((c, entry["id"]))
-                            found.append(entry)
-                            wanted.setdefault(c, set()).add(entry["id"])
-            if not found and len(ch["name"]) >= 26:  # receivers cut long names off
+            markets = MARKETS[market][0] if market else scfg["countries"]
+            if market == "arab":  # most specific name first, whichever Arab list has it
+                order = [(c, key) for key in keys for c in markets]
+            else:
+                order = [(c, key) for c in markets for key in keys]
+            pinned = fixed.get(f"{s.split()[0]}|{k}")
+            if pinned is not None:  # a binding written by hand wins; "" means: no guide
+                c, _, cid = pinned.partition(":")
+                found = [e for es in lookup.get(c, {}).values() for e in es if e["id"] == cid][:1]
+                if found:
+                    wanted.setdefault(c, set()).add(cid)
+                order = []
+            for c, key in order:
+                for entry in lookup.get(c, {}).get(key, []):
+                    if (c, entry["id"]) not in seen:
+                        seen.add((c, entry["id"]))
+                        found.append(entry)
+                        wanted.setdefault(c, set()).add(entry["id"])
+            if not found and pinned is None and len(ch["name"]) >= 26:  # receivers cut long names off
                 for c in (MARKETS[market][0] if market else scfg["countries"]):
                     ids = {e["id"]: e for key, es in lookup.get(c, {}).items() if key.startswith(k) for e in es}
                     if len(ids) == 1:
@@ -513,6 +584,7 @@ def main():
                         break
             if found:
                 matches[s, k] = found
+    osn_sats = add_osn(sats, channels, matches, wanted, overrides, Path(args.out))
     log(f"Identified markets; matched {len(matches)} channels to the site lists")
     if not wanted:
         write_database(Path(args.out), sats, channels, {})
@@ -530,7 +602,18 @@ def main():
     missing_total = sum(len(m) for v in need.values() for m in v.values())
     log(f"Already saved: {held - missing_total} channel-days. To fetch: {missing_total}")
 
+    osn_guides = {}
+    osn_need = {cid for c, ids in need.items() if c.startswith("osn-") for cid in ids}
+    if osn_need:
+        osn_days = sorted({d for c, ids in need.items() if c.startswith("osn-") for m in ids.values() for d in m})
+        try:
+            osn_guides = osn.guides(osn_need, osn_days, tz, log)
+        except Exception as e:
+            log(f"  ! OSN guide failed: {e}")
+
     def load(c):
+        if c.startswith("osn-"):
+            return c, osn_guides.get(c) or None
         data = cached(f"{BASE}/files/{c}.xml.gz", f"{c}.xml.gz", 6)
         if data is None:
             return c, None
@@ -602,7 +685,8 @@ def main():
     summary = ["## EPG", "", f"Days: {', '.join(map(str, days))}", "",
                "| satellite | in chl | Arabic | English | no guide |", "|---|---|---|---|---|"]
     for s, scfg in sats.items():
-        if not any(c in guides for c in scfg["countries"]):
+        from_osn = s.startswith("nilesat") and any(c.startswith("osn-") for c in guides)
+        if not from_osn and not any(c in guides for c in scfg["countries"]):
             log(f"  ! {s}: no source downloaded, keeping old files")
             continue
         for lang in LANGS:

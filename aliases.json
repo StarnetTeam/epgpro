@@ -1,5 +1,5 @@
 {
-  "_help": "names: اسم القناة في chl ثم اسمها الفعلي في الموقع. rewrites: قواعد اختصارات لسوق معين.",
+  "_help": "names: اسم القناة في chl ثم اسمها الفعلي في الموقع. rewrites: قواعد اختصارات لسوق معين. fixed: ربط يدوي بالمعرف: \"nilesat|اسم القناة\": \"uae:AlfaCinema.ae\" (قيمة فارغة = بدون دليل).",
   "names": {
     "MBC Masr": "MBC Egypt",
     "DigitAlb 20": "DigitAlb 20",
@@ -9,7 +9,53 @@
     "CT D/ art": "CT D",
     "ΕΡΤ2 ΣΠΟΡ": "ERT2 Sport",
     "CineStar TV Action and Thri": "CineStar Action And Thriller",
-    "Rotana Khalijeah HD": "Rotana Khalijia"
+    "Rotana Khalijeah HD": "Rotana Khalijia",
+    "Cinema 1": "Alfa Cinema 1",
+    "Cinema 2": "Alfa Cinema 2",
+    "AD Sport 1 HD": "AD Sports 1",
+    "AD Sport 2 HD": "AD Sports 2",
+    "AD Nat Geo HD": "Nat Geo Abu Dhabi",
+    "Al Ekhbaria": "Ekhbaria",
+    "SAUDI TV": "Saudi 1",
+    "SAUDI CH For Quran": "Saudi Quran",
+    "SAUDI CH For Sunnah": "Saudi Sunnah",
+    "beIN MOVIES 1": "MOVIES1 PREMIERE DIGITAL",
+    "beIN MOVIES 2": "MOVIES2 ACTION DIGITAL",
+    "beIN MOVIES 3": "MOVIES3 DRAMA DIGITAL",
+    "beIN MOVIES 4": "MOVIES4 FAMILY DIGITAL",
+    "beIN SERIES 1": "SERIES1 DIGITAL",
+    "beIN SERIES 2": "SERIES2 DIGITAL",
+    "beIN GOURMET": "GOURMET DIGITAL",
+    "beIN BOX OFFICE 1": "BoxOffice1 DIGITAL",
+    "beIN BOX OFFICE 2": "BoxOffice2 DIGITAL",
+    "beIN SPORTS NBA": "NBA DIGITAL",
+    "JEEM": "Jeem HD 1 01",
+    "Baraem": "Bara3em 1",
+    "Al Jazeera Mubasher": "Al Jazeera Mobasher",
+    "Al Jazeera Mubasher 2": "Al Jazeera Mobasher 2",
+    "Sharjah Sport": "Sharjah Sports",
+    "KSA SPORT1": "KSA Sports 1",
+    "KSA SPORT2": "KSA Sports 2",
+    "ON SPORT": "On Time Sports",
+    "Al Kahera Wal Nas 1": "Al Kahera Wal Nas",
+    "Asharq News Channel": "Asharq News",
+    "SPACETOON ARABIC": "Space Toon",
+    "TRT Arabi": "TRT Arabiya",
+    "France 24 (in Arabic)": "France 24 Arabic",
+    "France 24 (en français)": "France 24 French",
+    "France 24 (in English)": "France 24 English",
+    "Al-Arabiya Alhadath": "Al Hadath",
+    "Al-Nahar One": "Al Nahar",
+    "Panorama Drama 1": "Panorama Drama",
+    "Sada El Balad 1": "Sada El Balad",
+    "Travel Channel": "Travel",
+    "Iraqia News": "Al Iraqiya News",
+    "Iraqia Sport": "Al Iraqiya Sport",
+    "Kuwait Sports": "Kuwait Sport",
+    "Oman TV General": "Oman TV",
+    "Oman TV Live": "Oman TV Mubasher",
+    "Al Quds Al Yawm": "Al Quds Today",
+    "2M MAROC": "2M Monde"
   },
   "rewrites": [
     {
@@ -35,7 +81,27 @@
     {
       "market": "arab",
       "from": "\\s+EGY\\b",
+      "to": " Egypt"
+    },
+    {
+      "market": "arab",
+      "from": "\\s+EGY\\b",
       "to": ""
     }
-  ]
+  ],
+  "fixed": {
+    "nilesat|Cinema 1": "uae:AlfaCinema.ae"
+  },
+  "osn_names": {
+    "_help": "اسم القناة في chl ثم اسمها في osn (أو id:الرقم من output/reports/osn_channels.csv)",
+    "Cinema 1": "Alfa Cinema 1",
+    "Cinema 2": "Alfa Cinema 2",
+    "Series 1": "Alfa Series",
+    "Series 2": "Alfa Series 2",
+    "Al Yawm": "Alfa Al Yawm",
+    "Al Safwa": "Alfa Al Safwa",
+    "Fann": "Alfa Fann",
+    "Nick Junior HD": "Nick Jr",
+    "Discovery Travel Channel": "Travel Channel"
+  }
 }

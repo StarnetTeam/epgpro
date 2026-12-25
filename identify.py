@@ -46,6 +46,7 @@ def plain(s):
 
 def norm(name):
     s = plain(name).replace("+", " plus ").replace("&", " and ").replace("_", " ")
+    s = re.sub(r"\bm[ou]sa?lsa?lat\b", "mosalsalat", s)  # Moslslat / Musalsalat / Mosalsalat
     s = re.sub(r"\bhevc\s+sat\b", " ", s)
     s = re.sub(r"(?<![^\W\d_])(fhd|uhd|hd|sd|4k|hevc|h265)(?![^\W\d_])", " ", s)
     s = re.sub(r"\b(channel|قناه)\b", " ", s)
