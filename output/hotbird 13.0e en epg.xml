@@ -213,12 +213,14 @@
   <programme start="20261225040000 +0200" stop="20261225050000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Sleepy Hollow</title>
     <desc lang="en">Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225050000 +0200" stop="20261225060000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Atlas Of Cursed Places</title>
     <desc lang="en">Author and adventurer Sam Sheridan travels the globe in search of the most cursed places on Earth. Entrenching himself in macabre modern day culture, Sam combines the region's haunting history, fascinating folklore and cutting-edge science.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNmUxMzFiNzQtMGJiMS00ZTRhLTk1NWEtYTRmODI3NGM1Njg1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNmUxMzFiNzQtMGJiMS00ZTRhLTk1NWEtYTRmODI3NGM1Njg1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225070000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Fahd Al-Batal</title>
@@ -328,12 +330,14 @@
   <programme start="20261225210000 +0200" stop="20261225220000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">North Star</title>
     <desc lang="en">After losing everything, Kuzey returns to his village with his daughters, determined to mend what was broken and win back Yildiz’s forgiveness and love.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg</poster>
   </programme>
   <programme start="20261225220000 +0200" stop="20261225230000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Sleepy Hollow</title>
     <desc lang="en">Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225230000 +0200" stop="20261226000000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Masa Abu Dhabi</title>
@@ -368,12 +372,14 @@
   <programme start="20261226040000 +0200" stop="20261226050000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Sleepy Hollow</title>
     <desc lang="en">Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOTAzMGM2ZDAtYTkzOC00OWM3LWEzYWUtZDY1NTI1YWMwYzIwXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226050000 +0200" stop="20261226060000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">North Star</title>
     <desc lang="en">After losing everything, Kuzey returns to his village with his daughters, determined to mend what was broken and win back Yildiz’s forgiveness and love.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg</poster>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226070000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">Fahd Al-Batal</title>
@@ -413,7 +419,8 @@
   <programme start="20261226120000 +0200" stop="20261226130000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">North Star</title>
     <desc lang="en">After losing everything, Kuzey returns to his village with his daughters, determined to mend what was broken and win back Yildiz’s forgiveness and love.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/239/599849.jpg</poster>
   </programme>
   <programme start="20261226130000 +0200" stop="20261226133000 +0200" channel="abudhabi.9507.hotbird">
     <title lang="en">News</title>
@@ -800,7 +807,8 @@
   <programme start="20261225003000 +0200" stop="20261225010000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">101 East</title>
     <desc lang="en">S102026 E61 — India's Gen Z Women ProtestersAs a protest movement against India's government continues, 101 East meets the young women leaders defying a severe crackdown.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225010000 +0200" stop="20261225013000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -810,7 +818,8 @@
   <programme start="20261225013000 +0200" stop="20261225020000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">S21 E358 — Episode 358Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225020000 +0200" stop="20261225030000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -820,7 +829,8 @@
   <programme start="20261225030000 +0200" stop="20261225040000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Witness</title>
     <desc lang="en">S2024 E2024121135 — BalomaniaA secret society of giant hot air balloon makers in Brazil risk everything to create and fly their masterpieces.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225040000 +0200" stop="20261225050000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -835,7 +845,8 @@
   <programme start="20261225053000 +0200" stop="20261225060000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">People and Power</title>
     <desc lang="en">S102025 E38 — Forever Chemicals - A Toxic LegacyPervasive and permanent, Forever Chemicals have poisoned the planet. We meet those fighting to hold someone to account.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYjZhMzU2NjMtOGE3Yi00OGRjLWI5ZDgtNzEwZGNlMWM3NjhmXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYjZhMzU2NjMtOGE3Yi00OGRjLWI5ZDgtNzEwZGNlMWM3NjhmXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225063000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -845,7 +856,8 @@
   <programme start="20261225063000 +0200" stop="20261225070000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Dying Earth</title>
     <desc lang="en">S102024 E2024050705 — The Final BreathExploring the impact of industrial development in the Amazon and the deadly battles to protect this vital rainforest.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDQ0YTdlN2MtOGI1MC00Nzc5LWFjZTAtOGYyOTQ1MTQ3NjNkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDQ0YTdlN2MtOGI1MC00Nzc5LWFjZTAtOGYyOTQ1MTQ3NjNkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225070000 +0200" stop="20261225073000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -855,7 +867,8 @@
   <programme start="20261225073000 +0200" stop="20261225080000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">S20 E358 — Episode 358Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225080000 +0200" stop="20261225083000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -865,7 +878,8 @@
   <programme start="20261225083000 +0200" stop="20261225090000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Witness</title>
     <desc lang="en">S2022 E2022100353 — ROT54: Armenia's Forgotten Space GiantAcclaimed documentaries from across the globe bringing world issues into focus through personal stories.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225090000 +0200" stop="20261225100000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -890,7 +904,8 @@
   <programme start="20261225113000 +0200" stop="20261225120000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">101 East</title>
     <desc lang="en">S102026 E61 — India's Gen Z Women ProtestersAs a protest movement against India's government continues, 101 East meets the young women leaders defying a severe crackdown.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225120000 +0200" stop="20261225130000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -905,12 +920,14 @@
   <programme start="20261225133000 +0200" stop="20261225140000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">S21 E358 — Episode 358Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Nuked</title>
     <desc lang="en">S50270000 E591502865Examines the hidden legacy of United States nuclear weapons testing on Bikini Atoll in the Pacific.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZjUyNWQ0ZjEtYjI5OC00ZDRjLTk3NmMtYTk5M2ZmYWI0YjJmXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZjUyNWQ0ZjEtYjI5OC00ZDRjLTk3NmMtYTk5M2ZmYWI0YjJmXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225150000 +0200" stop="20261225160000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -925,7 +942,8 @@
   <programme start="20261225163000 +0200" stop="20261225170000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Talk to Al Jazeera</title>
     <desc lang="en">S72980000 E2026122185 — Giuseppe Cavo DragoneNATO's military chief says the alliance is investing in filling gaps as the U.S. scales down its commitments.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/25/63089.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/25/63089.jpg</poster>
   </programme>
   <programme start="20261225170000 +0200" stop="20261225180000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -940,7 +958,8 @@
   <programme start="20261225183000 +0200" stop="20261225190000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Al Jazeera Untangles</title>
     <desc lang="en">S4030000 E2025072903 — The War On TruthThis episode discusses the rise of fake news; we delve into the history, motivations, and the compelling stories shaping the global impact of misinformation.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZjQwNzlmMWYtYmYxNy00ZmQ3LWEzYjMtZmVkODVkNWE0M2FhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZjQwNzlmMWYtYmYxNy00ZmQ3LWEzYjMtZmVkODVkNWE0M2FhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225190000 +0200" stop="20261225193000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWS 30min: Lives in Focus</title>
@@ -950,7 +969,8 @@
   <programme start="20261225193000 +0200" stop="20261225200000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">S20 E359 — Episode 359Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225200000 +0200" stop="20261225210000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -965,12 +985,14 @@
   <programme start="20261225213000 +0200" stop="20261225220000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Counting the Cost</title>
     <desc lang="en">S2026 E12 — Episode 12Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTJkNWRkMmUtMzJlMy00ZTc5LTk2YjYtNTExODE0MTEzYWYyXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMTJkNWRkMmUtMzJlMy00ZTc5LTk2YjYtNTExODE0MTEzYWYyXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225220000 +0200" stop="20261225230000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Al Jazeera World</title>
     <desc lang="en">S2025 E2025090934 — Rebel Writers - Algerian VoicesTwo major Algerian writers - a novelist who championed independence but moved to France; and a playwright whose innovative, outspoken work cost him his life.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYjJlODE0ZmUtNDk4OC00MTkxLWI0YmYtMjY2NTlhZDgyYTg2XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYjJlODE0ZmUtNDk4OC00MTkxLWI0YmYtMjY2NTlhZDgyYTg2XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225230000 +0200" stop="20261226000000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -995,7 +1017,8 @@
   <programme start="20261226013000 +0200" stop="20261226020000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226020000 +0200" stop="20261226030000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -1005,7 +1028,8 @@
   <programme start="20261226030000 +0200" stop="20261226040000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Nuked</title>
     <desc lang="en">Examines the hidden legacy of United States nuclear weapons testing on Bikini Atoll in the Pacific.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZjUyNWQ0ZjEtYjI5OC00ZDRjLTk3NmMtYTk5M2ZmYWI0YjJmXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZjUyNWQ0ZjEtYjI5OC00ZDRjLTk3NmMtYTk5M2ZmYWI0YjJmXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226040000 +0200" stop="20261226050000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -1020,7 +1044,8 @@
   <programme start="20261226053000 +0200" stop="20261226060000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">101 East</title>
     <desc lang="en">As a protest movement against India's government continues, 101 East meets the young women leaders defying a severe crackdown.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226063000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -1030,7 +1055,8 @@
   <programme start="20261226063000 +0200" stop="20261226070000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Witness</title>
     <desc lang="en">Acclaimed documentaries from across the globe bringing world issues into focus through personal stories.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226070000 +0200" stop="20261226073000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -1040,7 +1066,8 @@
   <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226080000 +0200" stop="20261226083000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -1050,7 +1077,8 @@
   <programme start="20261226083000 +0200" stop="20261226090000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Al Jazeera Untangles</title>
     <desc lang="en">This episode discusses the rise of fake news; we delve into the history, motivations, and the compelling stories shaping the global impact of misinformation.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZjQwNzlmMWYtYmYxNy00ZmQ3LWEzYjMtZmVkODVkNWE0M2FhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZjQwNzlmMWYtYmYxNy00ZmQ3LWEzYjMtZmVkODVkNWE0M2FhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226090000 +0200" stop="20261226100000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -1065,7 +1093,8 @@
   <programme start="20261226103000 +0200" stop="20261226110000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Counting the Cost</title>
     <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTJkNWRkMmUtMzJlMy00ZTc5LTk2YjYtNTExODE0MTEzYWYyXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMTJkNWRkMmUtMzJlMy00ZTc5LTk2YjYtNTExODE0MTEzYWYyXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226110000 +0200" stop="20261226113000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">News</title>
@@ -1090,12 +1119,14 @@
   <programme start="20261226133000 +0200" stop="20261226140000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226140000 +0200" stop="20261226150000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Al Jazeera World</title>
     <desc lang="en">Two major Algerian writers - a novelist who championed independence but moved to France; and a playwright whose innovative, outspoken work cost him his life.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYjJlODE0ZmUtNDk4OC00MTkxLWI0YmYtMjY2NTlhZDgyYTg2XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYjJlODE0ZmUtNDk4OC00MTkxLWI0YmYtMjY2NTlhZDgyYTg2XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226150000 +0200" stop="20261226160000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -1110,7 +1141,8 @@
   <programme start="20261226163000 +0200" stop="20261226170000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">101 East</title>
     <desc lang="en">As a protest movement against India's government continues, 101 East meets the young women leaders defying a severe crackdown.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYTczOGIxM2ItNjk3My00ZDlkLWFmMzEtNzNhZTU0ZGMyMGE0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226170000 +0200" stop="20261226180000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -1125,7 +1157,8 @@
   <programme start="20261226183000 +0200" stop="20261226190000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">People and Power</title>
     <desc lang="en">Pervasive and permanent, Forever Chemicals have poisoned the planet. We meet those fighting to hold someone to account.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYjZhMzU2NjMtOGE3Yi00OGRjLWI5ZDgtNzEwZGNlMWM3NjhmXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYjZhMzU2NjMtOGE3Yi00OGRjLWI5ZDgtNzEwZGNlMWM3NjhmXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226190000 +0200" stop="20261226193000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">NEWS 30min: Lives in Focus</title>
@@ -1135,7 +1168,8 @@
   <programme start="20261226193000 +0200" stop="20261226200000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMDU3NmJhNjYtZGJjMy00OWMzLTk0OGMtMGFmMzJlMWY2MTAxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226210000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -1150,12 +1184,14 @@
   <programme start="20261226213000 +0200" stop="20261226220000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">The Listening Post</title>
     <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMzE2MDVhMjUtYzM2MC00YWI2LWEwZWItMzI1ZjM4YmE2ZTg1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMzE2MDVhMjUtYzM2MC00YWI2LWEwZWItMzI1ZjM4YmE2ZTg1XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226220000 +0200" stop="20261226230000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Witness</title>
     <desc lang="en">A secret society of giant hot air balloon makers in Brazil risk everything to create and fly their masterpieces.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNDcyNjU5MWMtNDZiYy00Yjc4LWE4YjItMTA5ODBlOGU1NzRhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226230000 +0200" stop="20261227000000 +0200" channel="aljazeeraenglish.7306.hotbird">
     <title lang="en">Newshour</title>
@@ -1221,7 +1257,8 @@
   <programme start="20261225053000 +0200" stop="20261225060000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">Behind The News</title>
     <desc lang="en">Debate An in-depth analysis that highlights the most prominent news that concerns local and international public opinion, and presents the stories behind it; raising some questions that are answered by specialists concerned with the event. Adnan Abu Amer.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225070000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">News Bulletin</title>
@@ -1311,7 +1348,8 @@
   <programme start="20261225193000 +0200" stop="20261225200000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">Behind The News</title>
     <desc lang="en">Debate An in-depth analysis that highlights the most prominent news that concerns local and international public opinion, and presents the stories behind it; raising some questions that are answered by specialists concerned with the event. Adnan Abu Amer.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225200000 +0200" stop="20261225210000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">News Summary</title>
@@ -1391,7 +1429,8 @@
   <programme start="20261226053000 +0200" stop="20261226060000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">Behind The News</title>
     <desc lang="en">Debate An in-depth analysis that highlights the most prominent news that concerns local and international public opinion, and presents the stories behind it; raising some questions that are answered by specialists concerned with the event. Adnan Abu Amer.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226070000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">News Bulletin</title>
@@ -1476,7 +1515,8 @@
   <programme start="20261226193000 +0200" stop="20261226200000 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">Behind The News</title>
     <desc lang="en">Debate An in-depth analysis that highlights the most prominent news that concerns local and international public opinion, and presents the stories behind it; raising some questions that are answered by specialists concerned with the event. Adnan Abu Amer.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BOGMwOTQyZDYtM2JhYi00ZWU4LThlYTAtZTY2YTk0YzBiZTY3XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226200500 +0200" channel="almashhad.9520.hotbird">
     <title lang="en">News Summary</title>
@@ -5079,7 +5119,8 @@
   <programme start="20261225075000 +0200" stop="20261225082000 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225082000 +0200" stop="20261225095000 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">The Lost Tiger</title>
@@ -5109,7 +5150,8 @@
   <programme start="20261225162000 +0200" stop="20261225173500 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225173500 +0200" stop="20261225195500 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Jurassic World: Rebirth</title>
@@ -5154,7 +5196,8 @@
   <programme start="20261226093000 +0200" stop="20261226100000 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226100000 +0200" stop="20261226115000 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Rock Hudson: All that Heaven Allowed</title>
@@ -5179,7 +5222,8 @@
   <programme start="20261226171000 +0200" stop="20261226175500 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226175500 +0200" stop="20261226200500 +0200" channel="novacinema1.15509.hotbird">
     <title lang="en">A Most Wanted Man</title>
@@ -5225,7 +5269,8 @@
   <programme start="20261225075000 +0200" stop="20261225082000 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225082000 +0200" stop="20261225095000 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">The Lost Tiger</title>
@@ -5255,7 +5300,8 @@
   <programme start="20261225162000 +0200" stop="20261225173500 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225173500 +0200" stop="20261225195500 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Jurassic World: Rebirth</title>
@@ -5300,7 +5346,8 @@
   <programme start="20261226093000 +0200" stop="20261226100000 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226100000 +0200" stop="20261226115000 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Rock Hudson: All that Heaven Allowed</title>
@@ -5325,7 +5372,8 @@
   <programme start="20261226171000 +0200" stop="20261226175500 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226175500 +0200" stop="20261226200500 +0200" channel="novacinema1cy.15501.hotbird">
     <title lang="en">A Most Wanted Man</title>
@@ -5401,7 +5449,8 @@
   <programme start="20261225193500 +0200" stop="20261225202000 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225202000 +0200" stop="20261225214500 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">All I Need for Christmas</title>
@@ -5441,7 +5490,8 @@
   <programme start="20261226071500 +0200" stop="20261226082500 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226082500 +0200" stop="20261226101500 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Step Up</title>
@@ -5461,7 +5511,8 @@
   <programme start="20261226133500 +0200" stop="20261226140000 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226140000 +0200" stop="20261226161000 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">La La Land</title>
@@ -5481,7 +5532,8 @@
   <programme start="20261226194000 +0200" stop="20261226200000 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226214500 +0200" channel="novacinema2.7114.hotbird">
     <title lang="en">Paddington 2</title>
@@ -5562,7 +5614,8 @@
   <programme start="20261225193500 +0200" stop="20261225202000 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225202000 +0200" stop="20261225214500 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">All I Need for Christmas</title>
@@ -5602,7 +5655,8 @@
   <programme start="20261226071500 +0200" stop="20261226082500 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226082500 +0200" stop="20261226101500 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Step Up</title>
@@ -5622,7 +5676,8 @@
   <programme start="20261226133500 +0200" stop="20261226140000 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226140000 +0200" stop="20261226161000 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">La La Land</title>
@@ -5642,7 +5697,8 @@
   <programme start="20261226194000 +0200" stop="20261226200000 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226214500 +0200" channel="novacinema2cy.7125.hotbird">
     <title lang="en">Paddington 2</title>
@@ -5678,7 +5734,8 @@
   <programme start="20261225025800 +0200" stop="20261225030500 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225030500 +0200" stop="20261225052000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Ferrari</title>
@@ -5688,7 +5745,8 @@
   <programme start="20261225052000 +0200" stop="20261225055000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225055000 +0200" stop="20261225071000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Afterburn</title>
@@ -5698,7 +5756,8 @@
   <programme start="20261225071000 +0200" stop="20261225081500 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225081500 +0200" stop="20261225103000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Mud</title>
@@ -5748,7 +5807,8 @@
   <programme start="20261226005500 +0200" stop="20261226013000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226030000 +0200" stop="20261226045000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Freaky Tales</title>
@@ -5758,7 +5818,8 @@
   <programme start="20261226045000 +0200" stop="20261226052500 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226052500 +0200" stop="20261226072500 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Lord of War</title>
@@ -5768,7 +5829,8 @@
   <programme start="20261226072500 +0200" stop="20261226082500 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226082500 +0200" stop="20261226101000 +0200" channel="novacinema3.7106.hotbird">
     <title lang="en">My Dead Friend Zoe</title>
@@ -5829,7 +5891,8 @@
   <programme start="20261225025800 +0200" stop="20261225030500 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225030500 +0200" stop="20261225052000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Ferrari</title>
@@ -5839,7 +5902,8 @@
   <programme start="20261225052000 +0200" stop="20261225055000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225055000 +0200" stop="20261225071000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Afterburn</title>
@@ -5849,7 +5913,8 @@
   <programme start="20261225071000 +0200" stop="20261225081500 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225081500 +0200" stop="20261225103000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Mud</title>
@@ -5899,7 +5964,8 @@
   <programme start="20261226005500 +0200" stop="20261226013000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226030000 +0200" stop="20261226045000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Freaky Tales</title>
@@ -5909,7 +5975,8 @@
   <programme start="20261226045000 +0200" stop="20261226052500 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226052500 +0200" stop="20261226072500 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Lord of War</title>
@@ -5919,7 +5986,8 @@
   <programme start="20261226072500 +0200" stop="20261226082500 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226082500 +0200" stop="20261226101000 +0200" channel="novacinema3cy.7126.hotbird">
     <title lang="en">My Dead Friend Zoe</title>
@@ -6105,7 +6173,8 @@
   <programme start="20261226025000 +0200" stop="20261226034000 +0200" channel="novacinema4.366.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226034000 +0200" stop="20261226052000 +0200" channel="novacinema4.366.hotbird">
     <title lang="en">Sorry, Baby</title>
@@ -6200,7 +6269,8 @@
   <programme start="20261226185500 +0200" stop="20261226200000 +0200" channel="novacinema4.366.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226210000 +0200" channel="novacinema4.366.hotbird">
     <title lang="en">The Good Daughter</title>
@@ -6366,7 +6436,8 @@
   <programme start="20261226025000 +0200" stop="20261226034000 +0200" channel="novacinema4cy.332.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226034000 +0200" stop="20261226052000 +0200" channel="novacinema4cy.332.hotbird">
     <title lang="en">Sorry, Baby</title>
@@ -6461,7 +6532,8 @@
   <programme start="20261226185500 +0200" stop="20261226200000 +0200" channel="novacinema4cy.332.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226200000 +0200" stop="20261226210000 +0200" channel="novacinema4cy.332.hotbird">
     <title lang="en">The Good Daughter</title>
@@ -6522,7 +6594,8 @@
   <programme start="20261225091000 +0200" stop="20261225101000 +0200" channel="novalifecy.369.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225101000 +0200" stop="20261225120500 +0200" channel="novalifecy.369.hotbird">
     <title lang="en">Jumanji : Welcome to the Jungle</title>
@@ -6552,7 +6625,8 @@
   <programme start="20261225171000 +0200" stop="20261225174000 +0200" channel="novalifecy.369.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225174000 +0200" stop="20261225183000 +0200" channel="novalifecy.369.hotbird">
     <title lang="en">The Tonight Show Starring Jimmy Fallon</title>
@@ -6698,7 +6772,8 @@
   <programme start="20261225091000 +0200" stop="20261225101000 +0200" channel="novalife.368.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225101000 +0200" stop="20261225120500 +0200" channel="novalife.368.hotbird">
     <title lang="en">Jumanji : Welcome to the Jungle</title>
@@ -6728,7 +6803,8 @@
   <programme start="20261225171000 +0200" stop="20261225174000 +0200" channel="novalife.368.hotbird">
     <title lang="en">Cine News</title>
     <desc lang="en">Be informed on all that happens in the exciting field of the seventh art exclusively on Novacinema channels! New releases, successful productions, famous stars and directors march on your screen... Magazino</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BZmEzOGQ4NjEtN2NjYy00ZTgxLWI3MTAtMzlhZmQwZjc4Y2VkXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225174000 +0200" stop="20261225183000 +0200" channel="novalife.368.hotbird">
     <title lang="en">The Tonight Show Starring Jimmy Fallon</title>
@@ -8345,32 +8421,38 @@
   <programme start="20261225020000 +0200" stop="20261225030000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225030000 +0200" stop="20261225040000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225040000 +0200" stop="20261225050000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225050000 +0200" stop="20261225060000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225070000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225070000 +0200" stop="20261225080000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225080000 +0200" stop="20261225083000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Mornings with Jones and Melbourne</title>
@@ -8505,32 +8587,38 @@
   <programme start="20261225210000 +0200" stop="20261225213000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225213000 +0200" stop="20261225220000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225220000 +0200" stop="20261225223000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225223000 +0200" stop="20261225230000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225230000 +0200" stop="20261225233000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261225233000 +0200" stop="20261226000000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226000000 +0200" stop="20261226003000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">The Wrap With Gillian Joseph</title>
@@ -8555,32 +8643,38 @@
   <programme start="20261226020000 +0200" stop="20261226030000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226030000 +0200" stop="20261226040000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226040000 +0200" stop="20261226050000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226050000 +0200" stop="20261226060000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226070000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226070000 +0200" stop="20261226080000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226080000 +0200" stop="20261226083000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Mornings with Jones and Melbourne</title>
@@ -8715,7 +8809,8 @@
   <programme start="20261226210000 +0200" stop="20261226213000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226213000 +0200" stop="20261226220000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">The Cathy Newman Show</title>
@@ -8725,7 +8820,8 @@
   <programme start="20261226220000 +0200" stop="20261226223000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226223000 +0200" stop="20261226230000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">UK Tonight Highlights</title>
@@ -8735,7 +8831,8 @@
   <programme start="20261226230000 +0200" stop="20261226233000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">Sky News</title>
     <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <poster/>
+    <icon src="https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg"/>
+    <poster>https://static.tvmaze.com/uploads/images/medium_portrait/408/1021801.jpg</poster>
   </programme>
   <programme start="20261226233000 +0200" stop="20261227000000 +0200" channel="skynews.8108.hotbird">
     <title lang="en">The World with Yalda Hakim</title>
@@ -8768,7 +8865,8 @@
   <programme start="20261225003000 +0200" stop="20261225010000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225010000 +0200" stop="20261225013000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">News</title>
@@ -8823,7 +8921,8 @@
   <programme start="20261225053000 +0200" stop="20261225060000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225063000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">News</title>
@@ -8863,7 +8962,8 @@
   <programme start="20261225093000 +0200" stop="20261225100000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225100000 +0200" stop="20261225110000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">Newshour</title>
@@ -8893,7 +8993,8 @@
   <programme start="20261225133000 +0200" stop="20261225140000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">Newshour</title>
@@ -8928,7 +9029,8 @@
   <programme start="20261225173000 +0200" stop="20261225180000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225180000 +0200" stop="20261225190000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">Newshour</title>
@@ -8993,7 +9095,8 @@
   <programme start="20261226003000 +0200" stop="20261226010000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226010000 +0200" stop="20261226013000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">News</title>
@@ -9048,7 +9151,8 @@
   <programme start="20261226053000 +0200" stop="20261226060000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226063000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">News</title>
@@ -9103,7 +9207,8 @@
   <programme start="20261226110000 +0200" stop="20261226113000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226113000 +0200" stop="20261226120000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">Just 2 Degrees</title>
@@ -9168,7 +9273,8 @@
   <programme start="20261226170000 +0200" stop="20261226173000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">The Newsmakers</title>
     <desc lang="en">. With in-depth reports and strong, unfiltered debates - The Newsmakers examine the people and the stories that are shaping our lives.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BNTQ0NmZjNjYtOTViMy00ODgyLTkxZDYtMmUwMzM5ODk1YzUxXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226173000 +0200" stop="20261226180000 +0200" channel="trtworld.803.hotbird">
     <title lang="en">Strait Talk</title>
@@ -9304,7 +9410,8 @@
   <programme start="20261225050000 +0200" stop="20261225062000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Windows</title>
     <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjk2ZDM4MjgtMmUwNi00ZWZhLTgzYmEtMDNmMjkyYzU5NmQ4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMjk2ZDM4MjgtMmUwNi00ZWZhLTgzYmEtMDNmMjkyYzU5NmQ4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225062000 +0200" stop="20261225070000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Ask Zad</title>
@@ -9324,7 +9431,8 @@
   <programme start="20261225084000 +0200" stop="20261225092000 +0200" channel="zad.9509.hotbird">
     <title lang="en">The Explanation</title>
     <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYzEwZjJlODItYzNjNy00ZThjLTk1MzUtZTNlNzEyOTZhYjQ0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYzEwZjJlODItYzNjNy00ZThjLTk1MzUtZTNlNzEyOTZhYjQ0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225092000 +0200" stop="20261225110000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Zad Academy</title>
@@ -9404,7 +9512,8 @@
   <programme start="20261225194500 +0200" stop="20261225203000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Faith</title>
     <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjY0NGI4ZmEtNTJlMy00ZmEyLTgyOWQtNTc4YmRlNTZiOWNhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMjY0NGI4ZmEtNTJlMy00ZmEyLTgyOWQtNTc4YmRlNTZiOWNhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261225203000 +0200" stop="20261225212000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Discover And Develop Yourself</title>
@@ -9504,7 +9613,8 @@
   <programme start="20261226050000 +0200" stop="20261226062000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Windows</title>
     <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjk2ZDM4MjgtMmUwNi00ZWZhLTgzYmEtMDNmMjkyYzU5NmQ4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMjk2ZDM4MjgtMmUwNi00ZWZhLTgzYmEtMDNmMjkyYzU5NmQ4XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226062000 +0200" stop="20261226070000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Ask Zad</title>
@@ -9524,7 +9634,8 @@
   <programme start="20261226084000 +0200" stop="20261226092000 +0200" channel="zad.9509.hotbird">
     <title lang="en">The Explanation</title>
     <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BYzEwZjJlODItYzNjNy00ZThjLTk1MzUtZTNlNzEyOTZhYjQ0XkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BYzEwZjJlODItYzNjNy00ZThjLTk1MzUtZTNlNzEyOTZhYjQ0XkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226092000 +0200" stop="20261226110000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Zad Academy</title>
@@ -9604,7 +9715,8 @@
   <programme start="20261226194500 +0200" stop="20261226203000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Faith</title>
     <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
-    <poster/>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjY0NGI4ZmEtNTJlMy00ZmEyLTgyOWQtNTc4YmRlNTZiOWNhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"/>
+    <poster>https://m.media-amazon.com/images/M/MV5BMjY0NGI4ZmEtNTJlMy00ZmEyLTgyOWQtNTc4YmRlNTZiOWNhXkEyXkFqcGc@._V1_QL75_UX400_.jpg</poster>
   </programme>
   <programme start="20261226203000 +0200" stop="20261226212000 +0200" channel="zad.9509.hotbird">
     <title lang="en">Discover And Develop Yourself</title>
