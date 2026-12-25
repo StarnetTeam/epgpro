@@ -43,6 +43,9 @@ jobs:
           path: .cache
           key: epg-${{ github.run_id }}
           restore-keys: epg-
+      - name: OSN access check
+        continue-on-error: true
+        run: python osn.py
       - name: Build guide
         env:
           EPG_DAYS: ${{ inputs.days || vars.EPG_DAYS }}
