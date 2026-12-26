@@ -43,6 +43,9 @@ jobs:
           path: .cache
           key: epg-${{ github.run_id }}
           restore-keys: epg-
+      - name: elcinema access check
+        continue-on-error: true
+        run: python elcinema.py
       - name: OSN access check
         continue-on-error: true
         run: python osn.py
