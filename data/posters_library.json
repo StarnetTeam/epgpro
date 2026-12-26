@@ -83,6 +83,13 @@
 "ts": 1798215818,
 "url": "https://m.media-amazon.com/images/M/MV5BYjJlODE0ZmUtNDk4OC00MTkxLWI0YmYtMjY2NTlhZDgyYTg2XkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 },
+"show|x|allcreaturesgreatandsmall|any|": {
+"as": "All Creatures Great and Small",
+"source": "imdb",
+"title": "All Creatures Great and Small",
+"ts": 1798242934,
+"url": "https://m.media-amazon.com/images/M/MV5BMThlZmFhOTUtNzM3My00YTAwLWEzMDMtYmI0MGZiOTlkOTQ4XkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
 "show|x|alvinnnandthechipmunks|any|": {
 "as": "Alvinnn!!! And the Chipmunks",
 "source": "imdb",
@@ -152,6 +159,20 @@
 "title": "Boy Girl Dog Cat Mouse Cheese",
 "ts": 1798216605,
 "url": "https://m.media-amazon.com/images/M/MV5BMTk0ZmI5ZGYtMzM0YS00NzJlLTg5YTMtMGZiMzBkNTU3OGY1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|breakthrough|any|": {
+"as": "Breakthrough",
+"source": "tvmaze",
+"title": "Breakthrough",
+"ts": 1798243196,
+"url": "https://static.tvmaze.com/uploads/images/medium_portrait/110/275478.jpg"
+},
+"show|x|cartoon|any|": {
+"as": "Cartoon",
+"source": "imdb",
+"title": "Cartoon",
+"ts": 1798242993,
+"url": "https://m.media-amazon.com/images/M/MV5BMGU0MDM4ODItNTE3Ni00NmYxLWFhNjQtZTcwNDZjMjkzZjljXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 },
 "show|x|chłopakidowziecia|any|": {
 "as": "Chłopaki do wzięcia",
@@ -258,6 +279,27 @@
 "ts": 1798215637,
 "url": "https://static.tvmaze.com/uploads/images/medium_portrait/465/1164156.jpg"
 },
+"show|x|goodtimes|any|": {
+"as": "Good Times",
+"source": "tvmaze",
+"title": "Good Times",
+"ts": 1798243227,
+"url": "https://static.tvmaze.com/uploads/images/medium_portrait/8/21104.jpg"
+},
+"show|x|grimsburg|any|": {
+"as": "Grimsburg",
+"source": "imdb",
+"title": "Grimsburg",
+"ts": 1798243239,
+"url": "https://m.media-amazon.com/images/M/MV5BMzkxNTI0NmQtM2FlOS00NzM0LWEwZDAtYjBiODZkZmExNTJjXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|grizzyetleslemmings|any|": {
+"as": "Grizzy et les lemmings",
+"source": "tvmaze",
+"title": "Grizzy et les lemmings",
+"ts": 1798242474,
+"url": "https://static.tvmaze.com/uploads/images/medium_portrait/174/436407.jpg"
+},
 "show|x|heyduggee|any|": {
 "as": "Hey Duggee",
 "source": "imdb",
@@ -286,12 +328,26 @@
 "ts": 1798216776,
 "url": "https://m.media-amazon.com/images/M/MV5BMjA1NjIwNTMtY2Q2Ny00ZmVjLThkODItODg1ZjJmN2FjMDUzXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 },
+"show|x|kingdomofthewhitewolf|any|": {
+"as": "Kingdom of The White Wolf",
+"source": "imdb",
+"title": "Kingdom of The White Wolf",
+"ts": 1798242957,
+"url": "https://m.media-amazon.com/images/M/MV5BZDY0NGM1ZWQtNjI0MC00NDA2LWI2NGEtYTkzNWM5ZTViZmQwXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
 "show|x|lalekilolu|any|": {
 "as": "Lale Ki Lolu",
 "source": "imdb",
 "title": "Lale Ki Lolu",
 "ts": 1798215798,
 "url": "https://m.media-amazon.com/images/M/MV5BNWQ2ZjUzZTItNjUxNi00ZTgyLTk4NzAtN2YzMWYwZjFhNzBjXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|lesenfantsdumondial|any|": {
+"as": "Les enfants du Mondial",
+"source": "imdb",
+"title": "Les enfants du Mondial",
+"ts": 1798243255,
+"url": "https://m.media-amazon.com/images/M/MV5BYzMwZWJjZTMtMDg2MS00ZTM2LThiZWQtMTAyYmI2ZWRjOTc2XkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 },
 "show|x|meteo|any|": {
 "as": "Météo",
@@ -313,6 +369,20 @@
 "title": "Mona And Sketch",
 "ts": 1798216600,
 "url": "https://m.media-amazon.com/images/M/MV5BNTBlMWMxMGQtNmI0Yy00NWVmLWJlYmMtM2RhZTA3YmUxZjAzXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|moneytalks|any|": {
+"as": "Money Talks",
+"source": "imdb",
+"title": "Money Talks",
+"ts": 1798242717,
+"url": "https://m.media-amazon.com/images/M/MV5BY2JjM2I0YmMtMzQ3MC00MTc0LWI1MTEtZDVlNTMyMmU0YThhXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|newshour|any|": {
+"as": "Newshour",
+"source": "wikipedia",
+"title": "Newshour",
+"ts": 1798241898,
+"url": "https://upload.wikimedia.org/wikipedia/en/3/33/Newshour_%28BBC_World_Service%29_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
 },
 "show|x|newsline|any|": {
 "as": "News Line",
@@ -390,6 +460,13 @@
 "title": "Review",
 "ts": 1798216168,
 "url": "https://m.media-amazon.com/images/M/MV5BNDgxOWI4NDYtMWRjNS00NjIyLTkxZWUtYTg3ZTMzNDNjNDdlXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|robogobo|any|": {
+"as": "RoboGobo",
+"source": "imdb",
+"title": "RoboGobo",
+"ts": 1798243245,
+"url": "https://m.media-amazon.com/images/M/MV5BZDNlNWZjOTgtOWQ4Mi00OGJjLTg2ODMtNzRkM2Q2OWQ1MTcxXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 },
 "show|x|roya|any|": {
 "as": "Roya",
@@ -586,5 +663,12 @@
 "title": "Wydarzenia",
 "ts": 1798216013,
 "url": "https://m.media-amazon.com/images/M/MV5BNDUxMTJjMDktNzY3NC00NmYyLWIzNDktZmJlZmU1ODM2NTI1XkEyXkFqcGc@._V1_QL75_UX400_.jpg"
+},
+"show|x|zigandsharko|any|": {
+"as": "Zig & Sharko",
+"source": "imdb",
+"title": "Zig & Sharko",
+"ts": 1798242991,
+"url": "https://m.media-amazon.com/images/M/MV5BODZiMzEzYTMtYThiZC00NzE1LTk2NTQtYTUwMTk3ZDMwZGVjXkEyXkFqcGc@._V1_QL75_UX400_.jpg"
 }
 }
