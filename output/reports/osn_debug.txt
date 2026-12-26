@@ -1,0 +1,15 @@
+es",hd:"genre_hd",other:"genre_other",sports:"genre_sports",documentary:"genre_documentary"}[e.toLowerCase().trim()]||e;return(0,i.getLocalizedText)(r,k)||e},T=(0,r.useCallback)(async()=>{let e=(0,i.getLocalizedText)("genre_all",k);if(!n||""===n.trim())return u(!0),[e];u(!1);try{let t=await fetch(`/apidata/channels?platform=${n}`);if(t.ok){let r=await t.text(),n=JSON.parse((0,a.decryptClient)(JSON.parse(r).encrypted)),i=new Set;i.add(e),n.forEach(e=>{e.genre&&Array.isArray(e.genre)&&e.genre.forEach(e=>{if(e&&e.trim()){let t,r=(t=e.trim().toLowerCase().trim(),"lifestyle"===t||"factual"===t||"music"===t||"news"
+
+,other:"genre_other",sports:"genre_sports",documentary:"genre_documentary"}[e.toLowerCase().trim()]||e;return(0,i.getLocalizedText)(r,k)||e},T=(0,r.useCallback)(async()=>{let e=(0,i.getLocalizedText)("genre_all",k);if(!n||""===n.trim())return u(!0),[e];u(!1);try{let t=await fetch(`/apidata/channels?platform=${n}`);if(t.ok){let r=await t.text(),n=JSON.parse((0,a.decryptClient)(JSON.parse(r).encrypted)),i=new Set;i.add(e),n.forEach(e=>{e.genre&&Array.isArray(e.genre)&&e.genre.forEach(e=>{if(e&&e.trim()){let t,r=(t=e.trim().toLowerCase().trim(),"lifestyle"===t||"factual"===t||"music"===t||"news"===t||"spo
+
+f(t){if(t===P)return;e4.current=!1,e2.current.clear(),U([]),X([]),A([]),J(!0),eF(!1),K(!0),ec(!1),eI(!1),eA(!1);let e=new Date;G(e),p(e),F("Categories"),g("Categories"),em.current=!1,H(t)}},[P]),e5=(0,r.useCallback)(async()=>{if(P)try{J(!0),eF(!1),ec(!1),eI(!1),eA(!1),Date.now();let e=await fetch(`/apidata/channels?platform=${P}`);if(e.ok){let t=await e.text(),r=JSON.parse(t),n=r.encrypted?JSON.parse((0,a.decryptClient)(r.encrypted)):r.data;A(n),Z(!1),et("");let i=h(),o=m(),l=d();F(i||"Categories"),o.getTime()!==B.getTime()&&G(o),H(l);let s=[],c=[];for(let e=0;e<n.length;e++)s.push([]),c.push(!0);U(s),X(c),K(
+
+urn;e4.current=!1,e2.current.clear(),U([]),X([]),A([]),J(!0),eF(!1),K(!0),ec(!1),eI(!1),eA(!1);let e=new Date;G(e),p(e),F("Categories"),g("Categories"),em.current=!1,H(t)}},[P]),e5=(0,r.useCallback)(async()=>{if(P)try{J(!0),eF(!1),ec(!1),eI(!1),eA(!1),Date.now();let e=await fetch(`/apidata/channels?platform=${P}`);if(e.ok){let t=await e.text(),r=JSON.parse(t),n=r.encrypted?JSON.parse((0,a.decryptClient)(r.encrypted)):r.data;A(n),Z(!1),et("");let i=h(),o=m(),l=d();F(i||"Categories"),o.getTime()!==B.getTime()&&G(o),H(l);let s=[],c=[];for(let e=0;e<n.length;e++)s.push([]),c.push(!0);U(s),X(c),K(!1)}else{l
+
+PLATFORM Android: 76 channels, 76 new
+
+PLATFORM Others: HTTP Error 500: Internal Server Error
+
+PLATFORM Other: HTTP Error 500: Internal Server Error
+
+PLATFORM others: HTTP Error 500: Internal Server Error

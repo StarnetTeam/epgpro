@@ -8,7 +8,7 @@ nilesat 7.0w,5 Movies,5Movies,arab,ar,satellite,11785,V,27500,1803,,
 nilesat 7.0w,[ NEMRAWY ],,arab,ar,satellite,12729,H,27500,7501,,
 nilesat 7.0w,A TV,A TV,arab,ar,satellite,12207,V,27500,3212,,
 nilesat 7.0w,A3 HD,TV3,arab,ar,satellite,11680,H,27500,25,,
-nilesat 7.0w,Abu Dhabi TV HD,Abu Dhabi TV,arab,ar,satellite,11411,H,30000,1,egypt:AbuDhabiTV.eg,ar
+nilesat 7.0w,Abu Dhabi TV HD,Abu Dhabi TV,arab,ar,satellite,11411,H,30000,1,elcinema:1136,ar
 nilesat 7.0w,AD Nat Geo HD,National Geographic Abu Dhabi,arab,ar,satellite,11411,H,30000,8,uae:NatGeoAbuDhabi.ae,en
 nilesat 7.0w,AD Sport 1 HD,Abu Dhabi Sports 1,arab,ar,satellite,11411,H,30000,5,saudiarabia:ADSports1Ar.sa,ar
 nilesat 7.0w,AD Sport 2 HD,Abu Dhabi Sports 2,arab,ar,satellite,11411,H,30000,6,saudiarabia:ADSports2Ar.sa,ar
@@ -30,13 +30,13 @@ nilesat 7.0w,Al Ahly HD,Al Ahly TV,arab,ar,satellite,11747,V,27500,106,uae:AlAhl
 nilesat 7.0w,Al Alam HD,Al Alam,arab,ar,satellite,11900,V,27500,1619,,
 nilesat 7.0w,Al Alam Syria,,arab,ar,satellite,12207,V,27500,3213,,
 nilesat 7.0w,Al Aoula inter,,arab,ar,satellite,12207,V,27500,3210,,
-nilesat 7.0w,Al Arabiya,Alarabiya,arab,ar,satellite,11747,V,27500,107,saudiarabia:AlArabiyaAr.sa,ar
+nilesat 7.0w,Al Arabiya,Alarabiya,arab,ar,satellite,11747,V,27500,107,osn-ar:9970,ar
 nilesat 7.0w,Al Arabiya Business,Al Arabiya Business,arab,ar,satellite,11475,V,27500,12,saudiarabia:AlArabiyaBusinessAr.sa,ar
 nilesat 7.0w,Al Arabiya Business,Al Arabiya Business,arab,ar,satellite,11475,V,27500,12,saudiarabia:AlArabiyaBusinessAr.sa,ar
-nilesat 7.0w,Al ARABY 2 TV HD,Al Araby TV 2,arab,ar,satellite,12034,H,27500,706,egypt:AlarabyTV2.eg,ar
-nilesat 7.0w,Al ARABY 2 TV HD,Al Araby TV 2,arab,ar,satellite,11938,V,29999,2823,egypt:AlarabyTV2.eg,ar
-nilesat 7.0w,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,12646,H,27500,3800,saudiarabia:AlArabyTVAr.sa,ar
-nilesat 7.0w,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,10971,H,27500,5190,saudiarabia:AlArabyTVAr.sa,ar
+nilesat 7.0w,Al ARABY 2 TV HD,Al Araby TV 2,arab,ar,satellite,12034,H,27500,706,elcinema:1382,ar
+nilesat 7.0w,Al ARABY 2 TV HD,Al Araby TV 2,arab,ar,satellite,11938,V,29999,2823,elcinema:1382,ar
+nilesat 7.0w,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,12646,H,27500,3800,osn-ar:3800,ar
+nilesat 7.0w,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,10971,H,27500,5190,osn-ar:3800,ar
 nilesat 7.0w,AL BAHRANY TV,,arab,ar,satellite,10727,H,27500,4780,,
 nilesat 7.0w,AL BASHA AFLAM,,arab,ar,satellite,11678,V,27500,7030,,
 nilesat 7.0w,AL BASHA CINEMA,,arab,ar,satellite,11678,V,27500,8010,,
@@ -45,16 +45,16 @@ nilesat 7.0w,AL BASHA HEKAYAT,,arab,ar,satellite,11678,V,27500,6680,,
 nilesat 7.0w,AL BASHA MOSLSLAT,,arab,ar,satellite,11678,V,27500,6630,,
 nilesat 7.0w,Al Basira,,arab,ar,satellite,10815,H,27500,16,,
 nilesat 7.0w,Al Basra,,arab,ar,satellite,11137,V,27500,7302,,
-nilesat 7.0w,AL DAFRA HD,,arab,ar,satellite,12322,V,30000,6611,,
+nilesat 7.0w,AL DAFRA HD,,arab,ar,satellite,12322,V,30000,6611,elcinema:1264,ar
 nilesat 7.0w,Al Dawaar,,arab,ar,satellite,12563,V,27500,221,uae:AlDawaar.ae,en
 nilesat 7.0w,Al Ekhbaria HD,,arab,ar,satellite,12284,V,27500,2604,uae:Ekhbaria.ae,en
 nilesat 7.0w,Al Eman,,arab,ar,satellite,11137,H,27500,2720,,
-nilesat 7.0w,Al Emarat TV HD,,arab,ar,satellite,11411,H,30000,2,saudiarabia:AlEmaratAr.sa,ar
+nilesat 7.0w,Al Emarat TV HD,,arab,ar,satellite,11411,H,30000,2,elcinema:1135,ar
 nilesat 7.0w,Al Fath Sonnah TV,Alfath Sonnah TV,arab,ar,satellite,11900,V,27500,1607,,
 nilesat 7.0w,Al Forat HD,Al Forat TV,arab,ar,satellite,11137,V,27500,7316,uae:AlForat.ae,en
 nilesat 7.0w,Al Ghad Channel,Al Ghad TV,arab,ar,satellite,11900,V,27500,1617,uae:AlGhad.ae,other
 nilesat 7.0w,Al Ghadeer,Alghadeer TV,arab,ar,satellite,10892,H,27500,4,uae:AlghadeerTV.ae,en
-nilesat 7.0w,AL HADATH HD,Al Hadath,arab,ar,satellite,12322,V,30000,6601,saudiarabia:AlHadathAr.sa,ar
+nilesat 7.0w,AL HADATH HD,Al Hadath,arab,ar,satellite,12322,V,30000,6601,osn-ar:9910,ar
 nilesat 7.0w,AL HAQEQA AL DAWLIAH,,arab,ar,satellite,12399,V,27500,4182,uae:AlHaqeqaAlDawliah.ae,en
 nilesat 7.0w,Al Hiwar TV,Al Hiwar TV,arab,ar,satellite,10971,H,27500,5200,uae:AlHiwarTV.ae,en
 nilesat 7.0w,Al Jazeera Documentary HD,Al Jazeera Documentary,arab,ar,satellite,12521,H,27500,505,uae:AlJazeeraDocumentary.ae,en
@@ -68,15 +68,15 @@ nilesat 7.0w,Al Jazeera Live HD,,arab,ar,satellite,10971,V,27500,403,,
 nilesat 7.0w,Al Jazeera Now HD,,arab,ar,satellite,12521,H,27500,502,,
 nilesat 7.0w,Al Jazeera Now HD,,arab,ar,satellite,10971,V,27500,402,,
 nilesat 7.0w,Al joumhouriya,Al Joumhouriya TV,arab,ar,satellite,12054,V,27500,2203,,
-nilesat 7.0w,Al Kahera Wal Nas 1,Al Kahera Wal Nas,arab,ar,satellite,11766,H,27500,490,egypt:AlKaheraWalNasTVAr.eg,ar
-nilesat 7.0w,Al Kahera Wal Nas 2,Al Kahera Wal Nas 2,arab,ar,satellite,12015,V,27500,1301,egypt:AlKaheraWalNasTV2Ar.eg,ar
+nilesat 7.0w,Al Kahera Wal Nas 1,Al Kahera Wal Nas,arab,ar,satellite,11766,H,27500,490,elcinema:1174,ar
+nilesat 7.0w,Al Kahera Wal Nas 2,Al Kahera Wal Nas 2,arab,ar,satellite,12015,V,27500,1301,elcinema:1252,ar
 nilesat 7.0w,Al Karama News,,arab,ar,satellite,11637,V,27500,32,,
 nilesat 7.0w,Al Karma Family,Alkarma TV Family,arab,ar,satellite,10815,H,27500,27,,
 nilesat 7.0w,Al Kawthar HD,Al-Kawthar TV,arab,ar,satellite,11900,V,27500,1604,uae:AlKawtharTV.ae,en
 nilesat 7.0w,AL KERAZA TV,Alkeraza TV,arab,ar,satellite,12646,H,27500,3850,,
 nilesat 7.0w,Al Kout TV,,arab,ar,satellite,10727,H,27500,4990,,
 nilesat 7.0w,Al Mashhad,Al Mashhad,arab,ar,satellite,12322,V,30000,6618,uae:AlMashhad.ae,en
-nilesat 7.0w,Al Masryia HD,,arab,ar,satellite,12054,V,27500,2204,,
+nilesat 7.0w,Al Masryia HD,,arab,ar,satellite,12054,V,27500,2204,elcinema:1119,ar
 nilesat 7.0w,Al Mawsleya HD,Al Mawsleya TV,arab,ar,satellite,11137,V,27500,7301,,
 nilesat 7.0w,Al Mayadeen HD,Al Mayadeen TV,arab,ar,satellite,11641,H,27500,303,uae:AlMayadeen.ae,other
 nilesat 7.0w,Al Mayadeen HD,Al Mayadeen TV,arab,ar,satellite,11392,V,27500,7003,uae:AlMayadeen.ae,other
@@ -91,7 +91,7 @@ nilesat 7.0w,Al Quran,Alquran,arab,ar,satellite,11258,H,27500,457,,
 nilesat 7.0w,Al Rabiaa TV,Al Rabiaa TV,arab,ar,satellite,10892,H,27500,49,uae:AlRabiaa.ae,en
 nilesat 7.0w,Al Rabiaa TV,Al Rabiaa TV,arab,ar,satellite,10886,H,27500,49,uae:AlRabiaa.ae,en
 nilesat 7.0w,AL RAHMA,Al Rahma,arab,ar,satellite,10873,V,27500,8001,,
-nilesat 7.0w,AL RASHEED TV HD,Al Rasheed TV,arab,ar,satellite,11315,V,27500,4,egypt:Alrasheed.eg,ar
+nilesat 7.0w,AL RASHEED TV HD,Al Rasheed TV,arab,ar,satellite,11315,V,27500,4,elcinema:1306,ar
 nilesat 7.0w,Al Rayyan Al Qadeem HD,,arab,ar,satellite,12521,H,27500,511,uae:AlRayyanAlQadeem.ae,en
 nilesat 7.0w,Al Rayyan HD,Al Rayyan TV,arab,ar,satellite,12521,H,27500,510,uae:AlRayyan.ae,en
 nilesat 7.0w,AL Resala,,arab,ar,satellite,12226,H,27500,2109,uae:AlResala.ae,en
@@ -101,7 +101,7 @@ nilesat 7.0w,Al Sahat,Al-Sahat TV,arab,ar,satellite,11096,H,27500,4,uae:AlSahatT
 nilesat 7.0w,AL SAYEDAH TV,,arab,ar,satellite,11559,V,27500,2520,,
 nilesat 7.0w,AL Shams 1,,arab,ar,satellite,12054,V,27500,2201,,
 nilesat 7.0w,AL Shams 2,,arab,ar,satellite,12015,V,27500,1312,,
-nilesat 7.0w,AL SHARQIYA HD,Al Sharqiya,arab,ar,satellite,11315,V,27500,1,egypt:AlSharqiya.eg,ar
+nilesat 7.0w,AL SHARQIYA HD,Al Sharqiya,arab,ar,satellite,11315,V,27500,1,elcinema:1269,ar
 nilesat 7.0w,AL SHARQIYA NEWS HD,Al Sharqiya News,arab,ar,satellite,10892,H,27500,33,uae:AlSharqiyaNews.ae,en
 nilesat 7.0w,AL SHARQIYA NEWS HD,Al Sharqiya News,arab,ar,satellite,10886,H,27500,33,uae:AlSharqiyaNews.ae,en
 nilesat 7.0w,AL SHASHA  DRAMA,,arab,ar,satellite,11678,V,27500,8020,uae:AlShashaDrama.ae,en
@@ -113,9 +113,9 @@ nilesat 7.0w,AL SHASHA REWAYAT,,arab,ar,satellite,11678,V,27500,6580,,
 nilesat 7.0w,AL SHIFAA TV,,arab,ar,satellite,12604,V,27500,4036,,
 nilesat 7.0w,AL SIRAT TV,,arab,ar,satellite,11603,H,27500,223,,
 nilesat 7.0w,Al Sukariya Classic,,arab,ar,satellite,11678,V,27500,6690,,
-nilesat 7.0w,AL SUMARIA HD,Alsumaria,arab,ar,satellite,11315,V,27500,5,egypt:AlsumariaAr.eg,ar
+nilesat 7.0w,AL SUMARIA HD,Alsumaria,arab,ar,satellite,11315,V,27500,5,elcinema:1301,ar
 nilesat 7.0w,Al TALEAA HD,Altaleaa TV,arab,ar,satellite,11334,H,27500,715,uae:AltaleaaTV.ae,en
-nilesat 7.0w,Al Thania,Althania,arab,ar,satellite,11938,V,29999,2826,egypt:AlthaniaAr.eg,ar
+nilesat 7.0w,Al Thania,Althania,arab,ar,satellite,11938,V,29999,2826,elcinema:1398,ar
 nilesat 7.0w,Al Thaqafeya,,arab,ar,satellite,12360,V,27500,104,,
 nilesat 7.0w,Al Watania 24,,arab,ar,satellite,12687,H,27500,1570,,
 nilesat 7.0w,Al Watania 24,,arab,ar,satellite,11637,V,27500,43,,
@@ -136,9 +136,9 @@ nilesat 7.0w,Al-Mahdi,Al-Mahdi TV,arab,ar,satellite,10971,H,27500,5220,uae:AlMah
 nilesat 7.0w,Al-Majd3,,arab,ar,satellite,12054,V,27500,2218,,
 nilesat 7.0w,Al-Marjaeyoun TV,,arab,ar,satellite,12688,V,27500,1120,,
 nilesat 7.0w,AL-MUSTAKILA,,arab,ar,satellite,11430,V,27500,1205,,
-nilesat 7.0w,Al-Nahar Drama,Al-Nahar Drama,arab,ar,satellite,11785,V,27500,1802,egypt:AlNaharDramaAr.eg,ar
+nilesat 7.0w,Al-Nahar Drama,Al-Nahar Drama,arab,ar,satellite,11785,V,27500,1802,elcinema:1223,ar
 nilesat 7.0w,Al-Nahar Life,,arab,ar,satellite,11747,V,27500,110,,
-nilesat 7.0w,Al-Nahar One,Al-Nahar,arab,ar,satellite,11785,V,27500,1801,egypt:AlNaharTV.eg,ar
+nilesat 7.0w,Al-Nahar One,Al-Nahar,arab,ar,satellite,11785,V,27500,1801,elcinema:1193,ar
 nilesat 7.0w,Al-Shaaer TV,Alshaaer TV,arab,ar,satellite,10971,H,27500,5780,uae:AlshaaerTV.ae,en
 nilesat 7.0w,Al-Shahed TV HD,Alshahed TV,arab,ar,satellite,12688,V,27500,1100,,
 nilesat 7.0w,AL24 News,AL24 News,arab,ar,satellite,10922,V,27500,2032,uae:Al24News.ae,en
@@ -168,8 +168,8 @@ nilesat 7.0w,ALHAQIQA,,arab,ar,satellite,12399,V,27500,4194,,
 nilesat 7.0w,Alhara,,arab,ar,satellite,12563,V,27500,211,,
 nilesat 7.0w,ALHAWYAH TV,Al-Hawyah,arab,ar,satellite,11096,H,27500,6,uae:AlHawyah.ae,en
 nilesat 7.0w,Alhayat Drama,Alhayat Drama,arab,ar,satellite,11785,V,27500,1807,uae:AlHayahMosalsalat.ae,en
-nilesat 7.0w,AlHayat HD,Alhayat TV,arab,ar,satellite,11862,V,27500,201,egypt:AlhayatTV.eg,ar
-nilesat 7.0w,AlHayat HD,Alhayat TV,arab,ar,satellite,12207,V,27500,3204,egypt:AlhayatTV.eg,ar
+nilesat 7.0w,AlHayat HD,Alhayat TV,arab,ar,satellite,11862,V,27500,201,elcinema:1137,ar
+nilesat 7.0w,AlHayat HD,Alhayat TV,arab,ar,satellite,12207,V,27500,3204,elcinema:1137,ar
 nilesat 7.0w,ALHIJAZ TV,,arab,ar,satellite,11559,V,27500,2540,,
 nilesat 7.0w,Alhujja TV,,arab,ar,satellite,11559,V,27500,2280,,
 nilesat 7.0w,Alhurra HD,Alhurra,arab,ar,satellite,11258,H,27500,441,,
@@ -207,10 +207,10 @@ nilesat 7.0w,AlNassr media,,arab,ar,satellite,11958,H,27500,847,,
 nilesat 7.0w,AlQanat9,Al Qanat 9,arab,ar,satellite,12687,H,27500,1640,uae:AlQanat9.ae,en
 nilesat 7.0w,AlQuba Alkhadra,,arab,ar,satellite,12688,V,27500,740,,
 nilesat 7.0w,ALRAHMAN,,arab,ar,satellite,12399,V,27500,4134,,
-nilesat 7.0w,Alrai TV,Alrai TV,arab,ar,satellite,11678,V,27500,6670,uae:AlRaiTV.ae,en
+nilesat 7.0w,Alrai TV,Alrai TV,arab,ar,satellite,11678,V,27500,6670,osn-ar:9043,ar
 nilesat 7.0w,ALS3YDA MADEEH,,arab,ar,satellite,12563,V,27500,236,uae:Als3ydaMadeeh.ae,en
 nilesat 7.0w,ALSA3EED,,arab,ar,satellite,11179,V,27500,7405,,
-nilesat 7.0w,AlSaeedah,Al-Saeedah,arab,ar,satellite,11900,V,27500,1608,egypt:AlSaeedah.eg,ar
+nilesat 7.0w,AlSaeedah,Al-Saeedah,arab,ar,satellite,11900,V,27500,1608,elcinema:1339,ar
 nilesat 7.0w,ALSahraa HD,Al Sahraa TV,arab,ar,satellite,12207,V,27500,3214,uae:AlSahraaTV.ae,en
 nilesat 7.0w,Alsay3da,,arab,ar,satellite,10815,H,27500,50,,
 nilesat 7.0w,ALSHABAB,,arab,ar,satellite,11258,H,27500,459,,
@@ -224,7 +224,7 @@ nilesat 7.0w,ALWESAM  TV,Alwesam TV,arab,ar,satellite,12688,V,27500,1160,,
 nilesat 7.0w,Alyaum TV,Al Yaum TV,arab,ar,satellite,12687,H,27500,1480,,
 nilesat 7.0w,Alzrga,,arab,ar,satellite,12688,V,27500,670,uae:Alzrga.ae,en
 nilesat 7.0w,AmharaSat TV,,arab,ar,satellite,11559,V,27500,2630,,
-nilesat 7.0w,Amman TV,Amman TV,arab,ar,satellite,11958,H,27500,800,egypt:Amman.eg,ar
+nilesat 7.0w,Amman TV,Amman TV,arab,ar,satellite,11958,H,27500,800,elcinema:1298,ar
 nilesat 7.0w,Amozhgary TV,Amozhgary TV,arab,ar,satellite,11637,V,27500,21,,
 nilesat 7.0w,Ana Sooria,,arab,ar,satellite,11559,V,27500,2310,,
 nilesat 7.0w,ANC,ANC,arab,ar,satellite,12379,H,30000,5681,,
@@ -253,7 +253,7 @@ nilesat 7.0w,BAGHDAD TV,,arab,ar,satellite,11564,H,27500,6120,uae:BaghdadTV.ae,e
 nilesat 7.0w,BAGHDAD TV,,arab,ar,satellite,11938,V,29999,2819,uae:BaghdadTV.ae,en
 nilesat 7.0w,Bahia TV,Bahia TV,arab,ar,satellite,10922,V,27500,2024,uae:BahiaTV.ae,en
 nilesat 7.0w,Bahrain International HD,Bahrain International,arab,ar,satellite,12729,H,27500,7525,uae:BahrainInternational.ae,en
-nilesat 7.0w,Bahrain TV HD,Bahrain TV,arab,ar,satellite,12729,H,27500,7523,saudiarabia:BahrainTVAr.sa,ar
+nilesat 7.0w,Bahrain TV HD,Bahrain TV,arab,ar,satellite,12729,H,27500,7523,osn-ar:9013,ar
 nilesat 7.0w,BANGAWAZ TV,Bangawaz TV,arab,ar,satellite,11354,V,27500,1013,uae:BangawazTV.ae,en
 nilesat 7.0w,Baynounah TV,Baynounah TV,arab,ar,satellite,11411,H,30000,10,uae:BaynounahTV.ae,en
 nilesat 7.0w,BBC Arabic,BBC Arabic,arab,ar,satellite,12207,V,27500,3203,saudiarabia:BBCArabicAr.sa,ar
@@ -295,8 +295,8 @@ nilesat 7.0w,BERBERE TV,,arab,ar,satellite,11488,H,27500,1503,,
 nilesat 7.0w,BIGG TV,,arab,ar,satellite,11526,H,27500,301,saudiarabia:Bigg.sa,en
 nilesat 7.0w,BIN OTHAIMEEN,Bin Othaimeen,arab,ar,satellite,11137,V,27500,7305,uae:BinOthaimeen.ae,en
 nilesat 7.0w,Blippi  Friends,,arab,ar,satellite,12170,V,30000,4514,,
-nilesat 7.0w,Bloomberg Originals,Bloomberg Originals,arab,ar,satellite,12170,V,30000,4512,saudiarabia:BloombergOriginalsAr.sa,ar
-nilesat 7.0w,Bloomberg TV,Bloomberg TV,arab,ar,satellite,12170,V,30000,4516,saudiarabia:BloombergAr.sa,ar
+nilesat 7.0w,Bloomberg Originals,Bloomberg Originals,arab,ar,satellite,12170,V,30000,4512,osn-ar:4512,ar
+nilesat 7.0w,Bloomberg TV,Bloomberg TV,arab,ar,satellite,12170,V,30000,4516,osn-ar:4516,ar
 nilesat 7.0w,BN TV,,arab,ar,satellite,12688,V,27500,590,,
 nilesat 7.0w,Cairo Plus Alyoum,,arab,ar,satellite,12646,H,27500,3940,,
 nilesat 7.0w,Cairo Plus Cinema,,arab,ar,satellite,12646,H,27500,3910,,
@@ -305,14 +305,14 @@ nilesat 7.0w,Canal algerie HD,TV2,arab,ar,satellite,11680,H,27500,2,uae:CanalAlg
 nilesat 7.0w,Cartoon Network,,arab,ar,satellite,11137,V,27500,7323,osn-ar:4507,ar
 nilesat 7.0w,Cartoon Network,,arab,ar,satellite,12170,V,30000,4507,osn-ar:4507,ar
 nilesat 7.0w,Cartoonito,,arab,ar,satellite,12379,H,30000,5672,osn-ar:5672,ar
-nilesat 7.0w,CBC Drama,CBC Drama,arab,ar,satellite,11862,V,27500,205,egypt:CBCDramaAr.eg,ar
-nilesat 7.0w,CBC HD,CBC,arab,ar,satellite,12092,V,27500,4903,egypt:CBCAr.eg,ar
+nilesat 7.0w,CBC Drama,CBC Drama,arab,ar,satellite,11862,V,27500,205,elcinema:1199,ar
+nilesat 7.0w,CBC HD,CBC,arab,ar,satellite,12092,V,27500,4903,elcinema:1198,ar
 nilesat 7.0w,CBC Sofra,CBC Sofra,arab,ar,satellite,11862,V,27500,204,saudiarabia:CBCSofraAr.sa,ar
 nilesat 7.0w,CGTN HD,CGTN,arab,ar,satellite,12015,V,27500,1302,uae:CGTN.ae,en
 nilesat 7.0w,CGTN-Arabic HD,CGTN Arabic,arab,ar,satellite,12015,V,27500,1310,uae:CGTNArabic.ae,other
 nilesat 7.0w,Channel 8 ARA,,arab,ar,satellite,11334,H,27500,720,,
 nilesat 7.0w,CHANNEL8,Channel8,arab,ar,satellite,11678,V,27500,6620,uae:Channel8.ae,en
-nilesat 7.0w,Cima,Cima,arab,ar,satellite,12034,H,27500,701,egypt:CimaAr.eg,ar
+nilesat 7.0w,Cima,Cima,arab,ar,satellite,12034,H,27500,701,elcinema:1176,ar
 nilesat 7.0w,Cinema 1,Cinema 1,arab,ar,satellite,12379,H,30000,5675,uae:AlfaCinema.ae,en
 nilesat 7.0w,Cinema 2,Cinema 2,arab,ar,satellite,12379,H,30000,5676,,
 nilesat 7.0w,Cinema One Global,Cinema One Global,arab,ar,satellite,12379,H,30000,5679,,
@@ -340,9 +340,9 @@ nilesat 7.0w,Discovery Family,Discovery Family,arab,ar,satellite,12170,V,30000,4
 nilesat 7.0w,Discovery IDX HD,,arab,ar,satellite,12379,H,30000,5668,osn-ar:5668,ar
 nilesat 7.0w,Discovery Travel Channel,,arab,ar,satellite,12170,V,30000,4508,osn-ar:4508,ar
 nilesat 7.0w,Diwan,Diwan TV,arab,ar,satellite,11179,V,27500,7408,,
-nilesat 7.0w,dmc drama,DMC Drama,arab,ar,satellite,12092,V,27500,4905,egypt:DMCDRAMAAr.eg,ar
-nilesat 7.0w,dmc HD,DMC,arab,ar,satellite,12092,V,27500,4901,egypt:DMCAr.eg,ar
-nilesat 7.0w,dmc HD,DMC,arab,ar,satellite,12092,V,27500,4902,egypt:DMCAr.eg,ar
+nilesat 7.0w,dmc drama,DMC Drama,arab,ar,satellite,12092,V,27500,4905,elcinema:1292,ar
+nilesat 7.0w,dmc HD,DMC,arab,ar,satellite,12092,V,27500,4901,elcinema:1290,ar
+nilesat 7.0w,dmc HD,DMC,arab,ar,satellite,12092,V,27500,4902,elcinema:1290,ar
 nilesat 7.0w,Dolly Alyoom,,arab,ar,satellite,11678,V,27500,7080,uae:DollyAlyoom.ae,en
 nilesat 7.0w,Dolly cinema,,arab,ar,satellite,11678,V,27500,8040,uae:DollyCinema.ae,en
 nilesat 7.0w,Dolly Drama,,arab,ar,satellite,11678,V,27500,7050,uae:DollyDrama.ae,en
@@ -356,17 +356,17 @@ nilesat 7.0w,DUBAI RACING 1 HD,,arab,ar,satellite,12418,H,30000,7,uae:DubaiRacin
 nilesat 7.0w,DUBAI RACING 2 HD,Dubai Racing 2,arab,ar,satellite,12418,H,30000,8,uae:DubaiRacing2.ae,en
 nilesat 7.0w,DUBAI SPORTS 1 HD,Dubai Sports 1,arab,ar,satellite,12418,H,30000,5,uae:DubaiSports1.ae,en
 nilesat 7.0w,DUBAI SPORTS 2 HD,Dubai Sports 2,arab,ar,satellite,12418,H,30000,6,saudiarabia:DubaiSports2Ar.sa,ar
-nilesat 7.0w,Dubai TV HD,Dubai TV,arab,ar,satellite,12418,H,30000,1,egypt:DubaiTV.eg,ar
+nilesat 7.0w,Dubai TV HD,Dubai TV,arab,ar,satellite,12418,H,30000,1,elcinema:1169,ar
 nilesat 7.0w,DW Arabia HD,,arab,ar,satellite,11137,H,27500,2712,uae:DWArabia.ae,other
 nilesat 7.0w,Dzair 7 Rokya,,arab,ar,satellite,11958,H,27500,809,,
 nilesat 7.0w,Echorouk News,Echorouk News,arab,ar,satellite,10922,V,27500,2021,uae:EchoroukNews.ae,en
-nilesat 7.0w,Echorouk TV,Echorouk TV,arab,ar,satellite,10922,V,27500,2022,egypt:EchoroukTV.eg,ar
-nilesat 7.0w,eClutch Access,,arab,ar,satellite,11526,H,27500,304,saudiarabia:eClutchAccess.sa,other
-nilesat 7.0w,eClutch Arabic,eCLUTCH Arabic,arab,ar,satellite,11526,H,27500,303,saudiarabia:eClutchArabic.sa,other
+nilesat 7.0w,Echorouk TV,Echorouk TV,arab,ar,satellite,10922,V,27500,2022,elcinema:1315,ar
+nilesat 7.0w,eClutch Access,,arab,ar,satellite,11526,H,27500,304,osn-ar:6607,ar
+nilesat 7.0w,eClutch Arabic,eCLUTCH Arabic,arab,ar,satellite,11526,H,27500,303,osn-ar:6613,ar
 nilesat 7.0w,eClutch Live,,arab,ar,satellite,11526,H,27500,306,,
-nilesat 7.0w,eClutch Live 2,eCLUTCH Live 2,arab,ar,satellite,11526,H,27500,308,saudiarabia:eClutchLIVE2.sa,other
+nilesat 7.0w,eClutch Live 2,eCLUTCH Live 2,arab,ar,satellite,11526,H,27500,308,osn-ar:6612,ar
 nilesat 7.0w,EDUC 1,,arab,ar,satellite,11179,V,27500,7410,,
-nilesat 7.0w,Egyptian TV HD,Egyptian TV,arab,ar,satellite,11823,V,27500,1105,egypt:EgyptianTV.eg,ar
+nilesat 7.0w,Egyptian TV HD,Egyptian TV,arab,ar,satellite,11823,V,27500,1105,elcinema:1101,ar
 nilesat 7.0w,EI JUMHURIA TV,,arab,ar,satellite,11449,H,27500,106,,
 nilesat 7.0w,Ein Drama,,arab,ar,satellite,12563,V,27500,254,,
 nilesat 7.0w,El barlamaniya,TV9,arab,ar,satellite,11680,H,27500,9,,
@@ -392,7 +392,7 @@ nilesat 7.0w,El3rosa Moslslat,,arab,ar,satellite,11678,V,27500,8130,,
 nilesat 7.0w,Elfadjer drama Dz,,arab,ar,satellite,12646,H,27500,3840,,
 nilesat 7.0w,Elkholasa mosalsalat,,arab,ar,satellite,10873,V,27500,8004,,
 nilesat 7.0w,Elkhoulasa Drama,,arab,ar,satellite,12563,V,27500,208,,
-nilesat 7.0w,ELMEHWAR-HD,El Mehwar Channel,arab,ar,satellite,11137,V,27500,7308,egypt:Mehwar.eg,ar
+nilesat 7.0w,ELMEHWAR-HD,El Mehwar Channel,arab,ar,satellite,11137,V,27500,7308,elcinema:1145,ar
 nilesat 7.0w,ELMOLED,El Moled,arab,ar,satellite,10873,V,27500,8033,uae:ElMoled.ae,en
 nilesat 7.0w,Elzaeem Cinema,,arab,ar,satellite,11678,V,27500,8090,uae:ElzaeemCinema.ae,en
 nilesat 7.0w,Elzaeem Drama,,arab,ar,satellite,11678,V,27500,8070,uae:ElzaeemDrama.ae,en
@@ -402,7 +402,7 @@ nilesat 7.0w,ERIPM,ERIPM,arab,ar,satellite,11603,H,27500,604,,
 nilesat 7.0w,Eriteria TV,,arab,ar,satellite,11137,V,27500,7306,,
 nilesat 7.0w,ESAN TV,,arab,ar,satellite,11564,H,27500,6250,,
 nilesat 7.0w,ESAN TV,,arab,ar,satellite,11449,H,27500,108,,
-nilesat 7.0w,ESport 24,,arab,ar,satellite,11526,H,27500,305,saudiarabia:Esport24Ar.sa,en
+nilesat 7.0w,ESport 24,,arab,ar,satellite,11526,H,27500,305,osn-ar:6609,ar
 nilesat 7.0w,Extra Live SD,Extra Live,arab,ar,satellite,12092,V,27500,4906,uae:ExtraLive.ae,other
 nilesat 7.0w,Extra News HD,Extra News,arab,ar,satellite,11862,V,27500,203,uae:ExtraNews.ae,en
 nilesat 7.0w,Faith TV,Faith TV,arab,ar,satellite,11603,H,27500,603,,
@@ -410,7 +410,7 @@ nilesat 7.0w,Falastini.tv,Falastini TV,arab,ar,satellite,10971,H,27500,5680,uae:
 nilesat 7.0w,falestinona TV,Falestinona Channel,arab,ar,satellite,12688,V,27500,1140,uae:FalestinonaTV.ae,other
 nilesat 7.0w,Fann,Fann,arab,ar,satellite,12379,H,30000,5667,,
 nilesat 7.0w,Fatafeat,Fatafeat,arab,ar,satellite,12170,V,30000,4510,osn-ar:4510,ar
-nilesat 7.0w,Food Network,,arab,ar,satellite,12170,V,30000,4511,saudiarabia:FoodNetworkAr.sa,ar
+nilesat 7.0w,Food Network,,arab,ar,satellite,12170,V,30000,4511,osn-ar:4511,ar
 nilesat 7.0w,Fox Be Elaraby TV,,arab,ar,satellite,11678,V,27500,6490,,
 nilesat 7.0w,Fox Drama,,arab,ar,satellite,12646,H,27500,3900,,
 nilesat 7.0w,FR HD,,arab,ar,satellite,11137,V,27500,7315,,
@@ -418,13 +418,13 @@ nilesat 7.0w,France 24,France 24,arab,ar,satellite,12207,V,27500,3206,saudiarabi
 nilesat 7.0w,France 24 (in Arabic),,arab,ar,satellite,10727,H,27500,5940,saudiarabia:France24Ar.sa,ar
 nilesat 7.0w,France 24 (in Arabic),,arab,ar,satellite,11449,H,27500,104,saudiarabia:France24Ar.sa,ar
 nilesat 7.0w,France 24 English,,arab,ar,satellite,12687,H,27500,1490,saudiarabia:France24En.sa,en
-nilesat 7.0w,Fujairah TV HD,Fujairah TV,arab,ar,satellite,12322,V,30000,6612,egypt:Fujairah.eg,ar
-nilesat 7.0w,Gametoon,Gametoon,arab,ar,satellite,11526,H,27500,302,saudiarabia:GametoonAr.sa,ar
-nilesat 7.0w,GINX,GINX TV,arab,ar,satellite,11526,H,27500,300,saudiarabia:GinxAr.sa,ar
+nilesat 7.0w,Fujairah TV HD,Fujairah TV,arab,ar,satellite,12322,V,30000,6612,elcinema:1302,ar
+nilesat 7.0w,Gametoon,Gametoon,arab,ar,satellite,11526,H,27500,302,osn-ar:6606,ar
+nilesat 7.0w,GINX,GINX TV,arab,ar,satellite,11526,H,27500,300,osn-ar:6604,ar
 nilesat 7.0w,GMA Life TV,GMA Life TV,arab,ar,satellite,12170,V,30000,4520,,
 nilesat 7.0w,GMA News TV,GMA News TV,arab,ar,satellite,12170,V,30000,4519,,
 nilesat 7.0w,GMA Pinoy TV,GMA Pinoy TV,arab,ar,satellite,12170,V,30000,4518,,
-nilesat 7.0w,Hadramout TV,,arab,ar,satellite,12399,V,27500,41196,,
+nilesat 7.0w,Hadramout TV,,arab,ar,satellite,12399,V,27500,41196,elcinema:1374,ar
 nilesat 7.0w,Hala Arabia,,arab,ar,satellite,10971,H,27500,5760,,
 nilesat 7.0w,Hala Baghdad TV,,arab,ar,satellite,11559,V,27500,2220,,
 nilesat 7.0w,Hala Baghdad TV,,arab,ar,satellite,11553,V,27500,2220,,
@@ -436,13 +436,13 @@ nilesat 7.0w,HAQ TV,Haq TV,arab,ar,satellite,11553,V,27500,2260,uae:HaqTV.ae,en
 nilesat 7.0w,HAQ TV,Haq TV,arab,ar,satellite,11559,V,27500,2260,uae:HaqTV.ae,en
 nilesat 7.0w,Hawa Baghdad,,arab,ar,satellite,11559,V,27500,2230,,
 nilesat 7.0w,Hawa Baghdad,,arab,ar,satellite,11559,V,27500,2230,,
-nilesat 7.0w,HGTV,,arab,ar,satellite,12170,V,30000,4515,saudiarabia:HGTVAr.sa,ar
+nilesat 7.0w,HGTV,,arab,ar,satellite,12170,V,30000,4515,osn-ar:4515,ar
 nilesat 7.0w,Hikayh TV,,arab,ar,satellite,12563,V,27500,241,,
 nilesat 7.0w,Home TV,,arab,ar,satellite,12563,V,27500,207,uae:HomeTV.ae,en
 nilesat 7.0w,Huda TV,Huda TV,arab,ar,satellite,11564,H,27500,6280,uae:HudaTV.ae,en
 nilesat 7.0w,Huna Aliraq,,arab,ar,satellite,12688,V,27500,1020,,
 nilesat 7.0w,HYA,Hya TV,arab,ar,satellite,11785,V,27500,1810,,
-nilesat 7.0w,I Film Arabic,iFilm Arabic,arab,ar,satellite,11900,V,27500,1611,uae:iFilmArabic.ae,en
+nilesat 7.0w,I Film Arabic,iFilm Arabic,arab,ar,satellite,11900,V,27500,1611,elcinema:1204,ar
 nilesat 7.0w,iKA TV,,arab,ar,satellite,12688,V,27500,1050,,
 nilesat 7.0w,iKA TV,,arab,ar,satellite,11559,V,27500,2240,,
 nilesat 7.0w,IMAM ALI TV,Imam Ali TV,arab,ar,satellite,11334,H,27500,716,,
@@ -462,7 +462,7 @@ nilesat 7.0w,Iraq EDU 6,,arab,ar,satellite,10853,H,27500,706,,
 nilesat 7.0w,Iraq EDU 7,,arab,ar,satellite,10853,H,27500,707,,
 nilesat 7.0w,Iraqia News HD,,arab,ar,satellite,12563,H,27500,7201,uae:AlIraqiyaNews.ae,en
 nilesat 7.0w,Iraqia Sport HD,,arab,ar,satellite,12563,H,27500,7207,uae:AlIraqiyaSport.ae,other
-nilesat 7.0w,Jordan HD,Jordan TV,arab,ar,satellite,11958,H,27500,832,egypt:JordanTV.eg,ar
+nilesat 7.0w,Jordan HD,Jordan TV,arab,ar,satellite,11958,H,27500,832,elcinema:1314,ar
 nilesat 7.0w,JORDAN SAMA,,arab,ar,satellite,12399,V,27500,4127,,
 nilesat 7.0w,Jordan Sport HD,Jordan Sport,arab,ar,satellite,12034,H,27500,714,uae:JordanSport.ae,en
 nilesat 7.0w,K24 HD,K24,arab,ar,satellite,11354,V,27500,1005,,
@@ -498,7 +498,7 @@ nilesat 7.0w,Kuwait Sports,,arab,ar,satellite,11054,V,27500,1104,uae:KuwaitSport
 nilesat 7.0w,Kuwait TV 1,,arab,ar,satellite,11054,V,27500,1101,uae:KuwaitTV1.ae,en
 nilesat 7.0w,Kuwait TV 2,,arab,ar,satellite,11054,V,27500,1103,uae:KuwaitTV2.ae,en
 nilesat 7.0w,Layali Zaman,,arab,ar,satellite,12563,V,27500,209,,
-nilesat 7.0w,LBC SAT,,arab,ar,satellite,12226,H,27500,2108,uae:LBCSatAr.ae,ar
+nilesat 7.0w,LBC SAT,,arab,ar,satellite,12226,H,27500,2108,elcinema:1341,ar
 nilesat 7.0w,Learning passport SD2,,arab,ar,satellite,11179,V,27500,7413,,
 nilesat 7.0w,Libya al Ahrar HD,Libya Al Ahrar TV,arab,ar,satellite,10815,H,27500,11,uae:LibyaAlAhrar.ae,en
 nilesat 7.0w,Libya Al Nagaa TV,,arab,ar,satellite,10971,H,27500,5240,,
@@ -540,26 +540,26 @@ nilesat 7.0w,MANU CHAT,Manu Chat,arab,ar,satellite,12604,V,27500,4013,uae:ManuCh
 nilesat 7.0w,Marina TV HD,Marina TV,arab,ar,satellite,12688,V,27500,1080,uae:Marina.ae,en
 nilesat 7.0w,Marina TV HD,Marina TV,arab,ar,satellite,10971,H,27500,5710,uae:Marina.ae,en
 nilesat 7.0w,MarjaeyatTV 2 HD,,arab,ar,satellite,10971,H,27500,5250,uae:MarjaeyatTV2.ae,en
-nilesat 7.0w,Maspero Zaman,Maspero Zaman,arab,ar,satellite,11843,H,27500,615,egypt:MasperoZamanAr.eg,ar
+nilesat 7.0w,Maspero Zaman,Maspero Zaman,arab,ar,satellite,11843,H,27500,615,elcinema:1336,ar
 nilesat 7.0w,MASSAYA TV,Massaya TV,arab,ar,satellite,10727,H,27500,5000,,
 nilesat 7.0w,Mazzika,Mazzika,arab,ar,satellite,11900,V,27500,1605,uae:Mazzika.ae,en
-nilesat 7.0w,MBC 1,MBC 1,arab,ar,satellite,11475,V,27500,4,saudiarabia:MBC1Ar.sa,ar
-nilesat 7.0w,MBC 2,MBC 2,arab,ar,satellite,11475,V,27500,9,saudiarabia:MBC2Ar.sa,ar
-nilesat 7.0w,MBC 2,MBC 2,arab,ar,satellite,11277,V,27500,1,saudiarabia:MBC2Ar.sa,ar
-nilesat 7.0w,MBC 3,MBC 3,arab,ar,satellite,11475,V,27500,11,egypt:MBC3.eg,ar
-nilesat 7.0w,MBC 4,MBC 4,arab,ar,satellite,11475,V,27500,5,saudiarabia:MBC4Ar.sa,ar
-nilesat 7.0w,MBC Action,MBC Action,arab,ar,satellite,11475,V,27500,10,saudiarabia:MBCActionAr.sa,ar
-nilesat 7.0w,MBC Bollywood,MBC Bollywood,arab,ar,satellite,11475,V,27500,8,egypt:MBCBollywood.eg,ar
-nilesat 7.0w,MBC Drama,MBC Drama,arab,ar,satellite,11475,V,27500,6,egypt:MBCDramaAr.eg,ar
-nilesat 7.0w,MBC IRAQ HD,MBC Iraq,arab,ar,satellite,11219,H,27500,105,egypt:MBCIraqAr.eg,ar
-nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11219,H,27500,102,egypt:MBCMASR2Ar.eg,ar
-nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11823,V,27500,1106,egypt:MBCMASR2Ar.eg,ar
-nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11219,H,27500,108,egypt:MBCMASR2Ar.eg,ar
-nilesat 7.0w,MBC MASR DRAMA HD,MBC Masr Drama,arab,ar,satellite,11219,H,27500,103,egypt:MBCMasrDramaAr.eg,ar
-nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11219,H,27500,101,egypt:MBCEgyptAr.eg,ar
-nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,12015,V,27500,1306,egypt:MBCEgyptAr.eg,ar
-nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11475,V,27500,20,egypt:MBCEgyptAr.eg,ar
-nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11475,V,27500,20,egypt:MBCEgyptAr.eg,ar
+nilesat 7.0w,MBC 1,MBC 1,arab,ar,satellite,11475,V,27500,4,elcinema:1127,ar
+nilesat 7.0w,MBC 2,MBC 2,arab,ar,satellite,11475,V,27500,9,elcinema:1128,ar
+nilesat 7.0w,MBC 2,MBC 2,arab,ar,satellite,11277,V,27500,1,elcinema:1128,ar
+nilesat 7.0w,MBC 3,MBC 3,arab,ar,satellite,11475,V,27500,11,elcinema:1241,ar
+nilesat 7.0w,MBC 4,MBC 4,arab,ar,satellite,11475,V,27500,5,elcinema:1129,ar
+nilesat 7.0w,MBC Action,MBC Action,arab,ar,satellite,11475,V,27500,10,elcinema:1130,ar
+nilesat 7.0w,MBC Bollywood,MBC Bollywood,arab,ar,satellite,11475,V,27500,8,elcinema:1259,ar
+nilesat 7.0w,MBC Drama,MBC Drama,arab,ar,satellite,11475,V,27500,6,elcinema:1194,ar
+nilesat 7.0w,MBC IRAQ HD,MBC Iraq,arab,ar,satellite,11219,H,27500,105,elcinema:1340,ar
+nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11219,H,27500,102,elcinema:1278,ar
+nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11823,V,27500,1106,elcinema:1278,ar
+nilesat 7.0w,MBC MASR 2 HD,MBC Masr 2,arab,ar,satellite,11219,H,27500,108,elcinema:1278,ar
+nilesat 7.0w,MBC MASR DRAMA HD,MBC Masr Drama,arab,ar,satellite,11219,H,27500,103,elcinema:1399,ar
+nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11219,H,27500,101,elcinema:1239,ar
+nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,12015,V,27500,1306,elcinema:1239,ar
+nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11475,V,27500,20,elcinema:1239,ar
+nilesat 7.0w,MBC MASR HD,MBC Masr,arab,ar,satellite,11475,V,27500,20,elcinema:1239,ar
 nilesat 7.0w,MCM Top,,arab,ar,satellite,12379,H,30000,5661,osn-ar:5661,ar
 nilesat 7.0w,Med Music,,arab,ar,satellite,11637,V,27500,8,,
 nilesat 7.0w,Medan TV,Medan TV,arab,ar,satellite,11637,V,27500,45,,
@@ -574,14 +574,14 @@ nilesat 7.0w,Misr Al Zera3eya,,arab,ar,satellite,11900,V,27500,1603,,
 nilesat 7.0w,Misr ElBald,,arab,ar,satellite,11096,H,27500,18,,
 nilesat 7.0w,Misr Quran Kareem,,arab,ar,satellite,11862,V,27500,209,uae:MisrQuranKareem.ae,en
 nilesat 7.0w,Mix,,arab,ar,satellite,11785,V,27500,1809,uae:Mix.ae,en
-nilesat 7.0w,Mix Bel Araby,Mix Bel Araby,arab,ar,satellite,11823,V,27500,1107,uae:MixBelArabyTV.ae,en
-nilesat 7.0w,Mix One,Mix One,arab,ar,satellite,11843,H,27500,630,uae:MixOne.ae,en
+nilesat 7.0w,Mix Bel Araby,Mix Bel Araby,arab,ar,satellite,11823,V,27500,1107,elcinema:1371,ar
+nilesat 7.0w,Mix One,Mix One,arab,ar,satellite,11843,H,27500,630,elcinema:1373,ar
 nilesat 7.0w,Modern Mti,,arab,ar,satellite,11823,V,27500,1104,,
 nilesat 7.0w,Moga Cinema,,arab,ar,satellite,12646,H,27500,3820,,
 nilesat 7.0w,Moga Comedy,,arab,ar,satellite,12646,H,27500,3870,,
 nilesat 7.0w,Moga Drama,,arab,ar,satellite,12646,H,27500,3830,,
 nilesat 7.0w,Moga Today,,arab,ar,satellite,12646,H,27500,3880,,
-nilesat 7.0w,Moonbug Kids,Moonbug Kids,arab,ar,satellite,12170,V,30000,4513,saudiarabia:MoonbugKidsAr.sa,ar
+nilesat 7.0w,Moonbug Kids,Moonbug Kids,arab,ar,satellite,12170,V,30000,4513,osn-ar:4513,ar
 nilesat 7.0w,Motorvision,,arab,ar,satellite,12379,H,30000,5664,osn-ar:5664,ar
 nilesat 7.0w,MUSAWA HD,Musawa Channel,arab,ar,satellite,11564,H,27500,6320,uae:Musawa.ae,en
 nilesat 7.0w,MUSAWA HD,Musawa Channel,arab,ar,satellite,12646,H,27500,2980,uae:Musawa.ae,en
@@ -599,7 +599,7 @@ nilesat 7.0w,Nick Toons HD,,arab,ar,satellite,12379,H,30000,5671,osn-ar:5671,ar
 nilesat 7.0w,Nickelodeon HD,,arab,ar,satellite,12379,H,30000,5663,osn-ar:5663,ar
 nilesat 7.0w,Nile Cinema,Nile Cinema,arab,ar,satellite,11843,H,27500,614,uae:NileCinema.ae,en
 nilesat 7.0w,Nile Culture,Nile Culture,arab,ar,satellite,11766,H,27500,506,uae:NileCulture.ae,en
-nilesat 7.0w,Nile Drama,Nile Drama,arab,ar,satellite,11843,H,27500,606,egypt:NileDramaAr.eg,ar
+nilesat 7.0w,Nile Drama,Nile Drama,arab,ar,satellite,11843,H,27500,606,elcinema:1156,ar
 nilesat 7.0w,Nile Life,Nile Life,arab,ar,satellite,11843,H,27500,605,uae:NileLife.ae,en
 nilesat 7.0w,Nile News HD,Nile News,arab,ar,satellite,11843,H,27500,612,uae:NileNews.ae,en
 nilesat 7.0w,Nile Sport,Nile Sport,arab,ar,satellite,11843,H,27500,607,uae:NileSport.ae,en
@@ -611,35 +611,35 @@ nilesat 7.0w,NTV IRAQ,,arab,ar,satellite,10892,H,27500,12,,
 nilesat 7.0w,Nu TV,Nu Channel,arab,ar,satellite,12687,H,27500,1510,,
 nilesat 7.0w,OM-AlBaneen TV,,arab,ar,satellite,11559,V,27500,2510,,
 nilesat 7.0w,Oman TV Culture HD,,arab,ar,satellite,12130,V,27500,1204,uae:OmanTVCulture.ae,en
-nilesat 7.0w,Oman TV General HD,Oman TV,arab,ar,satellite,12130,V,27500,1201,egypt:Oman.eg,ar
-nilesat 7.0w,Oman TV General HD,Oman TV,arab,ar,satellite,12130,V,27500,1205,egypt:Oman.eg,ar
+nilesat 7.0w,Oman TV General HD,Oman TV,arab,ar,satellite,12130,V,27500,1201,elcinema:1317,ar
+nilesat 7.0w,Oman TV General HD,Oman TV,arab,ar,satellite,12130,V,27500,1205,elcinema:1317,ar
 nilesat 7.0w,Oman TV Live HD,,arab,ar,satellite,12130,V,27500,1203,saudiarabia:OmanMubasherAr.sa,ar
 nilesat 7.0w,Oman TV Sport HD,,arab,ar,satellite,12130,V,27500,1202,saudiarabia:OmanSportAr.sa,ar
-nilesat 7.0w,ON Drama,On Drama,arab,ar,satellite,11862,V,27500,208,egypt:ONDramaAr.eg,ar
-nilesat 7.0w,ON E HD,On E,arab,ar,satellite,11862,V,27500,202,egypt:ONEAr.eg,ar
-nilesat 7.0w,ON E HD,On E,arab,ar,satellite,10922,V,27500,2023,egypt:ONEAr.eg,ar
-nilesat 7.0w,ON E HD,On E,arab,ar,satellite,11862,V,27500,206,egypt:ONEAr.eg,ar
+nilesat 7.0w,ON Drama,On Drama,arab,ar,satellite,11862,V,27500,208,elcinema:1134,ar
+nilesat 7.0w,ON E HD,On E,arab,ar,satellite,11862,V,27500,202,elcinema:1203,ar
+nilesat 7.0w,ON E HD,On E,arab,ar,satellite,10922,V,27500,2023,elcinema:1203,ar
+nilesat 7.0w,ON E HD,On E,arab,ar,satellite,11862,V,27500,206,elcinema:1203,ar
 nilesat 7.0w,ON SPORT HD,OnTime Sports,arab,ar,satellite,11977,V,27500,2001,uae:OnTimeSports.ae,en
 nilesat 7.0w,ON SPORT MAX HD,,arab,ar,satellite,11977,V,27500,2002,,
 nilesat 7.0w,ON SPORT PLUS HD,,arab,ar,satellite,11977,V,27500,2003,,
-nilesat 7.0w,One Drama,,arab,ar,satellite,11678,V,27500,8160,uae:OneDrama.ae,en
+nilesat 7.0w,One Drama,,arab,ar,satellite,11678,V,27500,8160,elcinema:1405,ar
 nilesat 7.0w,One Movies,One Movies,arab,ar,satellite,11678,V,27500,6610,uae:OneMovies.ae,en
-nilesat 7.0w,OSNtv Comedy,,arab,ar,satellite,12112,H,30000,310,osn-ar:310,ar
-nilesat 7.0w,OSNtv Crime,,arab,ar,satellite,12112,H,30000,307,osn-ar:307,ar
+nilesat 7.0w,OSNtv Comedy,,arab,ar,satellite,12112,H,30000,310,elcinema:1257,ar
+nilesat 7.0w,OSNtv Crime,,arab,ar,satellite,12112,H,30000,307,elcinema:1395,ar
 nilesat 7.0w,OSNtv Documentary,,arab,ar,satellite,12112,H,30000,303,osn-ar:314,ar
-nilesat 7.0w,OSNtv Family,,arab,ar,satellite,12112,H,30000,312,osn-ar:312,ar
+nilesat 7.0w,OSNtv Family,,arab,ar,satellite,12112,H,30000,312,elcinema:1392,ar
 nilesat 7.0w,OSNtv IQIYI,OSNtv iQIYI,arab,ar,satellite,12112,H,30000,318,osn-ar:318,ar
 nilesat 7.0w,OSNtv Mezze,,arab,ar,satellite,12112,H,30000,311,osn-ar:311,ar
-nilesat 7.0w,OSNtv Movies Action,,arab,ar,satellite,12112,H,30000,302,osn-ar:302,ar
-nilesat 7.0w,OSNtv Movies Hollywood,,arab,ar,satellite,12112,H,30000,306,osn-ar:306,ar
-nilesat 7.0w,OSNtv Movies Premiere,,arab,ar,satellite,12112,H,30000,301,osn-ar:301,ar
-nilesat 7.0w,OSNtv One,,arab,ar,satellite,12112,H,30000,305,osn-ar:204,ar
-nilesat 7.0w,OSNtv Showcase,,arab,ar,satellite,12112,H,30000,304,osn-ar:304,ar
+nilesat 7.0w,OSNtv Movies Action,,arab,ar,satellite,12112,H,30000,302,elcinema:1211,ar
+nilesat 7.0w,OSNtv Movies Hollywood,,arab,ar,satellite,12112,H,30000,306,elcinema:1391,ar
+nilesat 7.0w,OSNtv Movies Premiere,,arab,ar,satellite,12112,H,30000,301,elcinema:1213,ar
+nilesat 7.0w,OSNtv One,,arab,ar,satellite,12112,H,30000,305,elcinema:1393,ar
+nilesat 7.0w,OSNtv Showcase,,arab,ar,satellite,12112,H,30000,304,elcinema:1394,ar
 nilesat 7.0w,OSNtv Showcase Classics,,arab,ar,satellite,12112,H,30000,308,osn-ar:308,ar
-nilesat 7.0w,OSNtv Yahala,,arab,ar,satellite,12112,H,30000,317,osn-ar:317,ar
-nilesat 7.0w,OSNtv Yahala Bil Arabi,,arab,ar,satellite,12112,H,30000,309,osn-ar:309,ar
+nilesat 7.0w,OSNtv Yahala,,arab,ar,satellite,12112,H,30000,317,elcinema:1205,ar
+nilesat 7.0w,OSNtv Yahala Bil Arabi,,arab,ar,satellite,12112,H,30000,309,elcinema:1390,ar
 nilesat 7.0w,Outdoor Channel,Outdoor Channel,arab,ar,satellite,11296,H,27500,503,uae:OutdoorChannel.ae,other
-nilesat 7.0w,Padel TV,,arab,ar,satellite,11526,H,27500,307,saudiarabia:PadelTVAr.sa,ar
+nilesat 7.0w,Padel TV,,arab,ar,satellite,11526,H,27500,307,osn-ar:6611,ar
 nilesat 7.0w,Palestine,Palestine TV,arab,ar,satellite,10727,H,27500,4910,uae:Palestine.ae,en
 nilesat 7.0w,Palestine,Palestine TV,arab,ar,satellite,11564,H,27500,6310,uae:Palestine.ae,en
 nilesat 7.0w,Palestine,Palestine TV,arab,ar,satellite,12646,H,27500,3350,uae:Palestine.ae,en
@@ -671,26 +671,26 @@ nilesat 7.0w,River Nile TV,,arab,ar,satellite,12688,V,27500,540,,
 nilesat 7.0w,ROGHAYAH TV,,arab,ar,satellite,11559,V,27500,2240,,
 nilesat 7.0w,Rojava HD,Rojava TV,arab,ar,satellite,11637,V,27500,23,uae:RojavaTV.ae,en
 nilesat 7.0w,Ronahi TV,Ronahi TV,arab,ar,satellite,11354,V,27500,1011,,
-nilesat 7.0w,Rotana Cinema EGY HD,Rotana Cinema Egypt,arab,ar,satellite,12226,H,27500,2110,egypt:RotanaCinemaAr.eg,ar
-nilesat 7.0w,Rotana Cinema EGY HD,Rotana Cinema Egypt,arab,ar,satellite,12226,H,27500,2106,egypt:RotanaCinemaAr.eg,ar
-nilesat 7.0w,Rotana Cinema KSA,Rotana Cinema KSA,arab,ar,satellite,12226,H,27500,2107,uae:RotanaCinemaKSAAr.ae,ar
-nilesat 7.0w,Rotana Classic,Rotana Classic,arab,ar,satellite,12226,H,27500,2104,saudiarabia:RotanaClassicAr.sa,ar
+nilesat 7.0w,Rotana Cinema EGY HD,Rotana Cinema Egypt,arab,ar,satellite,12226,H,27500,2110,elcinema:1148,ar
+nilesat 7.0w,Rotana Cinema EGY HD,Rotana Cinema Egypt,arab,ar,satellite,12226,H,27500,2106,elcinema:1148,ar
+nilesat 7.0w,Rotana Cinema KSA,Rotana Cinema KSA,arab,ar,satellite,12226,H,27500,2107,elcinema:1289,ar
+nilesat 7.0w,Rotana Classic,Rotana Classic,arab,ar,satellite,12226,H,27500,2104,elcinema:1217,ar
 nilesat 7.0w,Rotana Clip,Rotana Clip,arab,ar,satellite,12226,H,27500,2102,saudiarabia:RotanaClipAr.sa,ar
-nilesat 7.0w,Rotana Drama,Rotana Drama,arab,ar,satellite,12226,H,27500,2105,egypt:RotanaDramaAr.eg,ar
-nilesat 7.0w,Rotana Khalijia,Rotana Khalijia,arab,ar,satellite,12226,H,27500,2103,saudiarabia:RotanaKhalijiaAr.sa,ar
+nilesat 7.0w,Rotana Drama,Rotana Drama,arab,ar,satellite,12226,H,27500,2105,elcinema:1147,ar
+nilesat 7.0w,Rotana Khalijia,Rotana Khalijia,arab,ar,satellite,12226,H,27500,2103,elcinema:1149,ar
 nilesat 7.0w,Rotana Music,Rotana Music,arab,ar,satellite,12226,H,27500,2101,saudiarabia:RotanaMusicAr.sa,ar
-nilesat 7.0w,ROYA HD,Roya TV,arab,ar,satellite,11958,H,27500,831,egypt:Roya.eg,ar
-nilesat 7.0w,RT ARABIC HD,RT Arabic,arab,ar,satellite,11958,H,27500,827,saudiarabia:RTArabicAr.sa,ar
+nilesat 7.0w,ROYA HD,Roya TV,arab,ar,satellite,11958,H,27500,831,elcinema:1299,ar
+nilesat 7.0w,RT ARABIC HD,RT Arabic,arab,ar,satellite,11958,H,27500,827,osn-ar:9396,ar
 nilesat 7.0w,RUDAW TV,Rudaw TV,arab,ar,satellite,10892,H,27500,36,uae:RudawTV.ae,en
 nilesat 7.0w,RUDAW TV,Rudaw TV,arab,ar,satellite,12687,H,27500,1660,uae:RudawTV.ae,en
 nilesat 7.0w,RUDAW TV,Rudaw TV,arab,ar,satellite,10886,H,27500,36,uae:RudawTV.ae,en
 nilesat 7.0w,SABA HD,Saba TV,arab,ar,satellite,11766,H,27500,510,,
-nilesat 7.0w,Sada El Balad 1,Sada Elbalad,arab,ar,satellite,11823,V,27500,1114,egypt:SadaElBalad.eg,ar
+nilesat 7.0w,Sada El Balad 1,Sada Elbalad,arab,ar,satellite,11823,V,27500,1114,elcinema:1226,ar
 nilesat 7.0w,Sada El Balad 2,Sada Elbalad 2,arab,ar,satellite,11823,V,27500,1115,uae:SadaElBalad2.ae,en
-nilesat 7.0w,Sada ElBalad Drama,Sada Elbalad Drama,arab,ar,satellite,11823,V,27500,1113,egypt:SadaElBaladDramaAr.eg,ar
+nilesat 7.0w,Sada ElBalad Drama,Sada Elbalad Drama,arab,ar,satellite,11823,V,27500,1113,elcinema:1227,ar
 nilesat 7.0w,Sahar Kurdi,Sahar Kurdi,arab,ar,satellite,12015,V,27500,1303,uae:SaharKurdi.ae,en
 nilesat 7.0w,SALAM,Salam TV,arab,ar,satellite,10971,H,27500,5290,,
-nilesat 7.0w,SAMA DUBAI HD,Sama Dubai,arab,ar,satellite,12418,H,30000,2,egypt:SamaDubai.eg,ar
+nilesat 7.0w,SAMA DUBAI HD,Sama Dubai,arab,ar,satellite,12418,H,30000,2,elcinema:1177,ar
 nilesat 7.0w,Samarra tv,Samarra TV,arab,ar,satellite,12688,V,27500,1010,,
 nilesat 7.0w,Samira TV,Samira TV,arab,ar,satellite,10922,V,27500,2039,uae:Samira.ae,en
 nilesat 7.0w,Saout alaqila,,arab,ar,satellite,10727,H,27500,4900,uae:SaoutAlaqila.ae,en
@@ -700,23 +700,23 @@ nilesat 7.0w,SAUDI CH For Quran HD,,arab,ar,satellite,12284,V,27500,5601,saudiar
 nilesat 7.0w,SAUDI CH For Quran HD,,arab,ar,satellite,12149,H,27500,5601,saudiarabia:SaudiQuranAr.sa,ar
 nilesat 7.0w,SAUDI CH For Sunnah HD,,arab,ar,satellite,12284,V,27500,5602,saudiarabia:SaudiSunnahAr.sa,ar
 nilesat 7.0w,SAUDI CH For Sunnah HD,,arab,ar,satellite,12149,H,27500,5602,saudiarabia:SaudiSunnahAr.sa,ar
-nilesat 7.0w,SAUDI TV HD,Al Saudiya,arab,ar,satellite,12284,V,27500,2601,saudiarabia:Saudi1Ar.sa,ar
+nilesat 7.0w,SAUDI TV HD,Al Saudiya,arab,ar,satellite,12284,V,27500,2601,elcinema:1352,ar
 nilesat 7.0w,Saudia Alaan TV HD,,arab,ar,satellite,12284,V,27500,2605,uae:SaudiaAlaanTV.ae,en
 nilesat 7.0w,Sawt Alitra,Sawt Alitra TV,arab,ar,satellite,11603,H,27500,606,,
-nilesat 7.0w,SBC HD,SBC,arab,ar,satellite,12284,V,27500,2603,egypt:SBCAr.eg,ar
+nilesat 7.0w,SBC HD,SBC,arab,ar,satellite,12284,V,27500,2603,elcinema:1297,ar
 nilesat 7.0w,Series 1,,arab,ar,satellite,12379,H,30000,5666,,
 nilesat 7.0w,Series 2,,arab,ar,satellite,12379,H,30000,5665,,
 nilesat 7.0w,SHAM FM PLUS,,arab,ar,satellite,12604,V,27500,2211,,
 nilesat 7.0w,Shamalia TV,Shamalia TV,arab,ar,satellite,12688,V,27500,680,uae:ShamaliaTV.ae,en
 nilesat 7.0w,Shams TV,Shams TV,arab,ar,satellite,12687,H,27500,1470,,
-nilesat 7.0w,Sharjah HD,Sharjah TV,arab,ar,satellite,11013,V,27500,1,saudiarabia:SharjahTVAr.sa,ar
+nilesat 7.0w,Sharjah HD,Sharjah TV,arab,ar,satellite,11013,V,27500,1,elcinema:1188,ar
 nilesat 7.0w,Sharjah Quran TV,,arab,ar,satellite,11013,V,27500,8,saudiarabia:SharjahQuranAr.sa,ar
 nilesat 7.0w,Sharjah Sport 2 HD,,arab,ar,satellite,11013,V,27500,13,,
 nilesat 7.0w,Sharjah Sport HD,Sharjah Sports,arab,ar,satellite,11013,V,27500,6,saudiarabia:SharjahSportsAr.sa,ar
 nilesat 7.0w,Sharqiya from Kalba HD,,arab,ar,satellite,11013,V,27500,3,saudiarabia:SharqiyaFromKalbaAr.sa,ar
 nilesat 7.0w,SHEHAB TV HD,,arab,ar,satellite,11373,H,27500,352,uae:ShehabTV.ae,en
 nilesat 7.0w,SHOW TV,Show TV,arab,ar,satellite,12729,V,27500,7007,,
-nilesat 7.0w,Sky News Arabia HD,Sky News Arabia,arab,ar,satellite,11977,V,27500,2015,saudiarabia:SkyNewsArabiaAr.sa,ar
+nilesat 7.0w,Sky News Arabia HD,Sky News Arabia,arab,ar,satellite,11977,V,27500,2015,osn-ar:2015,ar
 nilesat 7.0w,SMTV,SMTV,arab,ar,satellite,11603,H,27500,204,,
 nilesat 7.0w,SPACETOON ARABIC,Spacetoon Arabic,arab,ar,satellite,11785,V,27500,1808,saudiarabia:SpaceToonAr.sa,ar
 nilesat 7.0w,SPORT PLUS HD,Sport Plus HD,arab,ar,satellite,10922,V,27500,2029,,
@@ -738,9 +738,9 @@ nilesat 7.0w,TCHAD TV HD,,arab,ar,satellite,11603,H,27500,222,,
 nilesat 7.0w,TCM,,arab,ar,satellite,12170,V,30000,4506,osn-ar:4506,ar
 nilesat 7.0w,TEBA,,arab,ar,satellite,11179,V,27500,7406,,
 nilesat 7.0w,TeleRadyo,,arab,ar,satellite,12379,H,30000,5678,,
-nilesat 7.0w,TeN TV,TeN,arab,ar,satellite,11843,H,27500,601,egypt:TeN.eg,ar
+nilesat 7.0w,TeN TV,TeN,arab,ar,satellite,11843,H,27500,601,elcinema:1280,ar
 nilesat 7.0w,TFC HD,The Filipino Channel,arab,ar,satellite,12170,V,30000,4517,,
-nilesat 7.0w,Thikrayat HD,Thikrayat TV,arab,ar,satellite,12284,V,27500,2602,egypt:ThikrayatTvAr.eg,ar
+nilesat 7.0w,Thikrayat HD,Thikrayat TV,arab,ar,satellite,12284,V,27500,2602,elcinema:1366,ar
 nilesat 7.0w,Time Zaman TV,,arab,ar,satellite,12563,V,27500,231,,
 nilesat 7.0w,TLC,,arab,ar,satellite,12170,V,30000,4503,osn-ar:4503,ar
 nilesat 7.0w,Top Drama,,arab,ar,satellite,10815,H,27500,5,,
@@ -766,8 +766,8 @@ nilesat 7.0w,TV5 Monde Info,TV5Monde Info,arab,ar,satellite,11296,H,27500,515,,
 nilesat 7.0w,TV5 Monde Voyage,,arab,ar,satellite,11296,H,27500,516,,
 nilesat 7.0w,TV7 ELMAARIFA,,arab,ar,satellite,11680,H,27500,7,,
 nilesat 7.0w,TV8 EDHAKIRA,,arab,ar,satellite,11680,H,27500,8,,
-nilesat 7.0w,UTV Iraq,,arab,ar,satellite,10727,H,27500,4750,uae:UTVIraq.ae,en
-nilesat 7.0w,UTV Iraq,,arab,ar,satellite,11354,V,27500,1002,uae:UTVIraq.ae,en
+nilesat 7.0w,UTV Iraq,,arab,ar,satellite,10727,H,27500,4750,elcinema:1367,ar
+nilesat 7.0w,UTV Iraq,,arab,ar,satellite,11354,V,27500,1002,elcinema:1367,ar
 nilesat 7.0w,ViewMedia Promo,,arab,ar,satellite,10815,H,27500,1,,
 nilesat 7.0w,WAAR HD,Waar TV,arab,ar,satellite,10727,H,27500,4740,uae:Waar.ae,en
 nilesat 7.0w,Wanas TV,,arab,ar,satellite,11900,V,27500,1618,,
@@ -797,7 +797,7 @@ nilesat 7.0w,Zamalek Sports,,arab,ar,satellite,12092,V,27500,4904,,
 nilesat 7.0w,ZAROK TV HD,Zarok TV,arab,ar,satellite,11354,V,27500,1021,uae:ZarokTV.ae,en
 nilesat 7.0w,Zee Aflam,Zee Aflam,arab,ar,satellite,12322,V,30000,6613,saudiarabia:ZeeAflamAr.sa,ar
 nilesat 7.0w,ZEE ALWAN Egypt,,arab,ar,satellite,11277,V,27500,7,uae:ZeeAlwanEgypt.ae,en
-nilesat 7.0w,ZEE ALWAN.,Zee Alwan,arab,ar,satellite,11277,V,27500,6,saudiarabia:ZeeAlwanAr.sa,ar
+nilesat 7.0w,ZEE ALWAN.,Zee Alwan,arab,ar,satellite,11277,V,27500,6,elcinema:1261,ar
 nilesat 7.0w,Zoom TV,,arab,ar,satellite,12688,V,27500,1040,,
 arabsat 26.0e,2M MAROC HD,2M Monde,arab,ar,satellite,11547,V,27500,7,uae:2MMondeAr.ae,ar
 arabsat 26.0e,2M NATIONAL HD,2M,arab,ar,satellite,11180,V,27500,2,,
@@ -805,18 +805,18 @@ arabsat 26.0e,2M NATIONAL HD,2M,arab,ar,satellite,11180,V,27500,2,,
 arabsat 26.0e,AdtecHDTV1,,arab,ar,satellite,12723,H,2219,1,,
 arabsat 26.0e,Aflam HD,Aflam,arab,ar,satellite,11180,V,27500,7,uae:Aflam.ae,ar
 arabsat 26.0e,Aghani,,arab,ar,satellite,11977,V,27500,29,,
-arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,1,morocco:AlAoulaAr.ma,ar
-arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,1,morocco:AlAoulaAr.ma,ar
-arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,10,morocco:AlAoulaAr.ma,ar
+arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,1,elcinema:1312,ar
+arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,1,elcinema:1312,ar
+arabsat 26.0e,Al Aoula,Al Aoula,arab,ar,satellite,11180,V,27500,10,elcinema:1312,ar
 arabsat 26.0e,Al Aoula Inter HD,,arab,ar,satellite,12683,V,27500,1,,
 arabsat 26.0e,Al Aoula Inter HD,,arab,ar,satellite,12683,V,27500,11,,
 arabsat 26.0e,Al Aoula Inter HD,,arab,ar,satellite,10889,V,27499,1,,
 arabsat 26.0e,Al Aoula Inter HD,,arab,ar,satellite,11547,V,27500,3,,
-arabsat 26.0e,Al Arabiya,Alarabiya,arab,ar,satellite,11938,V,27500,592,saudiarabia:AlArabiyaAr.sa,ar
-arabsat 26.0e,Al Arabiya,Alarabiya,arab,ar,satellite,12399,V,27500,306,saudiarabia:AlArabiyaAr.sa,ar
+arabsat 26.0e,Al Arabiya,Alarabiya,arab,ar,satellite,11938,V,27500,592,osn-ar:9970,ar
+arabsat 26.0e,Al Arabiya,Alarabiya,arab,ar,satellite,12399,V,27500,306,osn-ar:9970,ar
 arabsat 26.0e,Al Arabiya Business,Al Arabiya Business,arab,ar,satellite,11938,V,27500,597,saudiarabia:AlArabiyaBusinessAr.sa,ar
-arabsat 26.0e,AL ARABY 2HD,Al Araby TV 2,arab,ar,satellite,11310,V,30000,20504,egypt:AlarabyTV2.eg,ar
-arabsat 26.0e,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,11310,V,30000,20501,saudiarabia:AlArabyTVAr.sa,ar
+arabsat 26.0e,AL ARABY 2HD,Al Araby TV 2,arab,ar,satellite,11310,V,30000,20504,elcinema:1382,ar
+arabsat 26.0e,AL ARABY TV HD,Al Araby TV,arab,ar,satellite,11310,V,30000,20501,osn-ar:3800,ar
 arabsat 26.0e,Al Barlemania,Al Barlemania,arab,ar,satellite,12563,V,27500,7,,
 arabsat 26.0e,Al Ekhbaria HD,,arab,ar,satellite,12149,H,27500,2604,uae:Ekhbaria.ae,en
 arabsat 26.0e,Al Jazeera Documentary HD,Al Jazeera Documentary,arab,ar,satellite,11046,H,27500,10104,uae:AlJazeeraDocumentary.ae,en
@@ -836,15 +836,15 @@ arabsat 26.0e,Al-AKHBAR,,arab,ar,satellite,12523,H,27500,1102,,
 arabsat 26.0e,Al-Arabiya Alhadath,Al Hadath,arab,ar,satellite,12092,V,27500,27,saudiarabia:AlHadathAr.sa,ar
 arabsat 26.0e,Alhurra HD,Alhurra,arab,ar,satellite,11938,V,27500,591,,
 arabsat 26.0e,Alhurra Iraq HD,Alhurra Iraq,arab,ar,satellite,11938,V,27500,500,,
-arabsat 26.0e,ALJADEED TV HD,Al Jadeed,arab,ar,satellite,11977,V,27500,24,egypt:AlJadeedTV.eg,ar
-arabsat 26.0e,Alkass eight HD,Alkass Eight,arab,ar,satellite,10770,H,27500,114,,
-arabsat 26.0e,Alkass five HD,Alkass Five,arab,ar,satellite,10770,H,27500,111,,
+arabsat 26.0e,ALJADEED TV HD,Al Jadeed,arab,ar,satellite,11977,V,27500,24,elcinema:1216,ar
+arabsat 26.0e,Alkass eight HD,Alkass Eight,arab,ar,satellite,10770,H,27500,114,qatar:AlkassEight.qa,other
+arabsat 26.0e,Alkass five HD,Alkass Five,arab,ar,satellite,10770,H,27500,111,qatar:AlkassFive.qa,other
 arabsat 26.0e,Alkass four HD,Alkass Four,arab,ar,satellite,12245,V,27500,5,uae:AlkassFour.ae,other
 arabsat 26.0e,Alkass four HD,Alkass Four,arab,ar,satellite,10770,V,27500,5,uae:AlkassFour.ae,other
 arabsat 26.0e,Alkass one HD,Alkass One,arab,ar,satellite,12245,V,27500,3,saudiarabia:AlKassOneAr.sa,ar
 arabsat 26.0e,Alkass one HD,Alkass One,arab,ar,satellite,10770,V,27500,3,saudiarabia:AlKassOneAr.sa,ar
-arabsat 26.0e,Alkass seven HD,Alkass Seven,arab,ar,satellite,10770,H,27500,113,,
-arabsat 26.0e,Alkass six HD,Alkass Six,arab,ar,satellite,10770,H,27500,112,,
+arabsat 26.0e,Alkass seven HD,Alkass Seven,arab,ar,satellite,10770,H,27500,113,qatar:AlkassSeven.qa,other
+arabsat 26.0e,Alkass six HD,Alkass Six,arab,ar,satellite,10770,H,27500,112,qatar:AlkassSix.qa,other
 arabsat 26.0e,Alkass three HD,Alkass Three,arab,ar,satellite,12245,V,27500,1,uae:AlkassThree.ae,other
 arabsat 26.0e,Alkass two HD,Alkass Two,arab,ar,satellite,12245,V,27500,4,uae:AlkassTwo.ae,other
 arabsat 26.0e,Alkass two HD,Alkass Two,arab,ar,satellite,10770,V,27500,4,uae:AlkassTwo.ae,other
@@ -902,7 +902,7 @@ arabsat 26.0e,Bahrain International HD,Bahrain International,arab,ar,satellite,1
 arabsat 26.0e,Bahrain Quran HD,Bahrain Quran,arab,ar,satellite,12226,H,27500,6,,
 arabsat 26.0e,Bahrain Sport 1 HD,,arab,ar,satellite,12226,H,27500,3,,
 arabsat 26.0e,Bahrain Sport 2 HD,,arab,ar,satellite,12226,H,27500,4,,
-arabsat 26.0e,Bahrain TV HD,Bahrain TV,arab,ar,satellite,12226,H,27500,1,saudiarabia:BahrainTVAr.sa,ar
+arabsat 26.0e,Bahrain TV HD,Bahrain TV,arab,ar,satellite,12226,H,27500,1,osn-ar:9013,ar
 arabsat 26.0e,Baraem,Baraem,arab,ar,satellite,11390,H,27500,40302,qatar:Bara3em1Ar.qa,ar
 arabsat 26.0e,BARAN HD,Baran TV,arab,ar,satellite,12322,V,30000,567,,
 arabsat 26.0e,BBC Arabic,BBC Arabic,arab,ar,satellite,11996,H,27500,23,saudiarabia:BBCArabicAr.sa,ar
@@ -914,14 +914,14 @@ arabsat 26.0e,beIN 4K,beIN 4K,arab,ar,satellite,11310,H,27500,40117,qatar:beIN.q
 arabsat 26.0e,beIN BOX OFFICE 1,beIN Box Office 1,arab,ar,satellite,11310,H,27500,40115,qatar:BoxOffice1DIGITALAr.qa,ar
 arabsat 26.0e,beIN BOX OFFICE 2,beIN Box Office 2,arab,ar,satellite,11390,V,27500,8703,qatar:BoxOffice2DIGITALAr.qa,ar
 arabsat 26.0e,beIN BOX OFFICE 3,beIN Box Office 3,arab,ar,satellite,10810,V,27500,8610,,
-arabsat 26.0e,beIN DRAMA,,arab,ar,satellite,11310,H,27500,40116,egypt:beINDramaAr.eg,ar
+arabsat 26.0e,beIN DRAMA,,arab,ar,satellite,11310,H,27500,40116,elcinema:1309,ar
 arabsat 26.0e,beIN GOURMET,beIN Gourmet,arab,ar,satellite,11430,V,27500,40411,qatar:GOURMETDIGITALAr.qa,ar
-arabsat 26.0e,beIN MOVIES 1,,arab,ar,satellite,10850,V,27499,8809,qatar:MOVIES1PREMIEREDIGITALAr.qa,ar
-arabsat 26.0e,beIN MOVIES 2,,arab,ar,satellite,11390,V,27500,8704,qatar:MOVIES2ACTIONDIGITALAr.qa,ar
-arabsat 26.0e,beIN MOVIES 3,,arab,ar,satellite,11350,V,27500,40207,qatar:MOVIES3DRAMADIGITALAr.qa,ar
-arabsat 26.0e,beIN MOVIES 4,,arab,ar,satellite,11390,V,27500,8706,qatar:MOVIES4FAMILYDIGITALAr.qa,ar
-arabsat 26.0e,beIN SERIES 1,beIN Series 1,arab,ar,satellite,11390,H,27500,40308,qatar:SERIES1DIGITALAr.qa,ar
-arabsat 26.0e,beIN SERIES 2,beIN Series 2,arab,ar,satellite,11390,V,27500,8705,qatar:SERIES2DIGITALAr.qa,ar
+arabsat 26.0e,beIN MOVIES 1,,arab,ar,satellite,10850,V,27499,8809,elcinema:1322,ar
+arabsat 26.0e,beIN MOVIES 2,,arab,ar,satellite,11390,V,27500,8704,elcinema:1323,ar
+arabsat 26.0e,beIN MOVIES 3,,arab,ar,satellite,11350,V,27500,40207,elcinema:1324,ar
+arabsat 26.0e,beIN MOVIES 4,,arab,ar,satellite,11390,V,27500,8706,elcinema:1325,ar
+arabsat 26.0e,beIN SERIES 1,beIN Series 1,arab,ar,satellite,11390,H,27500,40308,elcinema:1327,ar
+arabsat 26.0e,beIN SERIES 2,beIN Series 2,arab,ar,satellite,11390,V,27500,8705,elcinema:1328,ar
 arabsat 26.0e,beIN SPORTS,beIN Sports,arab,ar,satellite,10850,H,27500,20417,uae:beINSports.ae,en
 arabsat 26.0e,beIN SPORTS 1,beIN Sports 1,arab,ar,satellite,10810,H,27500,8401,qatar:beINSPORTS1.qa,en
 arabsat 26.0e,beIN SPORTS 2,beIN Sports 2,arab,ar,satellite,10810,H,27500,8402,qatar:beINSPORTS2.qa,en
@@ -954,19 +954,19 @@ arabsat 26.0e,beIN SPORTS XTRA 7,beIN Sports Xtra 7,arab,ar,satellite,10850,V,27
 arabsat 26.0e,beIN SPORTS XTRA 8,beIN Sports Xtra 8,arab,ar,satellite,10810,H,27500,8408,qatar:beINSPORTSXTRA8.qa,en
 arabsat 26.0e,beIN SPORTS XTRA 9,beIN Sports Xtra 9,arab,ar,satellite,10850,H,27500,20429,qatar:beINSPORTSXTRA9.qa,en
 arabsat 26.0e,beJunior,Be Junior,arab,ar,satellite,11390,H,27500,40304,qatar:beJUNIOR.qa,ar
-arabsat 26.0e,Bloomberg,Bloomberg TV,arab,ar,satellite,11390,H,27500,40306,saudiarabia:BloombergAr.sa,ar
+arabsat 26.0e,Bloomberg,Bloomberg TV,arab,ar,satellite,11390,H,27500,40306,osn-ar:4516,ar
 arabsat 26.0e,Carthage +,Carthage+,arab,ar,satellite,12643,H,27500,13,,
-arabsat 26.0e,Cartoon Network Arabic,Cartoon Network Arabic,arab,ar,satellite,11430,V,27500,40410,saudiarabia:CartoonNetworkAr.sa,ar
-arabsat 26.0e,Cartoon Network HD,,arab,ar,satellite,11430,V,27500,40402,saudiarabia:CartoonNetworkAr.sa,ar
-arabsat 26.0e,Cartoonito,,arab,ar,satellite,11430,V,27500,40401,saudiarabia:CartoonitoAr.sa,ar
+arabsat 26.0e,Cartoon Network Arabic,Cartoon Network Arabic,arab,ar,satellite,11430,V,27500,40410,elcinema:1242,ar
+arabsat 26.0e,Cartoon Network HD,,arab,ar,satellite,11430,V,27500,40402,osn-ar:4507,ar
+arabsat 26.0e,Cartoonito,,arab,ar,satellite,11430,V,27500,40401,osn-ar:5672,ar
 arabsat 26.0e,Cbeebies,,arab,ar,satellite,11430,V,27500,40407,,
 arabsat 26.0e,CGTN-ARABIC HD,CGTN Arabic,arab,ar,satellite,11785,V,27500,11,uae:CGTNArabic.ae,other
 arabsat 26.0e,Chinguit,Chinguit TV,arab,ar,satellite,12563,V,27500,12,,
 arabsat 26.0e,CNBC Arabiya,CNBC Arabiya,arab,ar,satellite,12111,H,27500,3,uae:CNBCArabiyaAr.ae,ar
-arabsat 26.0e,CNN HD,CNN,arab,ar,satellite,11430,V,27500,40403,saudiarabia:CNNAr.sa,ar
+arabsat 26.0e,CNN HD,CNN,arab,ar,satellite,11430,V,27500,40403,osn-ar:4504,ar
 arabsat 26.0e,CNNi SD,CNN International,arab,ar,satellite,11785,V,27500,601,uae:CNNInternational.ae,en
 arabsat 26.0e,Dava,Dava TV,arab,ar,satellite,12563,V,27500,13,,
-arabsat 26.0e,Discovery,,arab,ar,satellite,11430,V,27500,40404,saudiarabia:DiscoveryAr.sa,ar
+arabsat 26.0e,Discovery,,arab,ar,satellite,11430,V,27500,40404,osn-ar:4501,ar
 arabsat 26.0e,Disney Channel,,arab,ar,satellite,11350,V,27500,40209,saudiarabia:DisneyChannelAr.sa,ar
 arabsat 26.0e,Disney Junior,,arab,ar,satellite,11350,V,27500,40210,saudiarabia:DisneyJuniorAr.sa,ar
 arabsat 26.0e,Dream Works,,arab,ar,satellite,11430,V,27500,40408,,
@@ -975,7 +975,7 @@ arabsat 26.0e,DUBAI RACING 1 HD,,arab,ar,satellite,12130,V,29999,7,uae:DubaiRaci
 arabsat 26.0e,DUBAI RACING 2 HD,Dubai Racing 2,arab,ar,satellite,12130,V,29999,8,uae:DubaiRacing2.ae,en
 arabsat 26.0e,DUBAI SPORTS 1 HD,Dubai Sports 1,arab,ar,satellite,12130,V,29999,5,uae:DubaiSports1.ae,en
 arabsat 26.0e,DUBAI SPORTS 2 HD,Dubai Sports 2,arab,ar,satellite,12130,V,29999,6,saudiarabia:DubaiSports2Ar.sa,ar
-arabsat 26.0e,Dubai TV HD,Dubai TV,arab,ar,satellite,12130,V,29999,1,egypt:DubaiTV.eg,ar
+arabsat 26.0e,Dubai TV HD,Dubai TV,arab,ar,satellite,12130,V,29999,1,elcinema:1169,ar
 arabsat 26.0e,DW Arabia HD,,arab,ar,satellite,12111,H,27500,2002,uae:DWArabia.ae,other
 arabsat 26.0e,El Medina,El Medina TV,arab,ar,satellite,12563,V,27500,15,,
 arabsat 26.0e,El Mourabitoune,,arab,ar,satellite,12563,V,27500,11,,
@@ -986,9 +986,9 @@ arabsat 26.0e,El Ousra,,arab,ar,satellite,12563,V,27500,14,,
 arabsat 26.0e,El Wataniya,Elwataniya TV,arab,ar,satellite,12563,V,27500,10,,
 arabsat 26.0e,ERI TV,,arab,ar,satellite,11938,V,27500,593,,
 arabsat 26.0e,ESFAHAN HD,,arab,ar,satellite,12322,V,30000,571,,
-arabsat 26.0e,Fatafeat HD,Fatafeat,arab,ar,satellite,11390,H,27500,40303,saudiarabia:FatafeatAr.sa,ar
+arabsat 26.0e,Fatafeat HD,Fatafeat,arab,ar,satellite,11390,H,27500,40303,osn-ar:4510,ar
 arabsat 26.0e,Fight Sports,Fight Sports,arab,ar,satellite,12417,H,27500,12,,
-arabsat 26.0e,Food Network,,arab,ar,satellite,10890,H,27500,40512,saudiarabia:FoodNetworkAr.sa,ar
+arabsat 26.0e,Food Network,,arab,ar,satellite,10890,H,27500,40512,osn-ar:4511,ar
 arabsat 26.0e,France 24 (en français),,arab,ar,satellite,11996,H,27500,31,uae:France24FrenchAr.ae,ar
 arabsat 26.0e,France 24 (en français),,arab,ar,satellite,12073,H,27500,303,uae:France24FrenchAr.ae,ar
 arabsat 26.0e,France 24 (in arabic),,arab,ar,satellite,11996,H,27500,22,saudiarabia:France24Ar.sa,ar
@@ -998,7 +998,7 @@ arabsat 26.0e,Ghimem TV,Ghimem TV,arab,ar,satellite,12563,V,27500,16,,
 arabsat 26.0e,GOBX Marhaba,,arab,ar,satellite,12399,V,27500,312,,
 arabsat 26.0e,HAMOON,Hamoon TV,arab,ar,satellite,11881,H,27500,177,,
 arabsat 26.0e,HD Service 06,,arab,ar,satellite,11068,H,1664,1,,
-arabsat 26.0e,HGTV,,arab,ar,satellite,11390,H,27500,40307,saudiarabia:HGTVAr.sa,ar
+arabsat 26.0e,HGTV,,arab,ar,satellite,11390,H,27500,40307,osn-ar:4515,ar
 arabsat 26.0e,iFILM,,arab,ar,satellite,11881,H,27500,114,egypt:iFILMTV.eg,other
 arabsat 26.0e,iFILM ENG,,arab,ar,satellite,11900,V,27500,309,,
 arabsat 26.0e,iFILM ENGLISH,iFilm English,arab,ar,satellite,11881,H,27500,133,,
@@ -1022,7 +1022,7 @@ arabsat 26.0e,IRINN,IRINN,arab,ar,satellite,11881,H,27500,106,,
 arabsat 26.0e,IRINN 2,IRINN 2,arab,ar,satellite,11881,H,27500,116,,
 arabsat 26.0e,Jawhara FM-TV,,arab,ar,satellite,12643,H,27500,15,,
 arabsat 26.0e,JEEM,,arab,ar,satellite,11390,H,27500,40301,qatar:JeemHD101Ar.qa,ar
-arabsat 26.0e,Jordan TV HD,Jordan TV,arab,ar,satellite,12054,V,27500,1802,egypt:JordanTV.eg,ar
+arabsat 26.0e,Jordan TV HD,Jordan TV,arab,ar,satellite,12054,V,27500,1802,elcinema:1314,ar
 arabsat 26.0e,KH RAZAVI HD,,arab,ar,satellite,12322,V,30000,561,,
 arabsat 26.0e,KHORASAN JONOOBI,,arab,ar,satellite,11881,H,27500,192,,
 arabsat 26.0e,KSA SPORT1 HD,KSA Sports 1,arab,ar,satellite,12149,H,27500,5603,saudiarabia:KSASports1Ar.sa,ar
@@ -1035,9 +1035,9 @@ arabsat 26.0e,Kuwait TV 1,,arab,ar,satellite,12523,H,27500,1101,uae:KuwaitTV1.ae
 arabsat 26.0e,Kuwait TV 2,,arab,ar,satellite,12523,H,27500,1103,uae:KuwaitTV2.ae,en
 arabsat 26.0e,Laayoune TV HD,Laayoune TV,arab,ar,satellite,11547,V,27500,2,,
 arabsat 26.0e,Laayoune TV HD,Laayoune TV,arab,ar,satellite,11180,V,27500,9,,
-arabsat 26.0e,LBC HD,LBC,arab,ar,satellite,11349,H,27499,20807,egypt:LBCAr.eg,ar
-arabsat 26.0e,LBC HD,LBC,arab,ar,satellite,12341,H,27500,20807,egypt:LBCAr.eg,ar
-arabsat 26.0e,LBC International,LBC International,arab,ar,satellite,11977,V,27500,23,,
+arabsat 26.0e,LBC HD,LBC,arab,ar,satellite,11349,H,27499,20807,elcinema:1341,ar
+arabsat 26.0e,LBC HD,LBC,arab,ar,satellite,12341,H,27500,20807,elcinema:1341,ar
+arabsat 26.0e,LBC International,LBC International,arab,ar,satellite,11977,V,27500,23,elcinema:1168,ar
 arabsat 26.0e,Libya Alrasmia,Libya Alrasmia Channel,arab,ar,satellite,12360,V,27500,1304,uae:LibyaAlrasmiaChannel.ae,en
 arabsat 26.0e,Libya Alwataniya,Libya Al Wataniya,arab,ar,satellite,12360,V,27500,524,,
 arabsat 26.0e,Libya Education,Libya Education TV,arab,ar,satellite,12360,V,27500,2303,,
@@ -1046,49 +1046,49 @@ arabsat 26.0e,Libya Sport 2 HD,Libya Sport TV 2,arab,ar,satellite,12360,V,27500,
 arabsat 26.0e,MAHABAD HD,Mahabad TV,arab,ar,satellite,12322,V,30000,584,,
 arabsat 26.0e,Majan TV HD,Majan TV,arab,ar,satellite,11310,V,30000,20509,,
 arabsat 26.0e,MAZANDARAN HD,,arab,ar,satellite,12322,V,30000,574,,
-arabsat 26.0e,MBC Action,MBC Action,arab,ar,satellite,11270,V,27500,7,saudiarabia:MBCActionAr.sa,ar
-arabsat 26.0e,MBC Action,MBC Action,arab,ar,satellite,12399,V,27500,304,saudiarabia:MBCActionAr.sa,ar
-arabsat 26.0e,MBC Bollywood,MBC Bollywood,arab,ar,satellite,11270,V,27500,5,egypt:MBCBollywood.eg,ar
-arabsat 26.0e,MBC Bollywood,MBC Bollywood,arab,ar,satellite,12399,V,27500,311,egypt:MBCBollywood.eg,ar
-arabsat 26.0e,MBC Drama,MBC Drama,arab,ar,satellite,11270,V,27500,3,egypt:MBCDramaAr.eg,ar
-arabsat 26.0e,MBC Drama,MBC Drama,arab,ar,satellite,12399,V,27500,307,egypt:MBCDramaAr.eg,ar
-arabsat 26.0e,MBC IRAQ HD,MBC Iraq,arab,ar,satellite,11862,V,27500,12,egypt:MBCIraqAr.eg,ar
-arabsat 26.0e,MBC MAX,MBC Max,arab,ar,satellite,11270,V,27500,8,saudiarabia:MBCMaxAr.sa,ar
-arabsat 26.0e,MBC MAX,MBC Max,arab,ar,satellite,12399,V,27500,305,saudiarabia:MBCMaxAr.sa,ar
-arabsat 26.0e,MBC MOOD,MBC Mood,arab,ar,satellite,11270,V,27500,11,,
+arabsat 26.0e,MBC Action,MBC Action,arab,ar,satellite,11270,V,27500,7,elcinema:1130,ar
+arabsat 26.0e,MBC Action,MBC Action,arab,ar,satellite,12399,V,27500,304,elcinema:1130,ar
+arabsat 26.0e,MBC Bollywood,MBC Bollywood,arab,ar,satellite,11270,V,27500,5,elcinema:1259,ar
+arabsat 26.0e,MBC Bollywood,MBC Bollywood,arab,ar,satellite,12399,V,27500,311,elcinema:1259,ar
+arabsat 26.0e,MBC Drama,MBC Drama,arab,ar,satellite,11270,V,27500,3,elcinema:1194,ar
+arabsat 26.0e,MBC Drama,MBC Drama,arab,ar,satellite,12399,V,27500,307,elcinema:1194,ar
+arabsat 26.0e,MBC IRAQ HD,MBC Iraq,arab,ar,satellite,11862,V,27500,12,elcinema:1340,ar
+arabsat 26.0e,MBC MAX,MBC Max,arab,ar,satellite,11270,V,27500,8,elcinema:1132,ar
+arabsat 26.0e,MBC MAX,MBC Max,arab,ar,satellite,12399,V,27500,305,elcinema:1132,ar
+arabsat 26.0e,MBC MOOD,MBC Mood,arab,ar,satellite,11270,V,27500,11,osn-ar:411,ar
 arabsat 26.0e,MBC Test,,arab,ar,satellite,11270,V,27500,10,,
 arabsat 26.0e,MBC Test 1,,arab,ar,satellite,11270,V,27500,57,,
 arabsat 26.0e,MBC Test 2,,arab,ar,satellite,11270,V,27500,58,,
 arabsat 26.0e,MBC Test 3,,arab,ar,satellite,11270,V,27500,59,,
-arabsat 26.0e,MBC+ Drama  HD,MBC+ Drama,arab,ar,satellite,12399,V,27500,310,saudiarabia:MBCPlusDramaAr.sa,ar
+arabsat 26.0e,MBC+ Drama  HD,MBC+ Drama,arab,ar,satellite,12399,V,27500,310,elcinema:1131,ar
 arabsat 26.0e,MBC+ Variety HD,MBC+ Variety,arab,ar,satellite,12399,V,27500,308,,
-arabsat 26.0e,MBC1,MBC 1,arab,ar,satellite,11270,V,27500,1,saudiarabia:MBC1Ar.sa,ar
-arabsat 26.0e,MBC1,MBC 1,arab,ar,satellite,12399,V,27500,301,saudiarabia:MBC1Ar.sa,ar
-arabsat 26.0e,MBC2,MBC 2,arab,ar,satellite,11270,V,27500,6,saudiarabia:MBC2Ar.sa,ar
-arabsat 26.0e,MBC2,MBC 2,arab,ar,satellite,12399,V,27500,302,saudiarabia:MBC2Ar.sa,ar
-arabsat 26.0e,MBC3,MBC 3,arab,ar,satellite,11270,V,27500,9,egypt:MBC3.eg,ar
-arabsat 26.0e,MBC3,MBC 3,arab,ar,satellite,12399,V,27500,309,egypt:MBC3.eg,ar
-arabsat 26.0e,MBC4,MBC 4,arab,ar,satellite,11270,V,27500,2,saudiarabia:MBC4Ar.sa,ar
-arabsat 26.0e,MBC4,MBC 4,arab,ar,satellite,12399,V,27500,303,saudiarabia:MBC4Ar.sa,ar
+arabsat 26.0e,MBC1,MBC 1,arab,ar,satellite,11270,V,27500,1,elcinema:1127,ar
+arabsat 26.0e,MBC1,MBC 1,arab,ar,satellite,12399,V,27500,301,elcinema:1127,ar
+arabsat 26.0e,MBC2,MBC 2,arab,ar,satellite,11270,V,27500,6,elcinema:1128,ar
+arabsat 26.0e,MBC2,MBC 2,arab,ar,satellite,12399,V,27500,302,elcinema:1128,ar
+arabsat 26.0e,MBC3,MBC 3,arab,ar,satellite,11270,V,27500,9,elcinema:1241,ar
+arabsat 26.0e,MBC3,MBC 3,arab,ar,satellite,12399,V,27500,309,elcinema:1241,ar
+arabsat 26.0e,MBC4,MBC 4,arab,ar,satellite,11270,V,27500,2,elcinema:1129,ar
+arabsat 26.0e,MBC4,MBC 4,arab,ar,satellite,12399,V,27500,303,elcinema:1129,ar
 arabsat 26.0e,Medi1 TV,,arab,ar,satellite,11180,V,27500,11,,
 arabsat 26.0e,Medi1 TV,,arab,ar,satellite,11180,V,27500,11,,
 arabsat 26.0e,Misk Syria TV,Misk Syria,arab,ar,satellite,10729,V,27500,20710,,
-arabsat 26.0e,MTV Lebanon HD,MTV Lebanon,arab,ar,satellite,11977,V,27500,21,,
-arabsat 26.0e,MTV Lebanon HD,MTV Lebanon,arab,ar,satellite,12627,V,4080,21,,
+arabsat 26.0e,MTV Lebanon HD,MTV Lebanon,arab,ar,satellite,11977,V,27500,21,elcinema:1296,ar
+arabsat 26.0e,MTV Lebanon HD,MTV Lebanon,arab,ar,satellite,12627,V,4080,21,elcinema:1296,ar
 arabsat 26.0e,MUSAWA,Musawa Channel,arab,ar,satellite,11958,H,27500,2980,uae:Musawa.ae,en
 arabsat 26.0e,NAMAYESH,Namayesh TV,arab,ar,satellite,11881,H,27500,112,,
 arabsat 26.0e,NASIM,Nasim,arab,ar,satellite,11881,H,27500,105,,
 arabsat 26.0e,NAT GEO HD,,arab,ar,satellite,10890,H,27500,40501,qatar:NatGeoAr.qa,ar
 arabsat 26.0e,Nat Geo Wild HD,,arab,ar,satellite,10890,H,27500,40503,saudiarabia:NatGeoWildAr.sa,ar
 arabsat 26.0e,NBN,NBN,arab,ar,satellite,11977,V,27500,27,,
-arabsat 26.0e,Nessma Ejdida,,arab,ar,satellite,12643,H,27500,14,,
+arabsat 26.0e,Nessma Ejdida,,arab,ar,satellite,12643,H,27500,14,elcinema:1304,ar
 arabsat 26.0e,OFOGH,Ofogh TV,arab,ar,satellite,11881,H,27500,113,,
 arabsat 26.0e,OMAN TV Culture HD,,arab,ar,satellite,12456,H,27500,90,uae:OmanTVCulture.ae,en
-arabsat 26.0e,OMAN TV General HD,Oman TV,arab,ar,satellite,12456,H,27500,30,egypt:Oman.eg,ar
+arabsat 26.0e,OMAN TV General HD,Oman TV,arab,ar,satellite,12456,H,27500,30,elcinema:1317,ar
 arabsat 26.0e,OMAN TV Live HD,,arab,ar,satellite,12456,H,27500,80,saudiarabia:OmanMubasherAr.sa,ar
 arabsat 26.0e,OMAN TV Sport HD,,arab,ar,satellite,12456,H,27500,70,saudiarabia:OmanSportAr.sa,ar
 arabsat 26.0e,OMID,,arab,ar,satellite,11881,H,27500,110,,
-arabsat 26.0e,One HD,On E,arab,ar,satellite,11977,V,27500,22,egypt:ONEAr.eg,ar
+arabsat 26.0e,One HD,On E,arab,ar,satellite,11977,V,27500,22,elcinema:1203,ar
 arabsat 26.0e,OTV,OTV,arab,ar,satellite,11977,V,27500,26,,
 arabsat 26.0e,Palestine EDU,Palestine Edu,arab,ar,satellite,11958,H,27500,1200,uae:PalestineEdu.ae,en
 arabsat 26.0e,PEACE TV HD,,arab,ar,satellite,12111,H,27500,16,,
@@ -1108,26 +1108,26 @@ arabsat 26.0e,Radio visuel NAT TN,,arab,ar,satellite,12643,H,27500,19,,
 arabsat 26.0e,Red TV HD,,arab,ar,satellite,11977,V,27500,25,,
 arabsat 26.0e,Ressala HD,,arab,ar,satellite,11349,H,27499,20808,,
 arabsat 26.0e,Ressala HD,,arab,ar,satellite,12341,H,27500,20808,,
-arabsat 26.0e,Rotana Cinema HD,,arab,ar,satellite,11349,H,27499,20801,egypt:RotanaCinemaAr.eg,ar
-arabsat 26.0e,Rotana Cinema HD,,arab,ar,satellite,12341,H,27500,20801,egypt:RotanaCinemaAr.eg,ar
-arabsat 26.0e,Rotana Classic HD,Rotana Classic,arab,ar,satellite,11349,H,27499,20803,saudiarabia:RotanaClassicAr.sa,ar
-arabsat 26.0e,Rotana Classic HD,Rotana Classic,arab,ar,satellite,12341,H,27500,20803,saudiarabia:RotanaClassicAr.sa,ar
+arabsat 26.0e,Rotana Cinema HD,,arab,ar,satellite,11349,H,27499,20801,elcinema:1289,ar
+arabsat 26.0e,Rotana Cinema HD,,arab,ar,satellite,12341,H,27500,20801,elcinema:1289,ar
+arabsat 26.0e,Rotana Classic HD,Rotana Classic,arab,ar,satellite,11349,H,27499,20803,elcinema:1217,ar
+arabsat 26.0e,Rotana Classic HD,Rotana Classic,arab,ar,satellite,12341,H,27500,20803,elcinema:1217,ar
 arabsat 26.0e,Rotana Clip HD,Rotana Clip,arab,ar,satellite,11349,H,27499,20809,saudiarabia:RotanaClipAr.sa,ar
 arabsat 26.0e,Rotana Clip HD,Rotana Clip,arab,ar,satellite,12341,H,27500,20809,saudiarabia:RotanaClipAr.sa,ar
-arabsat 26.0e,Rotana Comedy HD,Rotana Comedy,arab,ar,satellite,11349,H,27499,20802,egypt:RotanaComedyAr.eg,ar
-arabsat 26.0e,Rotana Comedy HD,Rotana Comedy,arab,ar,satellite,12341,H,27500,20802,egypt:RotanaComedyAr.eg,ar
-arabsat 26.0e,Rotana Drama HD,Rotana Drama,arab,ar,satellite,11349,H,27499,20805,egypt:RotanaDramaAr.eg,ar
-arabsat 26.0e,Rotana Drama HD,Rotana Drama,arab,ar,satellite,12341,H,27500,20805,egypt:RotanaDramaAr.eg,ar
-arabsat 26.0e,Rotana Khalijeah HD,Rotana Khalijia,arab,ar,satellite,11349,H,27499,20804,saudiarabia:RotanaKhalijiaAr.sa,ar
-arabsat 26.0e,Rotana Khalijeah HD,Rotana Khalijia,arab,ar,satellite,12341,H,27500,20804,saudiarabia:RotanaKhalijiaAr.sa,ar
+arabsat 26.0e,Rotana Comedy HD,Rotana Comedy,arab,ar,satellite,11349,H,27499,20802,elcinema:1358,ar
+arabsat 26.0e,Rotana Comedy HD,Rotana Comedy,arab,ar,satellite,12341,H,27500,20802,elcinema:1358,ar
+arabsat 26.0e,Rotana Drama HD,Rotana Drama,arab,ar,satellite,11349,H,27499,20805,elcinema:1147,ar
+arabsat 26.0e,Rotana Drama HD,Rotana Drama,arab,ar,satellite,12341,H,27500,20805,elcinema:1147,ar
+arabsat 26.0e,Rotana Khalijeah HD,Rotana Khalijia,arab,ar,satellite,11349,H,27499,20804,elcinema:1149,ar
+arabsat 26.0e,Rotana Khalijeah HD,Rotana Khalijia,arab,ar,satellite,12341,H,27500,20804,elcinema:1149,ar
 arabsat 26.0e,Rotana Music HD,Rotana Music,arab,ar,satellite,11349,H,27499,20806,saudiarabia:RotanaMusicAr.sa,ar
 arabsat 26.0e,Rotana Music HD,Rotana Music,arab,ar,satellite,12341,H,27500,20806,saudiarabia:RotanaMusicAr.sa,ar
 arabsat 26.0e,Roya Kids,Roya Kids,arab,ar,satellite,10729,V,27500,20708,,
 arabsat 26.0e,Roya News,Roya News,arab,ar,satellite,10729,V,27500,20707,,
-arabsat 26.0e,ROYA TV,Roya TV,arab,ar,satellite,10729,V,27500,20706,egypt:Roya.eg,ar
-arabsat 26.0e,RT Arabic HD,RT Arabic,arab,ar,satellite,11747,V,27500,1703,saudiarabia:RTArabicAr.sa,ar
-arabsat 26.0e,RT Arabic HD,RT Arabic,arab,ar,satellite,12054,V,27500,1843,saudiarabia:RTArabicAr.sa,ar
-arabsat 26.0e,RT English,,arab,ar,satellite,12054,V,27500,1850,saudiarabia:RTEnglishAr.sa,ar
+arabsat 26.0e,ROYA TV,Roya TV,arab,ar,satellite,10729,V,27500,20706,elcinema:1299,ar
+arabsat 26.0e,RT Arabic HD,RT Arabic,arab,ar,satellite,11747,V,27500,1703,osn-ar:9396,ar
+arabsat 26.0e,RT Arabic HD,RT Arabic,arab,ar,satellite,12054,V,27500,1843,osn-ar:9396,ar
+arabsat 26.0e,RT English,,arab,ar,satellite,12054,V,27500,1850,osn-ar:7114,ar
 arabsat 26.0e,RTD-Djibouti,,arab,ar,satellite,12054,V,27500,1833,,
 arabsat 26.0e,SADA TV,SADA TV,arab,ar,satellite,11310,V,30000,20507,,
 arabsat 26.0e,SAHAR AFGHANISTAN,Sahar Afghanistan,arab,ar,satellite,11881,H,27500,140,,
@@ -1136,24 +1136,24 @@ arabsat 26.0e,SAHAR ORDU,,arab,ar,satellite,11881,H,27500,128,,
 arabsat 26.0e,SAHEL TV HD,Sahel TV,arab,ar,satellite,12563,V,27500,17,,
 arabsat 26.0e,Salam TV,Salam TV,arab,ar,satellite,11310,V,30000,20506,,
 arabsat 26.0e,SALAMAT,Salamat TV,arab,ar,satellite,11881,H,27500,119,,
-arabsat 26.0e,SAMA DUBAI HD,Sama Dubai,arab,ar,satellite,12130,V,29999,2,egypt:SamaDubai.eg,ar
+arabsat 26.0e,SAMA DUBAI HD,Sama Dubai,arab,ar,satellite,12130,V,29999,2,elcinema:1177,ar
 arabsat 26.0e,SAUDI CH For Quran HD,,arab,ar,satellite,12149,H,27500,5601,saudiarabia:SaudiQuranAr.sa,ar
 arabsat 26.0e,SAUDI CH For Sunnah HD,,arab,ar,satellite,12149,H,27500,5602,saudiarabia:SaudiSunnahAr.sa,ar
-arabsat 26.0e,SAUDI TV HD,Al Saudiya,arab,ar,satellite,12149,H,27500,2601,saudiarabia:Saudi1Ar.sa,ar
+arabsat 26.0e,SAUDI TV HD,Al Saudiya,arab,ar,satellite,12149,H,27500,2601,elcinema:1352,ar
 arabsat 26.0e,Saudia Alaan TV HD,,arab,ar,satellite,12149,H,27500,2605,uae:SaudiaAlaanTV.ae,en
-arabsat 26.0e,SBC HD,SBC,arab,ar,satellite,12149,H,27500,2603,egypt:SBCAr.eg,ar
-arabsat 26.0e,Sky News Arabia HD,Sky News Arabia,arab,ar,satellite,11996,H,27500,26,saudiarabia:SkyNewsArabiaAr.sa,ar
+arabsat 26.0e,SBC HD,SBC,arab,ar,satellite,12149,H,27500,2603,elcinema:1297,ar
+arabsat 26.0e,Sky News Arabia HD,Sky News Arabia,arab,ar,satellite,11996,H,27500,26,osn-ar:2015,ar
 arabsat 26.0e,SNG MK2,,arab,ar,satellite,12631,V,2498,21,,
 arabsat 26.0e,SPACETOON ARABIC,Spacetoon Arabic,arab,ar,satellite,11230,V,27500,1808,saudiarabia:SpaceToonAr.sa,ar
 arabsat 26.0e,SSad TV,,arab,ar,satellite,11938,V,27500,600,,
 arabsat 26.0e,SSBC,SSBC TV,arab,ar,satellite,11747,V,27500,1851,,
-arabsat 26.0e,Star Action,Star Action,arab,ar,satellite,11350,V,27500,40206,egypt:StarAction.eg,ar
+arabsat 26.0e,Star Action,Star Action,arab,ar,satellite,11350,V,27500,40206,elcinema:1330,ar
 arabsat 26.0e,Star Films,,arab,ar,satellite,11350,V,27500,40202,,
 arabsat 26.0e,Star Life,,arab,ar,satellite,10890,H,27500,40510,,
-arabsat 26.0e,Star Movies HD,,arab,ar,satellite,11350,V,27500,40203,egypt:StarMovies.eg,ar
+arabsat 26.0e,Star Movies HD,,arab,ar,satellite,11350,V,27500,40203,elcinema:1212,ar
 arabsat 26.0e,Star Series,Star Series,arab,ar,satellite,11350,V,27500,40201,,
-arabsat 26.0e,Star World HD,Star World,arab,ar,satellite,11350,V,27500,40204,saudiarabia:StarWorldAr.sa,ar
-arabsat 26.0e,StarzPlay Cricket,,arab,ar,satellite,12034,H,27500,1704,uae:STARZPLAYCricketAr.ae,ar
+arabsat 26.0e,Star World HD,Star World,arab,ar,satellite,11350,V,27500,40204,elcinema:1329,ar
+arabsat 26.0e,StarzPlay Cricket,,arab,ar,satellite,12034,H,27500,1704,uae:STARZPLAYCricket.ae,other
 arabsat 26.0e,StarzPlay Sports1,,arab,ar,satellite,12034,H,27500,1701,uae:STARZPLAYSports1Ar.ae,ar
 arabsat 26.0e,StarzPlay Sports2,,arab,ar,satellite,12034,H,27500,1702,uae:STARZPLAYSports2Ar.ae,ar
 arabsat 26.0e,StarzPlay Sports3,,arab,ar,satellite,12034,H,27500,1703,uae:STARZPLAYSports3Ar.ae,ar
@@ -1172,7 +1172,7 @@ arabsat 26.0e,Teleliban TV,Tele Liban,arab,ar,satellite,11977,V,27500,30,,
 arabsat 26.0e,Teleliban TV,Tele Liban,arab,ar,satellite,12054,V,27500,1835,,
 arabsat 26.0e,Telvza TV,Telvza TV,arab,ar,satellite,12643,H,27500,18,,
 arabsat 26.0e,Test TV 2,,arab,ar,satellite,12563,V,27500,9,,
-arabsat 26.0e,Thikrayat HD,Thikrayat TV,arab,ar,satellite,12149,H,27500,2602,egypt:ThikrayatTvAr.eg,ar
+arabsat 26.0e,Thikrayat HD,Thikrayat TV,arab,ar,satellite,12149,H,27500,2602,elcinema:1366,ar
 arabsat 26.0e,thmanyah.1,Thmanyah 1,arab,ar,satellite,12015,V,27499,1,,
 arabsat 26.0e,thmanyah.2,Thmanyah 2,arab,ar,satellite,12015,V,27499,2,,
 arabsat 26.0e,thmanyah.3,Thmanyah 3,arab,ar,satellite,12015,V,27499,3,,
@@ -1192,7 +1192,7 @@ arabsat 26.0e,TV5MONDE MAGHREB ORIENT HD,TV5Monde Maghreb-Orient,arab,ar,satelli
 arabsat 26.0e,VARZESH HD,Varzesh TV,arab,ar,satellite,11881,H,27500,199,,
 arabsat 26.0e,Visit Qatar,,arab,ar,satellite,10729,V,27500,20705,,
 arabsat 26.0e,Yemen,Yemen TV,arab,ar,satellite,12182,H,16200,100,uae:YemenTV.ae,en
-arabsat 26.0e,ZEE ALWAN,Zee Alwan,arab,ar,satellite,11862,V,27500,14,saudiarabia:ZeeAlwanAr.sa,ar
+arabsat 26.0e,ZEE ALWAN,Zee Alwan,arab,ar,satellite,11862,V,27500,14,elcinema:1261,ar
 hotbird 13.0e,13 Ulica HD,13 Ulica,pl,pl,provider cyfrowy polsat,10911,V,27500,15910,poland:13Ulica.pl,other
 hotbird 13.0e,13 Ulica HD,13 Ulica,pl,pl,provider cyfrowy polsat,10911,V,27500,15940,poland:13Ulica.pl,other
 hotbird 13.0e,20Mediaset HD,20,it,it,provider mediaset,11432,V,29900,120,italy:20Mediaset.it,other
@@ -1325,7 +1325,7 @@ hotbird 13.0e,CI Polsat HD,,pl,pl,provider cyfrowy polsat,12265,V,27500,3121,pol
 hotbird 13.0e,cielo,Cielo,it,it,provider skyitalia,12073,V,29900,4121,italy:Cielo.it,other
 hotbird 13.0e,Cine TV Plus,,bg,bg,provider vivacom,12713,V,29999,5016,bulgaria:CineTVPlus.bg,other
 hotbird 13.0e,Cine34 HD,Cine34,it,it,provider mediaset,11432,V,29900,111,italy:Cine34.it,other
-hotbird 13.0e,Cinemania,Cinemania,bg,bg,provider vivacom,12713,V,29999,5016,,
+hotbird 13.0e,Cinemania,Cinemania,bg,bg,provider vivacom,12713,V,29999,5016,bulgaria:Cinemania.bg,other
 hotbird 13.0e,Cinemax 2 HD,Cinemax 2,pl,pl,provider cyfrowy polsat,12265,V,27500,3110,poland:CINEMAX2.pl,other
 hotbird 13.0e,Cinemax 2 HD,Cinemax 2,pl,pl,provider cyfrowy polsat,12265,V,27500,3113,poland:CINEMAX2.pl,other
 hotbird 13.0e,Cinemax HD,,pl,pl,audio language,11449,H,27500,15007,poland:Cinemax.pl,other
@@ -1842,7 +1842,7 @@ hotbird 13.0e,VOD 208,VOD 208,pl,pl,provider cyfrowy polsat,12015,H,27500,66,,
 hotbird 13.0e,Vox Music TV HD,VOX Music TV,pl,pl,audio language,12284,H,27500,10512,poland:VOXMusicTV.pl,other
 hotbird 13.0e,W9,W9,fr,fr,audio language,10892,H,27500,1309,france:W9.fr,other
 hotbird 13.0e,WarnerTV HD,,pl,pl,provider tvn wbd,11508,V,27500,15829,poland:WarnerTV.pl,other
-hotbird 13.0e,wedo Big Stories,,de,de,transponder neighbours,10775,H,29900,262,switzerland:Wedobigstories.ch,other
+hotbird 13.0e,wedo Big Stories,,de,de,transponder neighbours,10775,H,29900,262,switzerland:Wedobigstories.ch,en
 hotbird 13.0e,wedo Movies,,de,de,audio language,10775,H,29900,260,,
 hotbird 13.0e,wedo Sports,,de,de,transponder neighbours,10775,H,29900,261,,
 hotbird 13.0e,wedotv Movies,wedotv Movies,it,it,audio language,11784,H,27499,713,,
@@ -1868,7 +1868,7 @@ eutelsat 16.0e,ALBUK TV,Alb UK TV,al,sq,provider digitalb,10887,H,30000,1570,alb
 eutelsat 16.0e,Alsat M,Alsat,al,sq,provider digitalb,10887,H,30000,4380,albania:AlsatM.al,other
 eutelsat 16.0e,AMC HD,,cz,cs,audio language,11055,V,27500,1151,czech:AMC.cz,other
 eutelsat 16.0e,Animal Planet HD,Animal Planet,cz,cs,audio language,10887,H,30000,4700,czech:AnimalPlanet.cz,other
-eutelsat 16.0e,Arena 1x2,,rs,sr,provider telekom srbija,11366,V,30000,109,,
+eutelsat 16.0e,Arena 1x2,,rs,sr,provider telekom srbija,11366,V,30000,109,serbia:Arena1X2.rs,other
 eutelsat 16.0e,Arena Esport SRB,Arena Esport,rs,sr,name tag,11428,V,28330,4509,serbia:ArenaEsport.rs,other
 eutelsat 16.0e,Arena Fight,Arena Fight,rs,sr,provider telekom srbija,10721,H,30000,1509,serbia:ArenaFight.rs,other
 eutelsat 16.0e,Arena Fight,Arena Fight,rs,sr,provider telekom srbija,11554,V,30000,1814,serbia:ArenaFight.rs,other
@@ -2000,13 +2000,13 @@ eutelsat 16.0e,Film Autor HD,Film Autor,al,sq,provider digitalb,10804,H,30000,49
 eutelsat 16.0e,Film Hits HD,Film Hits,al,sq,provider digitalb,10762,H,30000,1480,albania:FilmHits.al,other
 eutelsat 16.0e,Film Komedi HD,Film Komedi,al,sq,provider digitalb,10762,H,30000,4930,albania:FilmKomedi.al,other
 eutelsat 16.0e,Film Thriller,Film Thriller,al,sq,provider digitalb,10804,H,30000,2190,albania:FilmThriller.al,other
-eutelsat 16.0e,FilmBox Arthouse,,es,es,transponder neighbours,11283,V,30000,2708,,
-eutelsat 16.0e,FilmBox Baltic,,es,es,transponder neighbours,11283,V,30000,2723,,
-eutelsat 16.0e,FilmBox Extra HD,,es,es,transponder neighbours,11283,V,30000,2710,,
-eutelsat 16.0e,FilmBox Extra HD,,es,es,transponder neighbours,11283,V,30000,2728,,
+eutelsat 16.0e,FilmBox Arthouse,,pl,pl,transponder neighbours,11283,V,30000,2708,poland:FilmBoxArthouse.pl,other
+eutelsat 16.0e,FilmBox Baltic,,pl,pl,transponder neighbours,11283,V,30000,2723,,
+eutelsat 16.0e,FilmBox Extra HD,,pl,pl,transponder neighbours,11283,V,30000,2710,poland:FilmBoxExtra.pl,other
+eutelsat 16.0e,FilmBox Extra HD,,pl,pl,transponder neighbours,11283,V,30000,2728,poland:FilmBoxExtra.pl,other
 eutelsat 16.0e,FilmBox Premium HD,,al,sq,provider digitalb,11283,V,30000,2701,,
 eutelsat 16.0e,FilmBox Premium HD,,al,sq,provider digitalb,11283,V,30000,2730,,
-eutelsat 16.0e,FilmBox Stars,,es,es,transponder neighbours,11283,V,30000,2709,,
+eutelsat 16.0e,FilmBox Stars,,pl,pl,transponder neighbours,11283,V,30000,2709,,
 eutelsat 16.0e,First Channel,First Channel,al,sq,provider digitalb,10887,H,30000,1330,albania:FirstChannel.al,other
 eutelsat 16.0e,FunBox UHD,,cz,cs,transponder neighbours,11471,V,30000,610,,
 eutelsat 16.0e,Gametoon HD,Gametoon,al,sq,provider digitalb,11283,V,30000,2705,,
@@ -2062,7 +2062,7 @@ eutelsat 16.0e,MAX HD,Max,al,sq,provider digitalb,10845,H,30000,1002,albania:Max
 eutelsat 16.0e,MAXSport 1.,Max Sport 1,hr,hr,provider t-ht,11512,H,30000,217,croatia:MAXSport1.hr,other
 eutelsat 16.0e,MAXSport 2.,Max Sport 2,hr,hr,provider t-ht,11595,H,30000,80,croatia:MAXSport2.hr,other
 eutelsat 16.0e,MAXSport 2.,Max Sport 2,hr,hr,provider t-ht,11596,H,29980,80,croatia:MAXSport2.hr,other
-eutelsat 16.0e,MCN TV,MCN TV,al,sq,provider digitalb,10845,H,30000,1540,,
+eutelsat 16.0e,MCN TV,MCN TV,al,sq,provider digitalb,10845,H,30000,1540,albania:MCNTV.al,other
 eutelsat 16.0e,Mediaset Italia,,hr,hr,provider a1 hr,11554,V,30000,1836,croatia:MediasetItalia.hr,other
 eutelsat 16.0e,Minimax,,cz,cs,transponder neighbours,11094,V,27500,1207,czech:Minimax.cz,other
 eutelsat 16.0e,MTV 00s,,hr,hr,provider a1 hr,11554,V,30000,1833,,
@@ -2135,7 +2135,7 @@ eutelsat 16.0e,PRO ARENA,Pro Arena,ro,ro,audio language,12643,V,27500,6,romania:
 eutelsat 16.0e,PRO CINEMA,Pro Cinema,ro,ro,audio language,12643,V,27500,8,romania:ProCinema.ro,other
 eutelsat 16.0e,PRO TV,PRO TV,ro,ro,transponder neighbours,12643,V,27500,5,romania:ProTV.ro,other
 eutelsat 16.0e,PRO1,PRO1 TV,al,sq,provider digitalb,10845,H,30000,940,albania:PRO1.al,other
-eutelsat 16.0e,Red HD,Red TV,rs,sr,provider pink,11139,V,27499,78,serbia:RedTV.rs,en
+eutelsat 16.0e,Red HD,Red TV,rs,sr,provider pink,11139,V,27499,78,serbia:RedTV.rs,other
 eutelsat 16.0e,Report TV,Report TV,al,sq,provider digitalb,10887,H,30000,1031,albania:ReportTV.al,other
 eutelsat 16.0e,RiC,RiC,hr,hr,provider a1 hr,11554,V,30000,1803,croatia:RiC.hr,other
 eutelsat 16.0e,RiK TV HD,TV RiK,sk,sk,audio language,11471,V,30000,609,slovakia:RiKTV.sk,other
@@ -2143,8 +2143,8 @@ eutelsat 16.0e,RomaniaTV,,ro,ro,audio language,12643,V,27500,10,romania:RomaniaT
 eutelsat 16.0e,RTL Crime,RTL Crime,hr,hr,provider a1 hr,11554,V,30000,1820,croatia:RTLCrime.hr,other
 eutelsat 16.0e,RTL Crime,RTL Crime,hr,hr,provider a1 hr,11595,H,30000,192,croatia:RTLCrime.hr,other
 eutelsat 16.0e,RTL Crime,RTL Crime,hr,hr,provider a1 hr,11596,H,29980,192,croatia:RTLCrime.hr,other
-eutelsat 16.0e,RTL Kockica.,RTL Kockica,hr,hr,provider t-ht,11512,H,30000,21,croatia:RTLKockicaHR.hr,other
-eutelsat 16.0e,RTL Living.,RTL Living,hr,hr,provider t-ht,11512,H,30000,20,croatia:RTLLiving.hr,other
+eutelsat 16.0e,RTL Kockica.,RTL Kockica,hr,hr,provider t-ht,11512,H,30000,21,bosnia:RTLKockica.ba,en
+eutelsat 16.0e,RTL Living.,RTL Living,hr,hr,provider t-ht,11512,H,30000,20,bosnia:RTLLiving.ba,en
 eutelsat 16.0e,RTL Passion,RTL Passion,hr,hr,provider a1 hr,11554,V,30000,1823,croatia:RTLPassion.hr,other
 eutelsat 16.0e,RTL Passion,RTL Passion,hr,hr,provider a1 hr,11595,H,30000,166,croatia:RTLPassion.hr,other
 eutelsat 16.0e,RTL Passion,RTL Passion,hr,hr,provider a1 hr,11596,H,29980,166,croatia:RTLPassion.hr,other
@@ -2340,7 +2340,7 @@ hispasat 30.0w,E! Entertainment,,pt,pt,transponder neighbours,12360,H,27499,326,
 hispasat 30.0w,E! Entertainment,,pt,pt,transponder neighbours,12360,H,27499,6028,portugal:EEntertainment.pt,other
 hispasat 30.0w,Energy,Energy,es,es,audio language,12630,V,29999,192,spain:Energy.es,other
 hispasat 30.0w,Esport3,Esport3,es,es,audio language,11347,H,20857,808,spain:Esport3.es,other
-hispasat 30.0w,Euronews,Euronews,pt,pt,audio language,12475,H,27499,245,portugal:Euronews.pt,other
+hispasat 30.0w,Euronews,Euronews,pt,pt,audio language,12475,H,27499,245,portugal:Euronews.pt,en
 hispasat 30.0w,Eurosport 1 HD,Eurosport 1,pt,pt,audio language,12398,H,27500,409,portugal:Eurosport1.pt,other
 hispasat 30.0w,Eurosport 1 HD,Eurosport 1,pt,pt,audio language,12398,H,27500,5034,portugal:Eurosport1.pt,other
 hispasat 30.0w,Eurosport 2,Eurosport 2,pt,pt,audio language,12360,H,27499,6023,portugal:Eurosport2.pt,other
