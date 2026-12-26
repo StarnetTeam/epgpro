@@ -354,12 +354,21 @@ def file_lang(path):
 def jobs_from(out, originals, library):
     """Unique lookups, most frequent first; also the library key of every programme."""
     jobs, keys, count = {}, {}, collections.Counter()
+    learned = collections.defaultdict(set)  # artwork already shipped by elcinema / OSN
     fixes = {norm(k): v for k, v in load_json(FIXES).items() if not k.startswith("_")}
     for path in sorted(out.glob("* epg.xml")):
         fl = file_lang(path)
         for start, cid, body in PROG.findall(path.read_text(encoding="utf-8")):
             ref = f"{fl}|{unescape(cid)}|{start}"
-            if ref not in originals or "<icon " in body:  # the guide already ships its artwork
+            if ref not in originals:
+                continue
+            art = re.search(r"<icon src=\"([^\"]+)\"/>", body)
+            if art:  # remember it in the library for other channels and later days
+                title, lang, channel, category, desc, minutes = originals[ref]
+                variants = title_variants(title)
+                if variants and not teams_of(title, channel, category):
+                    hint = hint_of(title, category, desc, channel, minutes)
+                    learned[f"src|{norm(variants[0])}|{hint.year or ''}"].add((unescape(art.group(1)), title, hint.kind))
                 continue
             title, lang, channel, category, desc, minutes = originals[ref]
             match = teams_of(title, channel, category)
@@ -380,6 +389,19 @@ def jobs_from(out, originals, library):
                 library[key] = {"url": fix, "ts": int(time.time()), "title": title, "source": "manual"}
             keys[ref] = key
             count[key] += 1
+    for key, seen in learned.items():
+        urls = {u for u, _, _ in seen}
+        url, title, kind = sorted(seen)[0]
+        if len(urls) == 1 or all(k == "series" for _, _, k in seen):
+            library.setdefault(key, {"url": url, "ts": int(time.time()), "title": title, "source": "guide"})
+        else:  # different pictures under one title: not safe to reuse
+            library[key] = {"url": "", "ts": int(time.time()), "title": title, "source": "manual"}
+    for key, job in jobs.items():
+        if job[0] == "show" and not library.get(key, {}).get("url"):
+            _, _, norm_title, _, year = key.split("|")
+            saved = library.get(f"src|{norm_title}|{year}")
+            if saved and saved["url"]:
+                library[key] = {**saved, "ts": int(time.time())}
     retry = time.time() - 3 * 86400
     todo = [(k, jobs[k]) for k, _ in count.most_common()
             if k not in library or (not library[k]["url"] and library[k]["ts"] < retry

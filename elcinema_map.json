@@ -1,0 +1,576 @@
+{
+ "_help": "ربط قنوات elcinema: الرقم من رابط القناة elcinema.com/tvguide/الرقم/ ثم اسمها وأسماؤها في ملف chl",
+ "1101": {
+  "name": "مصر الأولى",
+  "chl": [
+   "Egyptian TV"
+  ]
+ },
+ "1119": {
+  "name": "المصرية",
+  "chl": [
+   "Al Masryia"
+  ]
+ },
+ "1127": {
+  "name": "إم بي سي",
+  "chl": [
+   "MBC 1"
+  ]
+ },
+ "1128": {
+  "name": "إم بي سي 2",
+  "chl": [
+   "MBC 2"
+  ]
+ },
+ "1129": {
+  "name": "إم بي سي 4",
+  "chl": [
+   "MBC 4"
+  ]
+ },
+ "1130": {
+  "name": "إم بي سي أكشن",
+  "chl": [
+   "MBC Action"
+  ]
+ },
+ "1131": {
+  "name": "إم بي سي دراما +",
+  "chl": [
+   "MBC+ Drama"
+  ]
+ },
+ "1132": {
+  "name": "إم بي سي ماكس",
+  "chl": [
+   "MBC MAX"
+  ]
+ },
+ "1134": {
+  "name": "أون دراما",
+  "chl": [
+   "ON Drama"
+  ]
+ },
+ "1135": {
+  "name": "الإمارات",
+  "chl": [
+   "Al Emarat TV"
+  ]
+ },
+ "1136": {
+  "name": "أبو ظبي",
+  "chl": [
+   "Abu Dhabi TV"
+  ]
+ },
+ "1137": {
+  "name": "الحياة",
+  "chl": [
+   "AlHayat"
+  ]
+ },
+ "1145": {
+  "name": "المحور",
+  "chl": [
+   "ELMEHWAR-HD"
+  ]
+ },
+ "1147": {
+  "name": "روتانا دراما",
+  "chl": [
+   "Rotana Drama"
+  ]
+ },
+ "1148": {
+  "name": "روتانا سينما مصر",
+  "chl": [
+   "Rotana Cinema EGY"
+  ]
+ },
+ "1149": {
+  "name": "روتانا خليجية",
+  "chl": [
+   "Rotana Khalijeah",
+   "Rotana Khalijia"
+  ]
+ },
+ "1156": {
+  "name": "نايل دراما",
+  "chl": [
+   "Nile Drama"
+  ]
+ },
+ "1168": {
+  "name": "إل بي سي آي",
+  "chl": [
+   "LBC International"
+  ]
+ },
+ "1169": {
+  "name": "دبي",
+  "chl": [
+   "Dubai TV"
+  ]
+ },
+ "1174": {
+  "name": "القاهرة والناس",
+  "chl": [
+   "Al Kahera Wal Nas 1"
+  ]
+ },
+ "1176": {
+  "name": "سيما",
+  "chl": [
+   "Cima"
+  ]
+ },
+ "1177": {
+  "name": "سما دبي",
+  "chl": [
+   "SAMA DUBAI"
+  ]
+ },
+ "1188": {
+  "name": "الشارقة",
+  "chl": [
+   "Sharjah"
+  ]
+ },
+ "1193": {
+  "name": "النهار",
+  "chl": [
+   "Al-Nahar One"
+  ]
+ },
+ "1194": {
+  "name": "إم بي سي دراما",
+  "chl": [
+   "MBC Drama"
+  ]
+ },
+ "1198": {
+  "name": "سي بي سي",
+  "chl": [
+   "CBC"
+  ]
+ },
+ "1199": {
+  "name": "سي بي سي دراما",
+  "chl": [
+   "CBC Drama"
+  ]
+ },
+ "1203": {
+  "name": "أون إي",
+  "chl": [
+   "ON E"
+  ]
+ },
+ "1204": {
+  "name": "آي فيلم",
+  "chl": [
+   "I Film Arabic"
+  ]
+ },
+ "1205": {
+  "name": "أو إس إن ياهلا",
+  "chl": [
+   "OSNtv Yahala"
+  ]
+ },
+ "1211": {
+  "name": "أو إس إن موفيز أكشن",
+  "chl": [
+   "OSNtv Movies Action"
+  ]
+ },
+ "1212": {
+  "name": "ستار موفيز",
+  "chl": [
+   "Star Movies"
+  ]
+ },
+ "1213": {
+  "name": "أو إس إن موفيز بريميير",
+  "chl": [
+   "OSNtv Movies Premiere"
+  ]
+ },
+ "1216": {
+  "name": "الجديد",
+  "chl": [
+   "ALJADEED TV"
+  ]
+ },
+ "1217": {
+  "name": "روتانا كلاسيك",
+  "chl": [
+   "Rotana Classic"
+  ]
+ },
+ "1223": {
+  "name": "النهار دراما",
+  "chl": [
+   "Al-Nahar Drama"
+  ]
+ },
+ "1226": {
+  "name": "صدى البلد",
+  "chl": [
+   "Sada El Balad 1"
+  ]
+ },
+ "1227": {
+  "name": "صدى البلد دراما",
+  "chl": [
+   "Sada ElBalad Drama"
+  ]
+ },
+ "1239": {
+  "name": "إم بي سي مصر",
+  "chl": [
+   "MBC MASR"
+  ]
+ },
+ "1241": {
+  "name": "إم بي سي 3",
+  "chl": [
+   "MBC 3"
+  ]
+ },
+ "1242": {
+  "name": "نتورك بالعربية",
+  "chl": [
+   "Cartoon Network Arabic"
+  ]
+ },
+ "1252": {
+  "name": "القاهرة والناس 2",
+  "chl": [
+   "Al Kahera Wal Nas 2"
+  ]
+ },
+ "1257": {
+  "name": "أو إس إن كوميدي",
+  "chl": [
+   "OSNtv Comedy"
+  ]
+ },
+ "1259": {
+  "name": "إم بي سي بوليوود",
+  "chl": [
+   "MBC Bollywood"
+  ]
+ },
+ "1261": {
+  "name": "زي ألوان",
+  "chl": [
+   "ZEE ALWAN."
+  ]
+ },
+ "1264": {
+  "name": "الظفرة",
+  "chl": [
+   "AL DAFRA"
+  ]
+ },
+ "1269": {
+  "name": "الشرقية",
+  "chl": [
+   "AL SHARQIYA"
+  ]
+ },
+ "1278": {
+  "name": "إم بي سي مصر 2",
+  "chl": [
+   "MBC MASR 2"
+  ]
+ },
+ "1280": {
+  "name": "العاشرة",
+  "chl": [
+   "TeN TV"
+  ]
+ },
+ "1289": {
+  "name": "روتانا سينما",
+  "chl": [
+   "Rotana Cinema KSA",
+   "Rotana Cinema"
+  ]
+ },
+ "1290": {
+  "name": "دي إم سي",
+  "chl": [
+   "dmc"
+  ]
+ },
+ "1292": {
+  "name": "دي إم سي دراما",
+  "chl": [
+   "dmc drama"
+  ]
+ },
+ "1296": {
+  "name": "إم تي في",
+  "chl": [
+   "MTV Lebanon"
+  ]
+ },
+ "1297": {
+  "name": "إس بي سي",
+  "chl": [
+   "SBC"
+  ]
+ },
+ "1298": {
+  "name": "عمّان",
+  "chl": [
+   "Amman TV"
+  ]
+ },
+ "1299": {
+  "name": "رؤيا",
+  "chl": [
+   "ROYA"
+  ]
+ },
+ "1301": {
+  "name": "السومرية",
+  "chl": [
+   "AL SUMARIA"
+  ]
+ },
+ "1302": {
+  "name": "الفجيرة",
+  "chl": [
+   "Fujairah TV"
+  ]
+ },
+ "1304": {
+  "name": "نسمة",
+  "chl": [
+   "Nessma Ejdida"
+  ]
+ },
+ "1306": {
+  "name": "الرشيد",
+  "chl": [
+   "AL RASHEED TV"
+  ]
+ },
+ "1309": {
+  "name": "بي إن دراما",
+  "chl": [
+   "beIN DRAMA"
+  ]
+ },
+ "1312": {
+  "name": "الأولى المغربية",
+  "chl": [
+   "Al Aoula"
+  ]
+ },
+ "1313": {
+  "name": "إل تي في",
+  "chl": [
+   "LTV"
+  ]
+ },
+ "1314": {
+  "name": "الأردن",
+  "chl": [
+   "Jordan"
+  ]
+ },
+ "1315": {
+  "name": "الشروق الجزائرية",
+  "chl": [
+   "Echorouk TV"
+  ]
+ },
+ "1317": {
+  "name": "عمان",
+  "chl": [
+   "Oman TV General"
+  ]
+ },
+ "1322": {
+  "name": "بي إن موفيز بريمير",
+  "chl": [
+   "beIN MOVIES 1"
+  ]
+ },
+ "1323": {
+  "name": "بي إن موفيز أكشن",
+  "chl": [
+   "beIN MOVIES 2"
+  ]
+ },
+ "1324": {
+  "name": "بي إن موفيز دراما",
+  "chl": [
+   "beIN MOVIES 3"
+  ]
+ },
+ "1325": {
+  "name": "بي إن موفيز فاميلي",
+  "chl": [
+   "beIN MOVIES 4"
+  ]
+ },
+ "1327": {
+  "name": "بي إن سيريس",
+  "chl": [
+   "beIN SERIES 1"
+  ]
+ },
+ "1328": {
+  "name": "بي إن سيريس 2",
+  "chl": [
+   "beIN SERIES 2"
+  ]
+ },
+ "1329": {
+  "name": "ستار ورلد",
+  "chl": [
+   "Star World"
+  ]
+ },
+ "1330": {
+  "name": "ستار أكشن",
+  "chl": [
+   "Star Action"
+  ]
+ },
+ "1336": {
+  "name": "ماسبيرو زمان",
+  "chl": [
+   "Maspero Zaman"
+  ]
+ },
+ "1339": {
+  "name": "السعيدة",
+  "chl": [
+   "AlSaeedah"
+  ]
+ },
+ "1340": {
+  "name": "إم بي سي العراق",
+  "chl": [
+   "MBC IRAQ"
+  ]
+ },
+ "1341": {
+  "name": "إل بي سي",
+  "chl": [
+   "LBC SAT",
+   "LBC"
+  ]
+ },
+ "1352": {
+  "name": "السعودية",
+  "chl": [
+   "SAUDI TV"
+  ]
+ },
+ "1358": {
+  "name": "روتانا كوميدي",
+  "chl": [
+   "Rotana Comedy"
+  ]
+ },
+ "1366": {
+  "name": "ذكريات",
+  "chl": [
+   "Thikrayat"
+  ]
+ },
+ "1367": {
+  "name": "يو تي في",
+  "chl": [
+   "UTV Iraq"
+  ]
+ },
+ "1371": {
+  "name": "ميكس بالعربي",
+  "chl": [
+   "Mix Bel Araby"
+  ]
+ },
+ "1373": {
+  "name": "ميكس وان",
+  "chl": [
+   "Mix One"
+  ]
+ },
+ "1374": {
+  "name": "حضرموت",
+  "chl": [
+   "Hadramout TV"
+  ]
+ },
+ "1382": {
+  "name": "العربي 2",
+  "chl": [
+   "Al ARABY 2 TV"
+  ]
+ },
+ "1390": {
+  "name": "أو إس إن ياهلا بالعربي",
+  "chl": [
+   "OSNtv Yahala Bil Arabi"
+  ]
+ },
+ "1391": {
+  "name": "أو إس إن موفيز هوليوود",
+  "chl": [
+   "OSNtv Movies Hollywood"
+  ]
+ },
+ "1392": {
+  "name": "أو إس إن فاميلي موفيز",
+  "chl": [
+   "OSNtv Family"
+  ]
+ },
+ "1393": {
+  "name": "أو إس إن وان",
+  "chl": [
+   "OSNtv One"
+  ]
+ },
+ "1394": {
+  "name": "أو إس إن شو كايس",
+  "chl": [
+   "OSNtv Showcase"
+  ]
+ },
+ "1395": {
+  "name": "أو إس إن كرايم",
+  "chl": [
+   "OSNtv Crime"
+  ]
+ },
+ "1398": {
+  "name": "الثانية",
+  "chl": [
+   "Al Thania"
+  ]
+ },
+ "1399": {
+  "name": "إم بي سي مصر دراما",
+  "chl": [
+   "MBC MASR DRAMA"
+  ]
+ },
+ "1405": {
+  "name": "وان دراما",
+  "chl": [
+   "One Drama"
+  ]
+ }
+}

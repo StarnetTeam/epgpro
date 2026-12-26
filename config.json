@@ -69,5 +69,6 @@
   },
   "translation": {
     "max_seconds": 900
-  }
+  },
+  "elcinema_utc_offset": null
 }

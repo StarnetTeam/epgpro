@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape, quoteattr
 from zoneinfo import ZoneInfo
 
 from identify import MARKETS, AUDIO, Directory, market_of, norm, site_keys, strip_tags
+import elcinema
 import osn
 from translate import Translator
 
@@ -217,6 +218,9 @@ ENGLISH_SOURCES = {"osn-en", "egypt", "saudiarabia", "uae", "qatar", "palestine"
 
 def guide_language(progs, cand):
     """'ar', 'en' or 'other' - judged from the text actually published."""
+    fixed_language = {"elcinema": "ar", "osn-ar": "ar", "osn-en": "en"}.get(cand["country"])
+    if fixed_language:  # Arabic guides keep foreign film titles in Latin letters
+        return fixed_language
     if arabic_share(progs) >= 0.5:
         return "ar"
     words = re.findall(r"[^\W\d_]+", " ".join(p["desc"] for p in progs[:40]).lower())
@@ -351,19 +355,16 @@ def write_database(out, sats, channels, used):
 
 # ───────────────────────── OSN package ─────────────────────────
 def add_osn(sats, channels, matches, wanted, overrides, out):
-    """OSN package channels on Nilesat take their guide from osn.com first.
-    The package is read from the CHL (provider OSN), so a new CHL updates it."""
+    """Every Nilesat / Arabsat channel that is on osn.com (both platform options) uses it."""
     package = {}
     for s in sats:
-        if not s.startswith("nilesat"):
-            continue
-        for k, ch in channels[s].items():
-            if any(t["provider"].strip().lower() == "osn" for t in ch["tunings"]) or k.startswith("osn"):
+        if s.startswith(("nilesat", "arabsat")):
+            for k, ch in channels[s].items():
                 package[s, k] = ch
     if not package:
         return 0
     try:
-        listing = osn.channels()
+        listing = osn.channels(out / "reports", log)
     except Exception as e:
         log(f"  ! OSN channel list failed (blocked from this machine?): {e}")
         return 0
@@ -378,7 +379,9 @@ def add_osn(sats, channels, matches, wanted, overrides, out):
             guid = alias[3:]
         else:
             tries = [alias] if alias else []
-            tries += [ch["name"], "Alfa " + ch["name"], "OSNtv " + ch["name"]]
+            tries.append(ch["name"])
+            if any(t["provider"].strip().lower() == "osn" for t in ch["tunings"]):
+                tries += ["Alfa " + ch["name"], "OSNtv " + ch["name"]]  # only inside OSN's own package
             guid = next((by_name[norm(t)] for t in tries if norm(t) in by_name), None)
         if not guid:
             continue
@@ -394,10 +397,42 @@ def add_osn(sats, channels, matches, wanted, overrides, out):
         for guid, title in listing:
             w.writerow([guid, title, " / ".join(used.get(guid, []))])
         for (s, k), ch in package.items():
-            if not any(ch["name"] in v for v in used.values()):
+            is_osn = any(t["provider"].strip().lower() == "osn" for t in ch["tunings"])
+            if is_osn and not any(ch["name"] in v for v in used.values()):
                 w.writerow(["", "NOT ON OSN GUIDE", ch["name"]])
-    log(f"OSN: {sum(map(len, used.values()))} of {len(package)} package channels found on osn.com")
+    log(f"OSN: {len(used)} of its {len(listing)} channels are linked to your channels")
     return len(used)
+
+
+# ───────────────────────── elcinema (highest priority) ─────────────────────────
+def add_elcinema(sats, channels, matches, wanted, out):
+    """Nilesat / Arabsat channels listed in elcinema_map.json take their Arabic guide from elcinema."""
+    table = json.loads((ROOT / "elcinema_map.json").read_text(encoding="utf-8"))
+    by_name = {norm(n): cid for cid, v in table.items() if cid.isdigit() for n in v["chl"]}
+    used = {}
+    for s in sats:
+        if not s.startswith(("nilesat", "arabsat")):
+            continue
+        for k, ch in channels[s].items():
+            cid = by_name.get(k)
+            if cid:
+                matches[s, k] = [{"country": "elcinema", "id": cid, "hint": "ar"}] + matches.get((s, k), [])
+                wanted.setdefault("elcinema", set()).add(cid)
+                used.setdefault(cid, set()).add(ch["name"])
+    (out / "reports").mkdir(parents=True, exist_ok=True)
+    with open(out / "reports" / "elcinema_channels.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["elcinema_id", "name_on_elcinema", "linked_to_your_channel"])
+        for cid, v in table.items():
+            if cid.isdigit():
+                w.writerow([cid, v["name"], " / ".join(sorted(used.get(cid, [])))])
+        try:
+            for cid, name in elcinema.channel_list().items():
+                if cid not in table:
+                    w.writerow([cid, name, "NEW ON SITE - add to elcinema_map.json"])
+        except Exception as e:
+            log(f"  ! elcinema channel list: {e}")
+    log(f"elcinema: {len(used)} channels linked")
 
 
 # ───────────────────────── writing ─────────────────────────
@@ -585,6 +620,7 @@ def main():
             if found:
                 matches[s, k] = found
     osn_sats = add_osn(sats, channels, matches, wanted, overrides, Path(args.out))
+    add_elcinema(sats, channels, matches, wanted, Path(args.out))
     log(f"Identified markets; matched {len(matches)} channels to the site lists")
     if not wanted:
         write_database(Path(args.out), sats, channels, {})
@@ -611,7 +647,18 @@ def main():
         except Exception as e:
             log(f"  ! OSN guide failed: {e}")
 
+    cinema_guides = {}
+    if need.get("elcinema"):
+        cinema_days = {d for m in need["elcinema"].values() for d in m}
+        try:
+            cinema_guides = elcinema.guides(set(need["elcinema"]), cinema_days, tz, log,
+                                            cfg.get("elcinema_utc_offset"), Path(args.out) / "reports")
+        except Exception as e:
+            log(f"  ! elcinema failed: {e}")
+
     def load(c):
+        if c == "elcinema":
+            return c, cinema_guides.get(c) or None
         if c.startswith("osn-"):
             return c, osn_guides.get(c) or None
         data = cached(f"{BASE}/files/{c}.xml.gz", f"{c}.xml.gz", 6)
@@ -685,7 +732,7 @@ def main():
     summary = ["## EPG", "", f"Days: {', '.join(map(str, days))}", "",
                "| satellite | in chl | Arabic | English | no guide |", "|---|---|---|---|---|"]
     for s, scfg in sats.items():
-        from_osn = s.startswith("nilesat") and any(c.startswith("osn-") for c in guides)
+        from_osn = s.startswith(("nilesat", "arabsat")) and any(c == "elcinema" or c.startswith("osn-") for c in guides)
         if not from_osn and not any(c in guides for c in scfg["countries"]):
             log(f"  ! {s}: no source downloaded, keeping old files")
             continue
